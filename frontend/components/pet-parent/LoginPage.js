@@ -32,7 +32,7 @@ export default function LoginPage() {
 
     if (!res.ok) {
       const { summary, fields } = formatApiErrors(res.data);
-      setError(summary || fields.password || fields.username || 'Incorrect username or password.');
+      setError(summary || fields.password || fields.username || 'Incorrect email or password.');
       return;
     }
 
@@ -51,9 +51,9 @@ export default function LoginPage() {
       ) : null}
       <Box component="form" onSubmit={handleSubmit} sx={FORM_STACK_SX}>
         <GlassFormField
-          label="Username"
+          label="Email"
           name="username"
-          autoComplete="username"
+          autoComplete="email"
           required
           fullWidth
           value={username}

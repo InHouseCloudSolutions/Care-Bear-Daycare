@@ -890,8 +890,8 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/AccountProfilePage.js": {
-    "mtime": 1794319028.0669558,
-    "ast_hash": "969c91f66cefe18ad887b3244a5c9a15",
+    "mtime": 1794425275.141242,
+    "ast_hash": "453649893405898976235b260cc054bc",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/ApiTestPage.js": {
@@ -920,8 +920,8 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/LoginPage.js": {
-    "mtime": 1794315261.853261,
-    "ast_hash": "ac8060190268613ed73a67a45ae3007c",
+    "mtime": 1794412264.2213712,
+    "ast_hash": "c7aecd47086539cc92457aa7fc01b930",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/RegisterPage.js": {
@@ -940,8 +940,8 @@
     "semantic_hash": ""
   },
   "frontend/lib/daycareApi.js": {
-    "mtime": 1794321737.1340828,
-    "ast_hash": "ef67306c2fe80e6a19424809776e734f",
+    "mtime": 1794425162.200173,
+    "ast_hash": "9035a917dba095ea26d7ec253792b6b0",
     "semantic_hash": ""
   },
   "frontend/src/app/(website)/account/api-test/page.js": {
@@ -965,8 +965,8 @@
     "semantic_hash": ""
   },
   "docs/care-bear-daycare-api.md": {
-    "mtime": 1794318507.1644838,
-    "ast_hash": "2a46fa3eae7dce3d95e3687c5057297d",
+    "mtime": 1794424923.3869994,
+    "ast_hash": "63f747990b8b8a9e6807c1c7438cdfe1",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/ProfilePhoto.js": {
@@ -980,18 +980,18 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/BookStayPage.js": {
-    "mtime": 1793992806.189224,
-    "ast_hash": "940b00141632fd33dec3ffbd6cef84e6",
+    "mtime": 1794412282.9922318,
+    "ast_hash": "eab28165c85540e5c01772bd7009df25",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/booking-dates.js": {
-    "mtime": 1793921512.5779567,
-    "ast_hash": "699cf5b5f94e92517ce4ef7658099d79",
+    "mtime": 1794412272.034997,
+    "ast_hash": "4ab6a16bc5e23c2d2c77444a074134fa",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/booking-dates.test.js": {
-    "mtime": 1793921512.5533798,
-    "ast_hash": "9430b25c652b9d24fc1991f276b9eb1d",
+    "mtime": 1794412338.326317,
+    "ast_hash": "49b8849d10da79ccc35e0bfa1eb4d59c",
     "semantic_hash": ""
   },
   "frontend/src/app/(website)/account/book/page.js": {
@@ -1010,8 +1010,8 @@
     "semantic_hash": ""
   },
   "frontend/e2e/pet-parent-journey.spec.js": {
-    "mtime": 1794315261.8556552,
-    "ast_hash": "7f7370cc257e4add2fe64a2d3b6f6aef",
+    "mtime": 1794412264.956608,
+    "ast_hash": "836cebf98605795f548263563e377381",
     "semantic_hash": ""
   },
   "frontend/e2e/stay-dates.js": {
@@ -1130,18 +1130,18 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffDeskPage.js": {
-    "mtime": 1794315261.8522594,
-    "ast_hash": "9ae7c03c6494cb16e0ae5b8f570862bd",
+    "mtime": 1794425262.3640811,
+    "ast_hash": "20fb64d775fe61767d22b706b2068f34",
     "semantic_hash": ""
   },
   "frontend/components/staff/staff-desk.js": {
-    "mtime": 1794318938.9996219,
-    "ast_hash": "1e1c8b8ced6dd0d8e9ab4be0459580a5",
+    "mtime": 1794412252.2809627,
+    "ast_hash": "958609dec37d5498005a1e4feaf3889e",
     "semantic_hash": ""
   },
   "frontend/components/staff/staff-desk.test.js": {
-    "mtime": 1794319149.2298024,
-    "ast_hash": "2976b659cfddeedcde11056eb9025d0d",
+    "mtime": 1794412332.4075944,
+    "ast_hash": "19dde9d87ba426ac7c91685387ef4578",
     "semantic_hash": ""
   },
   "frontend/src/app/staff/layout.js": {
@@ -1185,8 +1185,8 @@
     "semantic_hash": ""
   },
   "frontend/lib/daycareApi.test.js": {
-    "mtime": 1794321760.8973405,
-    "ast_hash": "f5e4968eb5c518ce6653926338f68236",
+    "mtime": 1794426338.4269726,
+    "ast_hash": "4b664a101d4c5e0b01f2d5eb133286e6",
     "semantic_hash": ""
   },
   "frontend/src/app/staff/images/page.js": {
@@ -1205,13 +1205,13 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskBookingsTab.js": {
-    "mtime": 1794319040.1025412,
-    "ast_hash": "b9917d77830692ace621eed3e129f360",
+    "mtime": 1794425349.4599974,
+    "ast_hash": "fe4659164940a160106a2efd57e904c0",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskDialogs.js": {
-    "mtime": 1794315261.8545403,
-    "ast_hash": "9ff0fa3283a58cdfaf8d8cfa09c62f1b",
+    "mtime": 1794412287.6394322,
+    "ast_hash": "df4abd78ddd8b6ad940c8f3a5f3eb988",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskHolidaysTab.js": {
@@ -1220,8 +1220,8 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskHouseholdsTab.js": {
-    "mtime": 1794315261.8512623,
-    "ast_hash": "0903c01dd435099babf2c9cd7627c358",
+    "mtime": 1794412257.2765906,
+    "ast_hash": "77b55ae406e0491fcd2f59908db3fa10",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskParts.js": {
@@ -1245,8 +1245,8 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffDeskPage.test.js": {
-    "mtime": 1794319560.6728754,
-    "ast_hash": "f67dda4329b56a4a463014b0bceae4bc",
+    "mtime": 1794429772.5805964,
+    "ast_hash": "9c46d04631c61277eac74576b15c6f73",
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffPageShell.js": {
@@ -1605,13 +1605,13 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/AccountProfilePage.test.js": {
-    "mtime": 1794319556.1984675,
-    "ast_hash": "c2ec15ffd43f8100124292d3657eb066",
+    "mtime": 1794426338.3631985,
+    "ast_hash": "ff81ae3a582e77af183dedb42cbd11c6",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/ClientProfileView.js": {
-    "mtime": 1794315261.8545403,
-    "ast_hash": "476cd258f425ea2496021f41612d2d5f",
+    "mtime": 1794415738.4046643,
+    "ast_hash": "0f9282864285d1954c191dd8ae226513",
     "semantic_hash": ""
   },
   "docs/reference/booking-page-current.png": {
@@ -1960,8 +1960,8 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/StayDocumentsMenu.js": {
-    "mtime": 1794250264.3059716,
-    "ast_hash": "6b4f0095c9a37f7feaf8b819fba792c7",
+    "mtime": 1794425240.6861372,
+    "ast_hash": "32307c671758f56c18e461cd6bb611be",
     "semantic_hash": ""
   },
   "frontend/public/imgs/logos/logo_hori_alt.png": {
@@ -1975,8 +1975,8 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/YourStays.js": {
-    "mtime": 1794319026.4653115,
-    "ast_hash": "172b0f5d0ca96634d79b016fb3a7c692",
+    "mtime": 1794425364.8887436,
+    "ast_hash": "c72e44c52d8539b4e648863da53eea26",
     "semantic_hash": ""
   },
   "frontend/components/staff/StayCarePanel.js": {
@@ -2002,6 +2002,16 @@
   "docs/adr/0001-bookings-live-in-the-app.md": {
     "mtime": 1794316125.263748,
     "ast_hash": "961d37704d727a81dc13e6266a537689",
+    "semantic_hash": ""
+  },
+  "frontend/components/messages/MessageThreadDialog.js": {
+    "mtime": 1794432321.436826,
+    "ast_hash": "92723d65c436647ff369816bff7641c3",
+    "semantic_hash": ""
+  },
+  "frontend/components/staff/DeskMessagesTab.js": {
+    "mtime": 1794426600.6816707,
+    "ast_hash": "ba61bdc6db498fe1c3a0f181d761cbbe",
     "semantic_hash": ""
   }
 }

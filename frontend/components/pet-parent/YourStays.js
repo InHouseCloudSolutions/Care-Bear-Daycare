@@ -2,16 +2,18 @@
 
 import { useEffect, useState } from 'react';
 import PropTypes from 'prop-types';
-import { Alert, Box, Typography } from '@mui/material';
+import { Alert, Box, Button, Typography } from '@mui/material';
+import MessageThreadDialog from '@/components/messages/MessageThreadDialog';
 import { CareUpdateTimeline } from '@/components/staff/StayCarePanel';
 import { bookingStatusLabel, dogsOnBooking, formatDateRange } from '@/components/staff/staff-desk';
 import { listBookings } from '@/lib/daycareApi';
-import { CARD_SX, SECTION_HEADING_SX } from './pet-parent-styles';
+import { CARD_SX, SECONDARY_BUTTON_SX, SECTION_HEADING_SX } from './pet-parent-styles';
 
 export default function YourStays({ token, dogs }) {
   const [bookings, setBookings] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState(null);
+  const [messaging, setMessaging] = useState(null);
 
   useEffect(() => {
     if (!token) {
@@ -52,18 +54,51 @@ export default function YourStays({ token, dogs }) {
       <Box sx={{ mt: 2, display: 'flex', flexDirection: 'column', gap: 2 }}>
         {bookings.map(booking => {
           const names = dogsOnBooking(booking, dogs).map(dog => dog.name);
+          const dates = formatDateRange(booking.starts_on, booking.ends_on);
           return (
             <Box key={booking.id} sx={CARD_SX}>
-              <Typography sx={{ fontWeight: 700 }}>{bookingStatusLabel(booking.status)}</Typography>
-              <Typography sx={{ mt: 0.5 }}>
-                {formatDateRange(booking.starts_on, booking.ends_on)}
-              </Typography>
-              <Typography sx={{ mt: 0.5 }}>{names.length ? names.join(', ') : 'No dogs'}</Typography>
+              <Box
+                sx={{
+                  display: 'flex',
+                  alignItems: 'flex-start',
+                  justifyContent: 'space-between',
+                  gap: 1,
+                }}
+              >
+                <Box>
+                  <Typography sx={{ fontWeight: 700 }}>
+                    {bookingStatusLabel(booking.status)}
+                  </Typography>
+                  <Typography sx={{ mt: 0.5 }}>{dates}</Typography>
+                  <Typography sx={{ mt: 0.5 }}>
+                    {names.length ? names.join(', ') : 'No dogs'}
+                  </Typography>
+                </Box>
+                <Button
+                  type="button"
+                  variant="outlined"
+                  size="small"
+                  aria-label={`Messages for ${dates}`}
+                  onClick={() => setMessaging(booking)}
+                  sx={SECONDARY_BUTTON_SX}
+                >
+                  Messages
+                </Button>
+              </Box>
               <CareUpdateTimeline bookingId={booking.id} token={token} allowCompose={false} />
             </Box>
           );
         })}
       </Box>
+      {messaging ? (
+        <MessageThreadDialog
+          open
+          onClose={() => setMessaging(null)}
+          token={token}
+          audience="parent"
+          fixedBooking={messaging}
+        />
+      ) : null}
     </Box>
   );
 }

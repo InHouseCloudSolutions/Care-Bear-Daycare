@@ -110,7 +110,7 @@ test.describe('pet parent journey', () => {
     });
 
     await test.step('Log in with the email as the username', async () => {
-      await page.getByRole('textbox', { name: 'Username' }).fill(email);
+      await page.getByRole('textbox', { name: 'Email' }).fill(email);
       await page.getByRole('textbox', { name: 'Password' }).fill(PASSWORD);
       await page.getByRole('button', { name: 'Log in' }).click();
       await expect(page).toHaveURL(/\/account\/?$/);

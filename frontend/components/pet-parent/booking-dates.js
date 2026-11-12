@@ -122,6 +122,23 @@ export function availabilityFailureMessage(data) {
  * @param {string} kind
  * @returns {string|null}
  */
+/**
+ * Next stay range after the visitor picks `iso`.
+ * An open start accepts the next day as the end (same day included).
+ * A finished range, or no start yet, begins again at `iso`.
+ * An earlier end swaps so the start is the earlier day.
+ * Boarding same-day pairs are still rejected by `rangeBlockMessage`.
+ * @param {{ start?: string|null, end?: string|null }} range
+ * @param {string} iso
+ * @returns {{ start: string, end: string|null }}
+ */
+export function nextStayRange(range, iso) {
+  const choosingEnd = Boolean(range?.start) && !range?.end;
+  if (!choosingEnd) return { start: iso, end: null };
+  if (iso < range.start) return { start: iso, end: range.start };
+  return { start: range.start, end: iso };
+}
+
 export function rangeBlockMessage(start, end, dayMap, kind) {
   if (isVisitKind(kind) && end !== start) return VISIT_RANGE_MESSAGE;
   if (kind === 'boarding' && end <= start) return BOARDING_SAME_DAY_MESSAGE;

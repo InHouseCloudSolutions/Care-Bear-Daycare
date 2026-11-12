@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from 'react';
 import Link from 'next/link';
 import { Button } from '@mui/material';
 import DogHotelInteriorPage from '@/components/dog-hotel/DogHotelInteriorPage';
+import MessageThreadDialog from '@/components/messages/MessageThreadDialog';
 import { useAuth } from '@/contexts/AuthContext';
 import { BOOK_STAY_PATH, STAFF_PREFIX } from '@/consts/routes';
 import { WEBSITE_ACCENT } from '@/consts/website-theme';
@@ -39,6 +40,7 @@ export default function AccountProfilePage() {
   const [dogs, setDogs] = useState([]);
   const [dogsLoading, setDogsLoading] = useState(Boolean(token) && !isStaff);
   const [dogsError, setDogsError] = useState(null);
+  const [messagesOpen, setMessagesOpen] = useState(false);
   const missing = !loading && Boolean(user) && !petParent && !isStaff;
 
   const loadDogs = useCallback(async () => {
@@ -83,6 +85,16 @@ export default function AccountProfilePage() {
                 Book a stay →
               </Button>
             )}
+            {!isStaff && petParent ? (
+              <Button
+                type="button"
+                variant="outlined"
+                onClick={() => setMessagesOpen(true)}
+                sx={SECONDARY_BUTTON_SX}
+              >
+                Messages
+              </Button>
+            ) : null}
             <Button type="button" variant="outlined" onClick={logout} sx={SECONDARY_BUTTON_SX}>
               Log out
             </Button>
@@ -104,6 +116,14 @@ export default function AccountProfilePage() {
         showHousehold={!isStaff}
         below={!isStaff && petParent ? <YourStays token={token} dogs={dogs} /> : null}
       />
+      {messagesOpen ? (
+        <MessageThreadDialog
+          open
+          onClose={() => setMessagesOpen(false)}
+          token={token}
+          audience="parent"
+        />
+      ) : null}
     </DogHotelInteriorPage>
   );
 }

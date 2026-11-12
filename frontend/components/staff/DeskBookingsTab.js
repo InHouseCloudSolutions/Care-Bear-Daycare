@@ -10,6 +10,7 @@ import EventAvailableOutlinedIcon from '@mui/icons-material/EventAvailableOutlin
 import HomeOutlinedIcon from '@mui/icons-material/HomeOutlined';
 import InfoOutlinedIcon from '@mui/icons-material/InfoOutlined';
 import PetsRoundedIcon from '@mui/icons-material/PetsRounded';
+import MessageThreadDialog from '@/components/messages/MessageThreadDialog';
 import { WEBSITE_ACCENT, WEBSITE_INK } from '@/consts/website-theme';
 import {
   addBookingExtra,
@@ -104,6 +105,7 @@ function StayCard({
   onAction,
   token,
   extrasCatalog,
+  bookings,
   reload,
   notify,
 }) {
@@ -118,6 +120,7 @@ function StayCard({
   const [lineBusy, setLineBusy] = useState(false);
   const [lineError, setLineError] = useState(null);
   const [previewError, setPreviewError] = useState(null);
+  const [messagesOpen, setMessagesOpen] = useState(false);
 
   const inWindow =
     formatWindow(booking.est_checkin_start, booking.est_checkin_end) ||
@@ -183,6 +186,7 @@ function StayCard({
           actions={actions}
           onAction={action => onAction(booking, action)}
           onEdit={() => setEditOpen(true)}
+          onMessages={() => setMessagesOpen(true)}
           onError={setPreviewError}
           onNotify={notify}
         />
@@ -220,6 +224,20 @@ function StayCard({
         />
         <StayFact icon={<HomeOutlinedIcon />} label="Service" value={service} />
       </Box>
+
+      {messagesOpen ? (
+        <MessageThreadDialog
+          open
+          onClose={() => setMessagesOpen(false)}
+          token={token}
+          audience="staff"
+          petParentId={booking.pet_parent_id}
+          parentName={household}
+          fixedBooking={booking}
+          bookings={bookings}
+          services={services}
+        />
+      ) : null}
 
       {previewError ? (
         <Alert severity="error" sx={{ mt: 2 }} onClose={() => setPreviewError(null)}>
@@ -407,6 +425,7 @@ StayCard.propTypes = {
   onAction: PropTypes.func.isRequired,
   token: PropTypes.string,
   extrasCatalog: PropTypes.array,
+  bookings: PropTypes.array,
   reload: PropTypes.func.isRequired,
   notify: PropTypes.func.isRequired,
 };
@@ -471,6 +490,7 @@ export default function DeskBookingsTab({ data, notify }) {
         onAction={setStatus}
         token={token}
         extrasCatalog={extras}
+        bookings={bookings}
         reload={reload}
         notify={notify}
       />

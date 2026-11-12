@@ -496,6 +496,37 @@ export async function listSiteReviews({ signal } = {}) {
   }
 }
 
+// --- Messages (one conversation per pet parent) ---
+
+/** Pet parent's own thread, including messages. Created on first read. */
+export const getMyConversation = token =>
+  daycareRequest({ method: 'GET', path: '/daycare/conversation', token });
+
+/** Pet parent. `booking_id` is omitted when the message is not about a stay. */
+export const sendMyMessage = (token, body) =>
+  daycareRequest({ method: 'POST', path: '/daycare/messages', token, body });
+
+/** Staff list. Rows have no messages. */
+export const listConversations = token =>
+  daycareRequest({ method: 'GET', path: '/daycare/conversations', token });
+
+/** Staff. Same shape as the pet-parent conversation, including messages. */
+export const getConversation = (token, petParentId) =>
+  daycareRequest({
+    method: 'GET',
+    path: `/daycare/conversations/${petParentId}`,
+    token,
+  });
+
+/** Staff reply. `booking_id` is omitted when the message is not about a stay. */
+export const sendStaffMessage = (token, petParentId, body) =>
+  daycareRequest({
+    method: 'POST',
+    path: `/daycare/conversations/${petParentId}/messages`,
+    token,
+    body,
+  });
+
 // --- Public contact (marketing) ---
 
 /** Marketing contact form. No token. Expect **201** `{ id }`. */

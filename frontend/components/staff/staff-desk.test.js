@@ -22,12 +22,14 @@ import {
   holidayPayload,
   householdFormError,
   householdMatches,
+  householdOptionLabel,
   householdPayload,
   isSameDayStay,
   moneyLabel,
   serviceFormError,
   serviceFormState,
   servicePayload,
+  selectedHouseholdId,
   slugify,
   sortBookings,
   staffBookingBody,
@@ -227,6 +229,21 @@ describe('desk helpers', () => {
     const parent = { id: 1, first_name: 'Ada', email: 'ada@example.com' };
     expect(householdMatches(parent, 'bear', [{ pet_parent_id: 1, name: 'Bear' }])).toBe(true);
     expect(householdMatches(parent, 'zed', [])).toBe(false);
+  });
+
+  it('keeps a visible household open and moves to the first match when search hides it', () => {
+    const ada = { id: 1, first_name: 'Ada', last_name: 'Parent', email: 'ada@example.com' };
+    const local = {
+      id: 2,
+      first_name: 'Ada',
+      last_name: 'Parent',
+      email: 'parent.local@carebeardaycare.test',
+    };
+    expect(householdOptionLabel(ada)).toBe('Ada Parent · ada@example.com');
+    expect(householdOptionLabel({ id: 3, first_name: 'Grace' })).toBe('Grace');
+    expect(selectedHouseholdId(1, [ada, local])).toBe(1);
+    expect(selectedHouseholdId(1, [local])).toBe(2);
+    expect(selectedHouseholdId(1, [])).toBeNull();
   });
 
   it('validates services and makes slugs', () => {

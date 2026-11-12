@@ -51,6 +51,7 @@ import {
   householdInitials,
   householdLabel,
   householdMatches,
+  selectedHouseholdId,
   sortBookings,
 } from './staff-desk';
 import { cardIconSx, hairline } from './site-image-styles';
@@ -161,12 +162,12 @@ export default function DeskHouseholdsTab({ data, notify }) {
   );
 
   // On wide screens keep a household open; on phones the list shows until one is tapped.
+  // Search uses the filtered list, so a hidden household does not stay open.
   useEffect(() => {
     if (!wide || loading) return;
-    if (selectedId == null || !parents.some(parent => parent.id === selectedId)) {
-      setSelectedId(filtered[0]?.id ?? null);
-    }
-  }, [wide, loading, parents, filtered, selectedId]);
+    const nextId = selectedHouseholdId(selectedId, filtered);
+    if (nextId !== selectedId) setSelectedId(nextId);
+  }, [wide, loading, filtered, selectedId]);
 
   const selected = parents.find(parent => parent.id === selectedId) || null;
   const selectedDogs = selected ? dogs.filter(dog => dog.pet_parent_id === selected.id) : [];
@@ -371,6 +372,7 @@ export default function DeskHouseholdsTab({ data, notify }) {
               <ClientProfileView
                 key={selected.id}
                 embedded
+                showHelp={false}
                 petParent={selected}
                 token={token}
                 onSaveProfile={form => updatePetParent(token, selected.id, form)}

@@ -63,6 +63,12 @@ function parentName(petParent) {
   return [petParent?.first_name, petParent?.last_name].filter(Boolean).join(' ');
 }
 
+function dogsEmptyCopy(embedded, canAdd) {
+  if (!canAdd) return 'No dogs yet.';
+  if (embedded) return 'No dogs yet. Add the first dog above.';
+  return 'No dogs yet. Add your first dog above.';
+}
+
 const CARD_SHELL_SX = {
   bgcolor: WEBSITE_PAPER,
   border: `1px solid ${alpha(WEBSITE_INK, 0.12)}`,
@@ -258,7 +264,9 @@ export default function ClientProfileView({
               Parent details
             </Typography>
             <Typography sx={{ mt: 0.5, mb: 2.5, fontSize: 14.5, color: alpha(WEBSITE_INK, 0.6) }}>
-              Keep your contact information up to date.
+              {embedded
+                ? "Keep this household's contact information up to date."
+                : 'Keep your contact information up to date.'}
             </Typography>
             <Box
               sx={{
@@ -352,7 +360,9 @@ export default function ClientProfileView({
               }}
             >
               <Typography sx={{ fontSize: 14, color: alpha(WEBSITE_INK, 0.55) }}>
-                Save updates to your parent details.
+                {embedded
+                  ? "Save updates to this parent's details."
+                  : 'Save updates to your parent details.'}
               </Typography>
               <Button
                 type="submit"
@@ -381,7 +391,7 @@ export default function ClientProfileView({
             <Box>
               <Box sx={{ display: 'flex', alignItems: 'center', gap: 1 }}>
                 <Typography component="h2" sx={SECTION_HEADING_SX}>
-                  Your dogs
+                  {embedded ? 'Dogs' : 'Your dogs'}
                 </Typography>
                 <Box
                   component="span"
@@ -434,7 +444,7 @@ export default function ClientProfileView({
 
           {!dogsLoading && dogs.length === 0 && !adding ? (
             <Typography sx={{ mt: 2.5, color: alpha(WEBSITE_INK, 0.6) }}>
-              {onCreateDog ? 'No dogs yet. Add your first dog above.' : 'No dogs yet.'}
+              {dogsEmptyCopy(embedded, Boolean(onCreateDog))}
             </Typography>
           ) : null}
 
@@ -461,7 +471,7 @@ export default function ClientProfileView({
         </Box>
       ) : null}
 
-      {showHousehold && showHelp ? (
+      {showHousehold && showHelp && !embedded ? (
         <Box
           sx={{
             mt: { xs: 4, md: 5 },

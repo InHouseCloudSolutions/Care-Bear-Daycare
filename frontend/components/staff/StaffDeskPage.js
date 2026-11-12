@@ -6,6 +6,7 @@ import { Alert, Box, Button, ButtonBase, Snackbar, Tab, Tabs, Typography } from 
 import { alpha } from '@mui/material/styles';
 import BeachAccessOutlinedIcon from '@mui/icons-material/BeachAccessOutlined';
 import CalendarMonthOutlinedIcon from '@mui/icons-material/CalendarMonthOutlined';
+import ChatOutlinedIcon from '@mui/icons-material/ChatOutlined';
 import CollectionsOutlinedIcon from '@mui/icons-material/CollectionsOutlined';
 import EventNoteOutlinedIcon from '@mui/icons-material/EventNoteOutlined';
 import HomeOutlinedIcon from '@mui/icons-material/HomeOutlined';
@@ -22,6 +23,7 @@ import DeskBookingsTab from './DeskBookingsTab';
 import DeskExtrasTab from './DeskExtrasTab';
 import DeskHolidaysTab from './DeskHolidaysTab';
 import DeskHouseholdsTab from './DeskHouseholdsTab';
+import DeskMessagesTab from './DeskMessagesTab';
 import DeskServicesTab from './DeskServicesTab';
 import SiteImageSection from './SiteImageSection';
 import StaffPageShell from './StaffPageShell';
@@ -62,6 +64,7 @@ function GalleryPanel() {
 
 const TABS = [
   { value: 'bookings', label: 'Bookings', Icon: EventNoteOutlinedIcon, Panel: DeskBookingsTab },
+  { value: 'messages', label: 'Messages', Icon: ChatOutlinedIcon, Panel: DeskMessagesTab },
   { value: 'households', label: 'Households', Icon: HomeOutlinedIcon, Panel: DeskHouseholdsTab },
   { value: 'holidays', label: 'Holidays', Icon: BeachAccessOutlinedIcon, Panel: DeskHolidaysTab },
   { value: 'services', label: 'Services', Icon: RoomServiceOutlinedIcon, Panel: DeskServicesTab },

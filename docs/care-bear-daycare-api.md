@@ -589,6 +589,7 @@ One conversation per pet parent. It is created the first time it is read or a me
       "id": 1,
       "conversation": 1,
       "sender_id": 5,
+      "sender_name": "Chris C.",
       "booking_id": 10,
       "body": "Bear settled in fine.",
       "created_at": "2026-11-02T18:05:00Z"
@@ -597,7 +598,7 @@ One conversation per pet parent. It is created the first time it is read or a me
 }
 ```
 
-`booking_id` is `null` when the message is not about a booking. `sender_id` is the user id (staff or pet parent).
+`booking_id` is `null` when the message is not about a booking. `sender_id` is the user id (staff or pet parent). `sender_name` is read-only and is not accepted on POST. It uses the same given-name and family-initial rule as `author_name` (`Chris Cross` → `Chris C.`), applied to whoever sent the message. `body` is required. Leading and trailing whitespace is stripped before save. A body that is empty or only whitespace is **400** with a field error on `body`. The 201 response is this same message object.
 
 ### POST `/api/daycare/messages/` — pet parent — 201
 
@@ -609,7 +610,7 @@ One conversation per pet parent. It is created the first time it is read or a me
 
 ### GET `/api/daycare/conversations/` — staff
 
-Array **without** messages:
+Array **without** messages and **without** `sender_name`:
 
 ```json
 {

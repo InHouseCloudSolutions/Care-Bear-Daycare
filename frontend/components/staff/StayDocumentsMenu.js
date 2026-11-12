@@ -66,6 +66,7 @@ export default function StayDocumentsMenu({
   actions,
   onAction,
   onEdit,
+  onMessages,
   onError,
   onNotify,
 }) {
@@ -142,6 +143,15 @@ export default function StayDocumentsMenu({
           }}
         >
           Edit
+        </MenuItem>
+        <MenuItem
+          disabled={disabled}
+          onClick={() => {
+            closeAll();
+            onMessages();
+          }}
+        >
+          Messages
         </MenuItem>
         {actions.map(action => (
           <MenuItem
@@ -221,6 +231,7 @@ StayDocumentsMenu.propTypes = {
   ).isRequired,
   onAction: PropTypes.func.isRequired,
   onEdit: PropTypes.func.isRequired,
+  onMessages: PropTypes.func.isRequired,
   onError: PropTypes.func.isRequired,
   onNotify: PropTypes.func.isRequired,
 };

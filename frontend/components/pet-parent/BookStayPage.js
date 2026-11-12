@@ -48,6 +48,7 @@ import {
   isVisitKind,
   monthBounds,
   monthsBetween,
+  nextStayRange,
   parseIsoDate,
   petParentIds,
   rangeBlockMessage,
@@ -134,6 +135,7 @@ BookingIcon.propTypes = {
 
 function householdLabel(parent) {
   const name = [parent.first_name, parent.last_name].filter(Boolean).join(' ');
+  if (name && parent.email) return `${name} · ${parent.email}`;
   return name || parent.email || `Household ${parent.id}`;
 }
 
@@ -851,6 +853,8 @@ export default function BookStayPage() {
   });
   const [availability, setAvailability] = useState({ key: '', days: {} });
   const [range, setRange] = useState({ start: null, end: null });
+  const rangeRef = useRef({ start: null, end: null });
+  const rangeCompletionRef = useRef(false);
   const [rangeError, setRangeError] = useState(null);
   const [note, setNote] = useState('');
   const [pageLoading, setPageLoading] = useState(true);
@@ -927,7 +931,9 @@ export default function BookStayPage() {
 
   useEffect(() => {
     availabilityGen.current += 1;
-    setRange({ start: null, end: null });
+    const cleared = { start: null, end: null };
+    rangeRef.current = cleared;
+    setRange(cleared);
     setRangeError(null);
   }, [selectionKey]);
 
@@ -981,43 +987,51 @@ export default function BookStayPage() {
     return merged;
   };
 
+  const applyRange = next => {
+    rangeRef.current = next;
+    setRange(next);
+  };
+
   const handlePick = async iso => {
     if (!selectedService || isPastIsoDate(iso) || !isSelectable(dayMap[iso])) return;
     if (isVisitKind(selectedService.kind)) {
       setRangeError(null);
-      setRange({ start: iso, end: iso });
+      applyRange({ start: iso, end: iso });
       return;
     }
-    if (!range.start || range.end) {
+    if (rangeCompletionRef.current) return;
+
+    const next = nextStayRange(rangeRef.current, iso);
+    // Record the in-progress range before any await so a second click in this
+    // turn completes it instead of replacing the start.
+    rangeRef.current = next;
+    if (!next.end) {
       setRangeError(null);
-      setRange({ start: iso, end: null });
+      setRange(next);
       return;
     }
 
-    let { start } = range;
-    let end = iso;
-    if (end < start) {
-      const earlier = end;
-      end = start;
-      start = earlier;
-    }
-
+    rangeCompletionRef.current = true;
     const gen = availabilityGen.current;
-    const loadedDays = await loadDayMap(start, end);
-    if (gen !== availabilityGen.current) return;
-    if (!loadedDays) {
-      setRange({ start: null, end: null });
-      setRangeError('Could not check those dates. Pick another range or date.');
-      return;
+    try {
+      const loadedDays = await loadDayMap(next.start, next.end);
+      if (gen !== availabilityGen.current) return;
+      if (!loadedDays) {
+        applyRange({ start: null, end: null });
+        setRangeError('Could not check those dates. Pick another range or date.');
+        return;
+      }
+      const message = rangeBlockMessage(next.start, next.end, loadedDays, selectedService.kind);
+      if (message) {
+        applyRange({ start: null, end: null });
+        setRangeError(message);
+        return;
+      }
+      setRangeError(null);
+      setRange(next);
+    } finally {
+      rangeCompletionRef.current = false;
     }
-    const message = rangeBlockMessage(start, end, loadedDays, selectedService.kind);
-    if (message) {
-      setRange({ start: null, end: null });
-      setRangeError(message);
-      return;
-    }
-    setRangeError(null);
-    setRange({ start, end });
   };
 
   const handleHousehold = event => {

@@ -103,6 +103,25 @@ export function householdLabel(parent) {
   return name || parent?.email || `Household ${parent?.id}`;
 }
 
+/** Picker label: name and email so two households with the same name stay distinct. */
+export function householdOptionLabel(parent) {
+  const name = [parent?.first_name, parent?.last_name].filter(Boolean).join(' ');
+  const email = parent?.email || '';
+  if (name && email) return `${name} · ${email}`;
+  return householdLabel(parent);
+}
+
+/**
+ * Household that should stay open after search.
+ * A household still in `filtered` stays selected. Otherwise the first match, or none.
+ * @param {number|string|null} selectedId
+ * @param {Array<{ id: number|string }>} filtered
+ */
+export function selectedHouseholdId(selectedId, filtered) {
+  if (selectedId != null && filtered.some(parent => parent.id === selectedId)) return selectedId;
+  return filtered[0]?.id ?? null;
+}
+
 // --- Bookings ---
 
 /** Label and colour tone for each booking status. */

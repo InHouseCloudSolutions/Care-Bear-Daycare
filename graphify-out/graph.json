@@ -1454,7 +1454,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "scripts_create_ts_component_scaffold",
-      "community": 91,
+      "community": 110,
       "norm_label": "create_ts_component_scaffold.py"
     },
     {
@@ -1464,7 +1464,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "scripts_create_ts_component_scaffold_resolve_under_root",
-      "community": 91,
+      "community": 110,
       "norm_label": "_resolve_under_root()"
     },
     {
@@ -1474,7 +1474,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "path",
-      "community": 91,
+      "community": 110,
       "norm_label": "path"
     },
     {
@@ -1484,7 +1484,7 @@
       "source_location": "L32",
       "_origin": "ast",
       "id": "scripts_create_ts_component_scaffold_main",
-      "community": 91,
+      "community": 110,
       "norm_label": "main()"
     },
     {
@@ -1694,7 +1694,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "components_devconsolesuppressor",
-      "community": 178,
+      "community": 20,
       "norm_label": "devconsolesuppressor.js"
     },
     {
@@ -1704,7 +1704,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "components_devconsolesuppressor_suppressed",
-      "community": 178,
+      "community": 20,
       "norm_label": "suppressed"
     },
     {
@@ -1714,7 +1714,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "components_devconsolesuppressor_devconsolesuppressor",
-      "community": 178,
+      "community": 20,
       "norm_label": "devconsolesuppressor()"
     },
     {
@@ -2304,7 +2304,7 @@
       "source_location": "L382",
       "_origin": "ast",
       "id": "design_studio_design_studio_glass_herotextlegibility",
-      "community": 62,
+      "community": 61,
       "norm_label": "herotextlegibility"
     },
     {
@@ -2534,7 +2534,7 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "dog_hotel_aboutpage_carriephoto",
-      "community": 107,
+      "community": 130,
       "norm_label": "carriephoto()"
     },
     {
@@ -2564,7 +2564,7 @@
       "source_location": "L261",
       "_origin": "ast",
       "id": "dog_hotel_aboutpage_aboutpage",
-      "community": 107,
+      "community": 130,
       "norm_label": "aboutpage()"
     },
     {
@@ -3054,7 +3054,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "dog_hotel_doghotelinteriorpage_doghotelinteriorpage",
-      "community": 107,
+      "community": 62,
       "norm_label": "doghotelinteriorpage()"
     },
     {
@@ -3244,7 +3244,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "dog_hotel_howastayworkspage_howastayworkspage",
-      "community": 107,
+      "community": 130,
       "norm_label": "howastayworkspage()"
     },
     {
@@ -4104,7 +4104,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "scroll_forge_stay_world_config_card",
-      "community": 165,
+      "community": 107,
       "norm_label": "card()"
     },
     {
@@ -4274,7 +4274,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "home_landing_homeheronav_homeheronav",
-      "community": 169,
+      "community": 0,
       "norm_label": "homeheronav()"
     },
     {
@@ -4374,7 +4374,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "home_landing_homelandingpage",
-      "community": 62,
+      "community": 61,
       "norm_label": "homelandingpage.js"
     },
     {
@@ -4384,7 +4384,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "home_landing_homelandingpage_hero_logo_src",
-      "community": 62,
+      "community": 61,
       "norm_label": "hero_logo_src"
     },
     {
@@ -4394,7 +4394,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "home_landing_homelandingpage_heroctasx",
-      "community": 62,
+      "community": 61,
       "norm_label": "heroctasx"
     },
     {
@@ -4414,7 +4414,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "home_landing_homelandingpage_herotextlegibility",
-      "community": 62,
+      "community": 61,
       "norm_label": "herotextlegibility"
     },
     {
@@ -4464,7 +4464,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "home_landing_homepagejingle",
-      "community": 62,
+      "community": 61,
       "norm_label": "homepagejingle.js"
     },
     {
@@ -4474,7 +4474,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "home_landing_homepagejingle_jingle_src",
-      "community": 62,
+      "community": 61,
       "norm_label": "jingle_src"
     },
     {
@@ -4484,7 +4484,7 @@
       "source_location": "L12",
       "_origin": "ast",
       "id": "home_landing_homepagejingle_homepagejingle",
-      "community": 62,
+      "community": 61,
       "norm_label": "homepagejingle()"
     },
     {
@@ -4494,7 +4494,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "home_landing_luxurynavdrawer",
-      "community": 106,
+      "community": 5,
       "norm_label": "luxurynavdrawer.js"
     },
     {
@@ -4504,7 +4504,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "home_landing_luxurynavdrawer_luxurynavdrawer",
-      "community": 106,
+      "community": 5,
       "norm_label": "luxurynavdrawer()"
     },
     {
@@ -4524,7 +4524,7 @@
       "source_location": "L23",
       "_origin": "ast",
       "id": "home_landing_luxurynavdrawerlist_externallinkprops",
-      "community": 5,
+      "community": 106,
       "norm_label": "externallinkprops()"
     },
     {
@@ -4784,7 +4784,7 @@
       "source_location": "L28",
       "_origin": "ast",
       "id": "home_landing_marketinginteriornav_marketinginteriornav",
-      "community": 169,
+      "community": 0,
       "norm_label": "marketinginteriornav()"
     },
     {
@@ -4874,7 +4874,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "home_landing_marketingnavactions",
-      "community": 0,
+      "community": 164,
       "norm_label": "marketingnavactions.js"
     },
     {
@@ -4884,7 +4884,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "home_landing_marketingnavactions_bookbuttonsx",
-      "community": 0,
+      "community": 164,
       "norm_label": "bookbuttonsx"
     },
     {
@@ -4904,7 +4904,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "home_landing_marketingnavdesktopitem",
-      "community": 5,
+      "community": 0,
       "norm_label": "marketingnavdesktopitem.js"
     },
     {
@@ -4914,7 +4914,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "home_landing_marketingnavdesktopitem_navitemshape",
-      "community": 5,
+      "community": 0,
       "norm_label": "navitemshape"
     },
     {
@@ -4924,7 +4924,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "home_landing_marketingnavdesktopitem_marketingnavdesktopitem",
-      "community": 5,
+      "community": 0,
       "norm_label": "marketingnavdesktopitem()"
     },
     {
@@ -4934,7 +4934,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "home_landing_marketingnavdesktoplink",
-      "community": 5,
+      "community": 106,
       "norm_label": "marketingnavdesktoplink.js"
     },
     {
@@ -4944,7 +4944,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "home_landing_marketingnavdesktoplink_externallinkprops",
-      "community": 5,
+      "community": 106,
       "norm_label": "externallinkprops()"
     },
     {
@@ -4954,7 +4954,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "home_landing_marketingnavdesktoplink_navitemshape",
-      "community": 5,
+      "community": 106,
       "norm_label": "navitemshape"
     },
     {
@@ -4964,7 +4964,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "home_landing_marketingnavdesktoplink_marketingnavdesktoplink",
-      "community": 5,
+      "community": 106,
       "norm_label": "marketingnavdesktoplink()"
     },
     {
@@ -4974,7 +4974,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "home_landing_marketingnavdrawerpanel",
-      "community": 106,
+      "community": 5,
       "norm_label": "marketingnavdrawerpanel.js"
     },
     {
@@ -4984,7 +4984,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "home_landing_marketingnavdrawerpanel_icons",
-      "community": 106,
+      "community": 5,
       "norm_label": "icons"
     },
     {
@@ -4994,7 +4994,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "home_landing_marketingnavdrawerpanel_navitemshape",
-      "community": 106,
+      "community": 5,
       "norm_label": "navitemshape"
     },
     {
@@ -5004,7 +5004,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "home_landing_marketingnavdrawerpanel_pagelinks",
-      "community": 106,
+      "community": 5,
       "norm_label": "pagelinks()"
     },
     {
@@ -5014,7 +5014,7 @@
       "source_location": "L69",
       "_origin": "ast",
       "id": "home_landing_marketingnavdrawerpanel_marketingnavdrawerpanel",
-      "community": 106,
+      "community": 5,
       "norm_label": "marketingnavdrawerpanel()"
     },
     {
@@ -5054,7 +5054,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "home_landing_marketingwordmark_marketingwordmark",
-      "community": 169,
+      "community": 0,
       "norm_label": "marketingwordmark()"
     },
     {
@@ -5184,7 +5184,7 @@
       "source_location": "L85",
       "_origin": "ast",
       "id": "home_landing_home_landing_data_home_nav_link_typography_sx",
-      "community": 5,
+      "community": 106,
       "norm_label": "home_nav_link_typography_sx"
     },
     {
@@ -5194,7 +5194,7 @@
       "source_location": "L92",
       "_origin": "ast",
       "id": "home_landing_home_landing_data_normalizemarketingnavpath",
-      "community": 5,
+      "community": 106,
       "norm_label": "normalizemarketingnavpath()"
     },
     {
@@ -5204,7 +5204,7 @@
       "source_location": "L98",
       "_origin": "ast",
       "id": "home_landing_home_landing_data_ismarketingnavlinkactive",
-      "community": 5,
+      "community": 106,
       "norm_label": "ismarketingnavlinkactive()"
     },
     {
@@ -5214,7 +5214,7 @@
       "source_location": "L120",
       "_origin": "ast",
       "id": "home_landing_home_landing_data_marketingnavlinkhoverunderlinesx",
-      "community": 5,
+      "community": 106,
       "norm_label": "marketingnavlinkhoverunderlinesx()"
     },
     {
@@ -5294,7 +5294,7 @@
       "source_location": "L192",
       "_origin": "ast",
       "id": "home_landing_home_landing_data_home_luxury_drawer_paper_sx",
-      "community": 106,
+      "community": 5,
       "norm_label": "home_luxury_drawer_paper_sx"
     },
     {
@@ -5478,40 +5478,140 @@
       "norm_label": "splashfontclassname"
     },
     {
+      "label": "MessageThreadDialog.js",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog",
+      "community": 65,
+      "norm_label": "messagethreaddialog.js"
+    },
+    {
+      "label": "requestConversation()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L33",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_requestconversation",
+      "community": 65,
+      "norm_label": "requestconversation()"
+    },
+    {
+      "label": "requestSend()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L38",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_requestsend",
+      "community": 65,
+      "norm_label": "requestsend()"
+    },
+    {
+      "label": "serviceName()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L43",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_servicename",
+      "community": 65,
+      "norm_label": "servicename()"
+    },
+    {
+      "label": "stayOptionLabel()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L53",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_stayoptionlabel",
+      "community": 65,
+      "norm_label": "stayoptionlabel()"
+    },
+    {
+      "label": "bookingsForPicker()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L60",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_bookingsforpicker",
+      "community": 65,
+      "norm_label": "bookingsforpicker()"
+    },
+    {
+      "label": "sortMessagesOldest()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L71",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_sortmessagesoldest",
+      "community": 65,
+      "norm_label": "sortmessagesoldest()"
+    },
+    {
+      "label": "messagePayload()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L79",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_messagepayload",
+      "community": 65,
+      "norm_label": "messagepayload()"
+    },
+    {
+      "label": "findBooking()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L85",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_findbooking",
+      "community": 65,
+      "norm_label": "findbooking()"
+    },
+    {
+      "label": "MessageThreadDialog()",
+      "file_type": "code",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L90",
+      "_origin": "ast",
+      "id": "messages_messagethreaddialog_messagethreaddialog",
+      "community": 65,
+      "norm_label": "messagethreaddialog()"
+    },
+    {
       "label": "AccountProfilePage.js",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/AccountProfilePage.js",
       "source_location": "L1",
       "_origin": "ast",
       "id": "pet_parent_accountprofilepage",
-      "community": 116,
+      "community": 153,
       "norm_label": "accountprofilepage.js"
     },
     {
       "label": "dogsForParent()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/AccountProfilePage.js",
-      "source_location": "L21",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "pet_parent_accountprofilepage_dogsforparent",
-      "community": 116,
+      "community": 153,
       "norm_label": "dogsforparent()"
     },
     {
       "label": "BOOK_BUTTON_SX",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/AccountProfilePage.js",
-      "source_location": "L28",
+      "source_location": "L29",
       "_origin": "ast",
       "id": "pet_parent_accountprofilepage_book_button_sx",
-      "community": 116,
+      "community": 153,
       "norm_label": "book_button_sx"
     },
     {
       "label": "AccountProfilePage()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/AccountProfilePage.js",
-      "source_location": "L36",
+      "source_location": "L37",
       "_origin": "ast",
       "id": "pet_parent_accountprofilepage_accountprofilepage",
       "community": 116,
@@ -5531,7 +5631,7 @@
       "label": "parent",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/AccountProfilePage.test.js",
-      "source_location": "L33",
+      "source_location": "L43",
       "_origin": "ast",
       "id": "pet_parent_accountprofilepage_test_parent",
       "community": 116,
@@ -5541,7 +5641,7 @@
       "label": "renderAccount()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/AccountProfilePage.test.js",
-      "source_location": "L43",
+      "source_location": "L53",
       "_origin": "ast",
       "id": "pet_parent_accountprofilepage_test_renderaccount",
       "community": 116,
@@ -5554,7 +5654,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "pet_parent_apitestpage",
-      "community": 153,
+      "community": 156,
       "norm_label": "apitestpage.js"
     },
     {
@@ -5564,7 +5664,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "pet_parent_apitestpage_calls",
-      "community": 153,
+      "community": 156,
       "norm_label": "calls"
     },
     {
@@ -5574,7 +5674,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "pet_parent_apitestpage_resultblock",
-      "community": 153,
+      "community": 156,
       "norm_label": "resultblock()"
     },
     {
@@ -5584,7 +5684,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "pet_parent_apitestpage_apitestpage",
-      "community": 153,
+      "community": 156,
       "norm_label": "apitestpage()"
     },
     {
@@ -5621,7 +5721,7 @@
       "label": "WEEKDAYS",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L58",
+      "source_location": "L59",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_weekdays",
       "community": 68,
@@ -5631,7 +5731,7 @@
       "label": "SHORT_MONTHS",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L59",
+      "source_location": "L60",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_short_months",
       "community": 68,
@@ -5641,7 +5741,7 @@
       "label": "BOOKABLE_KINDS",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L73",
+      "source_location": "L74",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_bookable_kinds",
       "community": 68,
@@ -5651,7 +5751,7 @@
       "label": "SERVICE_ICON_SRC",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L76",
+      "source_location": "L77",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_service_icon_src",
       "community": 68,
@@ -5661,7 +5761,7 @@
       "label": "SERVICE_ICONS",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L81",
+      "source_location": "L82",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_service_icons",
       "community": 68,
@@ -5671,7 +5771,7 @@
       "label": "SERVICE_SUBTITLES",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L86",
+      "source_location": "L87",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_service_subtitles",
       "community": 68,
@@ -5681,7 +5781,7 @@
       "label": "panelSx",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L93",
+      "source_location": "L94",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_panelsx",
       "community": 68,
@@ -5691,7 +5791,7 @@
       "label": "choiceCardSx()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L100",
+      "source_location": "L101",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_choicecardsx",
       "community": 68,
@@ -5701,7 +5801,7 @@
       "label": "BookingIcon()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L119",
+      "source_location": "L120",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_bookingicon",
       "community": 68,
@@ -5711,7 +5811,7 @@
       "label": "householdLabel()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L135",
+      "source_location": "L136",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_householdlabel",
       "community": 68,
@@ -5721,7 +5821,7 @@
       "label": "isSelectable()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L140",
+      "source_location": "L142",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_isselectable",
       "community": 68,
@@ -5731,7 +5831,7 @@
       "label": "prettyDate()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L144",
+      "source_location": "L146",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_prettydate",
       "community": 68,
@@ -5741,7 +5841,7 @@
       "label": "formatStayDates()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L152",
+      "source_location": "L154",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_formatstaydates",
       "community": 68,
@@ -5751,7 +5851,7 @@
       "label": "rangeSummary()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L169",
+      "source_location": "L171",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_rangesummary",
       "community": 68,
@@ -5761,7 +5861,7 @@
       "label": "rangeHelper()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L177",
+      "source_location": "L179",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_rangehelper",
       "community": 68,
@@ -5771,7 +5871,7 @@
       "label": "joinNames()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L184",
+      "source_location": "L186",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_joinnames",
       "community": 68,
@@ -5781,7 +5881,7 @@
       "label": "selectedDogLabel()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L190",
+      "source_location": "L192",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_selecteddoglabel",
       "community": 68,
@@ -5791,7 +5891,7 @@
       "label": "initialsFor()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L194",
+      "source_location": "L196",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_initialsfor",
       "community": 68,
@@ -5801,7 +5901,7 @@
       "label": "dayAppearance()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L206",
+      "source_location": "L208",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_dayappearance",
       "community": 68,
@@ -5811,7 +5911,7 @@
       "label": "mergeDays()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L242",
+      "source_location": "L244",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_mergedays",
       "community": 68,
@@ -5821,7 +5921,7 @@
       "label": "PageIntro()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L250",
+      "source_location": "L252",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_pageintro",
       "community": 68,
@@ -5831,7 +5931,7 @@
       "label": "StepHeading()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L313",
+      "source_location": "L315",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_stepheading",
       "community": 68,
@@ -5841,7 +5941,7 @@
       "label": "DogAvatar()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L353",
+      "source_location": "L355",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_dogavatar",
       "community": 68,
@@ -5851,7 +5951,7 @@
       "label": "DogChoice()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L397",
+      "source_location": "L399",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_dogchoice",
       "community": 68,
@@ -5861,7 +5961,7 @@
       "label": "ServiceChoice()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L451",
+      "source_location": "L453",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_servicechoice",
       "community": 68,
@@ -5871,7 +5971,7 @@
       "label": "MonthGrid()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L504",
+      "source_location": "L506",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_monthgrid",
       "community": 68,
@@ -5881,7 +5981,7 @@
       "label": "DateLegend()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L618",
+      "source_location": "L620",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_datelegend",
       "community": 68,
@@ -5891,7 +5991,7 @@
       "label": "SummaryRow()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L649",
+      "source_location": "L651",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_summaryrow",
       "community": 68,
@@ -5901,7 +6001,7 @@
       "label": "RequestSummary()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L674",
+      "source_location": "L676",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_requestsummary",
       "community": 68,
@@ -5911,7 +6011,7 @@
       "label": "stepRuleSx",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L832",
+      "source_location": "L834",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_steprulesx",
       "community": 68,
@@ -5921,7 +6021,7 @@
       "label": "BookStayPage()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/BookStayPage.js",
-      "source_location": "L838",
+      "source_location": "L840",
       "_origin": "ast",
       "id": "pet_parent_bookstaypage_bookstaypage",
       "community": 68,
@@ -5974,7 +6074,7 @@
       "source_location": "L57",
       "_origin": "ast",
       "id": "pet_parent_clientprofileview_photoerrormessage",
-      "community": 34,
+      "community": 69,
       "norm_label": "photoerrormessage()"
     },
     {
@@ -5988,10 +6088,20 @@
       "norm_label": "parentname()"
     },
     {
-      "label": "CARD_SHELL_SX",
+      "label": "dogsEmptyCopy()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/ClientProfileView.js",
       "source_location": "L66",
+      "_origin": "ast",
+      "id": "pet_parent_clientprofileview_dogsemptycopy",
+      "community": 69,
+      "norm_label": "dogsemptycopy()"
+    },
+    {
+      "label": "CARD_SHELL_SX",
+      "file_type": "code",
+      "source_file": "frontend/components/pet-parent/ClientProfileView.js",
+      "source_location": "L72",
       "_origin": "ast",
       "id": "pet_parent_clientprofileview_card_shell_sx",
       "community": 69,
@@ -6001,7 +6111,7 @@
       "label": "ClientProfileView()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/ClientProfileView.js",
-      "source_location": "L78",
+      "source_location": "L84",
       "_origin": "ast",
       "id": "pet_parent_clientprofileview_clientprofileview",
       "community": 69,
@@ -6024,7 +6134,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "pet_parent_dogcard_photoerrormessage",
-      "community": 34,
+      "community": 69,
       "norm_label": "photoerrormessage()"
     },
     {
@@ -6054,7 +6164,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "pet_parent_dogform",
-      "community": 69,
+      "community": 161,
       "norm_label": "dogform.js"
     },
     {
@@ -6064,7 +6174,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "pet_parent_dogform_sex_options",
-      "community": 69,
+      "community": 161,
       "norm_label": "sex_options"
     },
     {
@@ -6074,7 +6184,7 @@
       "source_location": "L13",
       "_origin": "ast",
       "id": "pet_parent_dogform_top_text_fields",
-      "community": 69,
+      "community": 161,
       "norm_label": "top_text_fields"
     },
     {
@@ -6084,7 +6194,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "pet_parent_dogform_multiline_fields",
-      "community": 69,
+      "community": 161,
       "norm_label": "multiline_fields"
     },
     {
@@ -6094,7 +6204,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "pet_parent_dogform_toformstate",
-      "community": 69,
+      "community": 161,
       "norm_label": "toformstate()"
     },
     {
@@ -6104,7 +6214,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "pet_parent_dogform_dogform",
-      "community": 69,
+      "community": 161,
       "norm_label": "dogform()"
     },
     {
@@ -6274,7 +6384,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "pet_parent_profilephoto_usedaycarephoto",
-      "community": 68,
+      "community": 157,
       "norm_label": "usedaycarephoto()"
     },
     {
@@ -6331,10 +6441,10 @@
       "label": "YourStays()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/YourStays.js",
-      "source_location": "L11",
+      "source_location": "L12",
       "_origin": "ast",
       "id": "pet_parent_yourstays_yourstays",
-      "community": 116,
+      "community": 153,
       "norm_label": "yourstays()"
     },
     {
@@ -6488,10 +6598,20 @@
       "norm_label": "availabilityfailuremessage()"
     },
     {
+      "label": "nextStayRange()",
+      "file_type": "code",
+      "source_file": "frontend/components/pet-parent/booking-dates.js",
+      "source_location": "L135",
+      "_origin": "ast",
+      "id": "pet_parent_booking_dates_nextstayrange",
+      "community": 68,
+      "norm_label": "nextstayrange()"
+    },
+    {
       "label": "rangeBlockMessage()",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/booking-dates.js",
-      "source_location": "L125",
+      "source_location": "L142",
       "_origin": "ast",
       "id": "pet_parent_booking_dates_rangeblockmessage",
       "community": 68,
@@ -6511,7 +6631,7 @@
       "label": "open",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/booking-dates.test.js",
-      "source_location": "L18",
+      "source_location": "L19",
       "_origin": "ast",
       "id": "pet_parent_booking_dates_test_open",
       "community": 68,
@@ -6521,7 +6641,7 @@
       "label": "joinable",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/booking-dates.test.js",
-      "source_location": "L19",
+      "source_location": "L20",
       "_origin": "ast",
       "id": "pet_parent_booking_dates_test_joinable",
       "community": 68,
@@ -6531,7 +6651,7 @@
       "label": "booked",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/booking-dates.test.js",
-      "source_location": "L20",
+      "source_location": "L21",
       "_origin": "ast",
       "id": "pet_parent_booking_dates_test_booked",
       "community": 68,
@@ -6541,7 +6661,7 @@
       "label": "closed",
       "file_type": "code",
       "source_file": "frontend/components/pet-parent/booking-dates.test.js",
-      "source_location": "L21",
+      "source_location": "L22",
       "_origin": "ast",
       "id": "pet_parent_booking_dates_test_closed",
       "community": 68,
@@ -6684,7 +6804,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "pet_parent_pet_parent_styles_secondary_button_sx",
-      "community": 160,
+      "community": 153,
       "norm_label": "secondary_button_sx"
     },
     {
@@ -6761,7 +6881,7 @@
       "label": "nameLookup()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskBookingsTab.js",
-      "source_location": "L51",
+      "source_location": "L52",
       "_origin": "ast",
       "id": "staff_deskbookingstab_namelookup",
       "community": 143,
@@ -6771,7 +6891,7 @@
       "label": "formatStayDate()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskBookingsTab.js",
-      "source_location": "L56",
+      "source_location": "L57",
       "_origin": "ast",
       "id": "staff_deskbookingstab_formatstaydate",
       "community": 143,
@@ -6781,7 +6901,7 @@
       "label": "perUnitLabel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskBookingsTab.js",
-      "source_location": "L60",
+      "source_location": "L61",
       "_origin": "ast",
       "id": "staff_deskbookingstab_perunitlabel",
       "community": 143,
@@ -6791,7 +6911,7 @@
       "label": "StayFact()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskBookingsTab.js",
-      "source_location": "L66",
+      "source_location": "L67",
       "_origin": "ast",
       "id": "staff_deskbookingstab_stayfact",
       "community": 143,
@@ -6801,7 +6921,7 @@
       "label": "StayCard()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskBookingsTab.js",
-      "source_location": "L94",
+      "source_location": "L95",
       "_origin": "ast",
       "id": "staff_deskbookingstab_staycard",
       "community": 143,
@@ -6811,7 +6931,7 @@
       "label": "DeskBookingsTab()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskBookingsTab.js",
-      "source_location": "L414",
+      "source_location": "L433",
       "_origin": "ast",
       "id": "staff_deskbookingstab_deskbookingstab",
       "community": 168,
@@ -6864,7 +6984,7 @@
       "source_location": "L75",
       "_origin": "ast",
       "id": "staff_deskdialogs_usedialogform",
-      "community": 143,
+      "community": 118,
       "norm_label": "usedialogform()"
     },
     {
@@ -6874,7 +6994,7 @@
       "source_location": "L131",
       "_origin": "ast",
       "id": "staff_deskdialogs_householddialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "householddialog()"
     },
     {
@@ -6904,7 +7024,7 @@
       "source_location": "L238",
       "_origin": "ast",
       "id": "staff_deskdialogs_dogdialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "dogdialog()"
     },
     {
@@ -6914,7 +7034,7 @@
       "source_location": "L329",
       "_origin": "ast",
       "id": "staff_deskdialogs_staydialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "staydialog()"
     },
     {
@@ -6924,7 +7044,7 @@
       "source_location": "L491",
       "_origin": "ast",
       "id": "staff_deskdialogs_holidaydialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "holidaydialog()"
     },
     {
@@ -6934,7 +7054,7 @@
       "source_location": "L583",
       "_origin": "ast",
       "id": "staff_deskdialogs_servicedialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "servicedialog()"
     },
     {
@@ -6944,7 +7064,7 @@
       "source_location": "L729",
       "_origin": "ast",
       "id": "staff_deskdialogs_extradialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "extradialog()"
     },
     {
@@ -6954,7 +7074,7 @@
       "source_location": "L790",
       "_origin": "ast",
       "id": "staff_deskdialogs_editstaydialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "editstaydialog()"
     },
     {
@@ -6964,7 +7084,7 @@
       "source_location": "L969",
       "_origin": "ast",
       "id": "staff_deskdialogs_timestampdialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "timestampdialog()"
     },
     {
@@ -6974,7 +7094,7 @@
       "source_location": "L1021",
       "_origin": "ast",
       "id": "staff_deskdialogs_addbookingextradialog",
-      "community": 143,
+      "community": 118,
       "norm_label": "addbookingextradialog()"
     },
     {
@@ -7014,7 +7134,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "staff_deskholidaystab_holidayrow",
-      "community": 166,
+      "community": 118,
       "norm_label": "holidayrow()"
     },
     {
@@ -7024,7 +7144,7 @@
       "source_location": "L78",
       "_origin": "ast",
       "id": "staff_deskholidaystab_deskholidaystab",
-      "community": 168,
+      "community": 4,
       "norm_label": "deskholidaystab()"
     },
     {
@@ -7041,31 +7161,51 @@
       "label": "ActionMenu()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskHouseholdsTab.js",
-      "source_location": "L58",
+      "source_location": "L59",
       "_origin": "ast",
       "id": "staff_deskhouseholdstab_actionmenu",
-      "community": 168,
+      "community": 34,
       "norm_label": "actionmenu()"
     },
     {
       "label": "HouseholdAvatar()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskHouseholdsTab.js",
-      "source_location": "L116",
+      "source_location": "L117",
       "_origin": "ast",
       "id": "staff_deskhouseholdstab_householdavatar",
-      "community": 68,
+      "community": 166,
       "norm_label": "householdavatar()"
     },
     {
       "label": "DeskHouseholdsTab()",
       "file_type": "code",
       "source_file": "frontend/components/staff/DeskHouseholdsTab.js",
-      "source_location": "L142",
+      "source_location": "L143",
       "_origin": "ast",
       "id": "staff_deskhouseholdstab_deskhouseholdstab",
       "community": 166,
       "norm_label": "deskhouseholdstab()"
+    },
+    {
+      "label": "DeskMessagesTab.js",
+      "file_type": "code",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L1",
+      "_origin": "ast",
+      "id": "staff_deskmessagestab",
+      "community": 166,
+      "norm_label": "deskmessagestab.js"
+    },
+    {
+      "label": "DeskMessagesTab()",
+      "file_type": "code",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L12",
+      "_origin": "ast",
+      "id": "staff_deskmessagestab_deskmessagestab",
+      "community": 168,
+      "norm_label": "deskmessagestab()"
     },
     {
       "label": "DeskParts.js",
@@ -7084,7 +7224,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "staff_deskparts_stacksx",
-      "community": 143,
+      "community": 118,
       "norm_label": "stacksx()"
     },
     {
@@ -7104,7 +7244,7 @@
       "source_location": "L53",
       "_origin": "ast",
       "id": "staff_deskparts_tonesx",
-      "community": 168,
+      "community": 34,
       "norm_label": "tonesx()"
     },
     {
@@ -7684,7 +7824,7 @@
       "source_location": "L257",
       "_origin": "ast",
       "id": "staff_staffcalendarpage_staffcalendarpage",
-      "community": 4,
+      "community": 168,
       "norm_label": "staffcalendarpage()"
     },
     {
@@ -7741,7 +7881,7 @@
       "label": "HomeSlidesPanel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.js",
-      "source_location": "L37",
+      "source_location": "L39",
       "_origin": "ast",
       "id": "staff_staffdeskpage_homeslidespanel",
       "community": 168,
@@ -7751,7 +7891,7 @@
       "label": "GalleryPanel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.js",
-      "source_location": "L50",
+      "source_location": "L52",
       "_origin": "ast",
       "id": "staff_staffdeskpage_gallerypanel",
       "community": 168,
@@ -7761,7 +7901,7 @@
       "label": "TABS",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.js",
-      "source_location": "L63",
+      "source_location": "L65",
       "_origin": "ast",
       "id": "staff_staffdeskpage_tabs",
       "community": 168,
@@ -7771,7 +7911,7 @@
       "label": "tabFromUrl()",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.js",
-      "source_location": "L78",
+      "source_location": "L81",
       "_origin": "ast",
       "id": "staff_staffdeskpage_tabfromurl",
       "community": 168,
@@ -7781,20 +7921,20 @@
       "label": "StatCard()",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.js",
-      "source_location": "L84",
+      "source_location": "L87",
       "_origin": "ast",
       "id": "staff_staffdeskpage_statcard",
-      "community": 168,
+      "community": 4,
       "norm_label": "statcard()"
     },
     {
       "label": "StaffDeskPage()",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.js",
-      "source_location": "L148",
+      "source_location": "L151",
       "_origin": "ast",
       "id": "staff_staffdeskpage_staffdeskpage",
-      "community": 4,
+      "community": 168,
       "norm_label": "staffdeskpage()"
     },
     {
@@ -7811,7 +7951,7 @@
       "label": "confirmFrame()",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.test.js",
-      "source_location": "L46",
+      "source_location": "L50",
       "_origin": "ast",
       "id": "staff_staffdeskpage_test_confirmframe",
       "community": 168,
@@ -7821,7 +7961,7 @@
       "label": "ada",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.test.js",
-      "source_location": "L103",
+      "source_location": "L110",
       "_origin": "ast",
       "id": "staff_staffdeskpage_test_ada",
       "community": 168,
@@ -7831,7 +7971,7 @@
       "label": "request",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.test.js",
-      "source_location": "L104",
+      "source_location": "L111",
       "_origin": "ast",
       "id": "staff_staffdeskpage_test_request",
       "community": 168,
@@ -7841,7 +7981,7 @@
       "label": "renderDesk()",
       "file_type": "code",
       "source_file": "frontend/components/staff/StaffDeskPage.test.js",
-      "source_location": "L114",
+      "source_location": "L121",
       "_origin": "ast",
       "id": "staff_staffdeskpage_test_renderdesk",
       "community": 168,
@@ -7904,7 +8044,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "staff_staffpageshell",
-      "community": 168,
+      "community": 34,
       "norm_label": "staffpageshell.js"
     },
     {
@@ -7914,7 +8054,7 @@
       "source_location": "L22",
       "_origin": "ast",
       "id": "staff_staffpageshell_staffpageshell",
-      "community": 168,
+      "community": 156,
       "norm_label": "staffpageshell()"
     },
     {
@@ -7964,7 +8104,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "staff_staydocumentsmenu",
-      "community": 168,
+      "community": 34,
       "norm_label": "staydocumentsmenu.js"
     },
     {
@@ -7974,7 +8114,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "staff_staydocumentsmenu_emails",
-      "community": 168,
+      "community": 34,
       "norm_label": "emails"
     },
     {
@@ -7984,7 +8124,7 @@
       "source_location": "L17",
       "_origin": "ast",
       "id": "staff_staydocumentsmenu_previewfailuremessage",
-      "community": 168,
+      "community": 34,
       "norm_label": "previewfailuremessage()"
     },
     {
@@ -7994,7 +8134,7 @@
       "source_location": "L31",
       "_origin": "ast",
       "id": "staff_staydocumentsmenu_writehtmlpreview",
-      "community": 168,
+      "community": 34,
       "norm_label": "writehtmlpreview()"
     },
     {
@@ -8004,7 +8144,7 @@
       "source_location": "L44",
       "_origin": "ast",
       "id": "staff_staydocumentsmenu_menupapersx",
-      "community": 168,
+      "community": 34,
       "norm_label": "menupapersx()"
     },
     {
@@ -8014,7 +8154,7 @@
       "source_location": "L54",
       "_origin": "ast",
       "id": "staff_staydocumentsmenu_submenuorigin",
-      "community": 168,
+      "community": 34,
       "norm_label": "submenuorigin()"
     },
     {
@@ -8024,7 +8164,7 @@
       "source_location": "L61",
       "_origin": "ast",
       "id": "staff_staydocumentsmenu_staydocumentsmenu",
-      "community": 168,
+      "community": 34,
       "norm_label": "staydocumentsmenu()"
     },
     {
@@ -8094,7 +8234,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "staff_site_image_styles",
-      "community": 168,
+      "community": 34,
       "norm_label": "site-image-styles.js"
     },
     {
@@ -8104,7 +8244,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "staff_site_image_styles_hairline",
-      "community": 168,
+      "community": 34,
       "norm_label": "hairline()"
     },
     {
@@ -8114,7 +8254,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "staff_site_image_styles_pillbase",
-      "community": 168,
+      "community": 34,
       "norm_label": "pillbase"
     },
     {
@@ -8124,7 +8264,7 @@
       "source_location": "L20",
       "_origin": "ast",
       "id": "staff_site_image_styles_accentfilledsx",
-      "community": 168,
+      "community": 34,
       "norm_label": "accentfilledsx"
     },
     {
@@ -8144,7 +8284,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "staff_site_image_styles_removefilledsx",
-      "community": 168,
+      "community": 34,
       "norm_label": "removefilledsx"
     },
     {
@@ -8154,7 +8294,7 @@
       "source_location": "L46",
       "_origin": "ast",
       "id": "staff_site_image_styles_dialogpapersx",
-      "community": 168,
+      "community": 34,
       "norm_label": "dialogpapersx"
     },
     {
@@ -8164,7 +8304,7 @@
       "source_location": "L52",
       "_origin": "ast",
       "id": "staff_site_image_styles_cardsx",
-      "community": 168,
+      "community": 4,
       "norm_label": "cardsx()"
     },
     {
@@ -8174,7 +8314,7 @@
       "source_location": "L64",
       "_origin": "ast",
       "id": "staff_site_image_styles_cardiconsx",
-      "community": 168,
+      "community": 34,
       "norm_label": "cardiconsx()"
     },
     {
@@ -8184,7 +8324,7 @@
       "source_location": "L77",
       "_origin": "ast",
       "id": "staff_site_image_styles_visuallyhiddeninputsx",
-      "community": 168,
+      "community": 34,
       "norm_label": "visuallyhiddeninputsx"
     },
     {
@@ -8194,7 +8334,7 @@
       "source_location": "L90",
       "_origin": "ast",
       "id": "staff_site_image_styles_utilitybuttonsx",
-      "community": 168,
+      "community": 34,
       "norm_label": "utilitybuttonsx()"
     },
     {
@@ -8204,7 +8344,7 @@
       "source_location": "L106",
       "_origin": "ast",
       "id": "staff_site_image_styles_stafftabssx",
-      "community": 168,
+      "community": 34,
       "norm_label": "stafftabssx()"
     },
     {
@@ -8214,7 +8354,7 @@
       "source_location": "L120",
       "_origin": "ast",
       "id": "staff_site_image_styles_stafftabsx",
-      "community": 168,
+      "community": 34,
       "norm_label": "stafftabsx"
     },
     {
@@ -8474,7 +8614,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "staff_staff_desk_staffdeskredirectpath",
-      "community": 4,
+      "community": 168,
       "norm_label": "staffdeskredirectpath()"
     },
     {
@@ -8514,7 +8654,7 @@
       "source_location": "L58",
       "_origin": "ast",
       "id": "staff_staff_desk_holidaykindlabel",
-      "community": 166,
+      "community": 118,
       "norm_label": "holidaykindlabel()"
     },
     {
@@ -8554,7 +8694,7 @@
       "source_location": "L97",
       "_origin": "ast",
       "id": "staff_staff_desk_asrecordlist",
-      "community": 4,
+      "community": 168,
       "norm_label": "asrecordlist()"
     },
     {
@@ -8564,14 +8704,34 @@
       "source_location": "L101",
       "_origin": "ast",
       "id": "staff_staff_desk_householdlabel",
-      "community": 166,
+      "community": 125,
       "norm_label": "householdlabel()"
+    },
+    {
+      "label": "householdOptionLabel()",
+      "file_type": "code",
+      "source_file": "frontend/components/staff/staff-desk.js",
+      "source_location": "L107",
+      "_origin": "ast",
+      "id": "staff_staff_desk_householdoptionlabel",
+      "community": 125,
+      "norm_label": "householdoptionlabel()"
+    },
+    {
+      "label": "selectedHouseholdId()",
+      "file_type": "code",
+      "source_file": "frontend/components/staff/staff-desk.js",
+      "source_location": "L120",
+      "_origin": "ast",
+      "id": "staff_staff_desk_selectedhouseholdid",
+      "community": 125,
+      "norm_label": "selectedhouseholdid()"
     },
     {
       "label": "BOOKING_STATUS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L109",
+      "source_location": "L128",
       "_origin": "ast",
       "id": "staff_staff_desk_booking_status",
       "community": 125,
@@ -8581,7 +8741,7 @@
       "label": "bookingStatusLabel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L118",
+      "source_location": "L137",
       "_origin": "ast",
       "id": "staff_staff_desk_bookingstatuslabel",
       "community": 166,
@@ -8591,7 +8751,7 @@
       "label": "bookingActions()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L127",
+      "source_location": "L146",
       "_origin": "ast",
       "id": "staff_staff_desk_bookingactions",
       "community": 143,
@@ -8601,7 +8761,7 @@
       "label": "BOOKING_FILTERS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L146",
+      "source_location": "L165",
       "_origin": "ast",
       "id": "staff_staff_desk_booking_filters",
       "community": 143,
@@ -8611,7 +8771,7 @@
       "label": "bookingMatchesFilter()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L153",
+      "source_location": "L172",
       "_origin": "ast",
       "id": "staff_staff_desk_bookingmatchesfilter",
       "community": 143,
@@ -8621,7 +8781,7 @@
       "label": "STATUS_ORDER",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L159",
+      "source_location": "L178",
       "_origin": "ast",
       "id": "staff_staff_desk_status_order",
       "community": 125,
@@ -8631,7 +8791,7 @@
       "label": "sortBookings()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L162",
+      "source_location": "L181",
       "_origin": "ast",
       "id": "staff_staff_desk_sortbookings",
       "community": 166,
@@ -8641,7 +8801,7 @@
       "label": "todayIso()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L175",
+      "source_location": "L194",
       "_origin": "ast",
       "id": "staff_staff_desk_todayiso",
       "community": 4,
@@ -8651,7 +8811,7 @@
       "label": "dogsInCareOn()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L181",
+      "source_location": "L200",
       "_origin": "ast",
       "id": "staff_staff_desk_dogsincareon",
       "community": 168,
@@ -8661,7 +8821,7 @@
       "label": "MONTHS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L192",
+      "source_location": "L211",
       "_origin": "ast",
       "id": "staff_staff_desk_months",
       "community": 125,
@@ -8671,17 +8831,17 @@
       "label": "splitIso()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L194",
+      "source_location": "L213",
       "_origin": "ast",
       "id": "staff_staff_desk_splitiso",
-      "community": 143,
+      "community": 4,
       "norm_label": "splitiso()"
     },
     {
       "label": "formatDateRange()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L204",
+      "source_location": "L223",
       "_origin": "ast",
       "id": "staff_staff_desk_formatdaterange",
       "community": 4,
@@ -8691,17 +8851,17 @@
       "label": "daySpan()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L216",
+      "source_location": "L235",
       "_origin": "ast",
       "id": "staff_staff_desk_dayspan",
-      "community": 143,
+      "community": 118,
       "norm_label": "dayspan()"
     },
     {
       "label": "moneyLabel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L225",
+      "source_location": "L244",
       "_origin": "ast",
       "id": "staff_staff_desk_moneylabel",
       "community": 143,
@@ -8711,7 +8871,7 @@
       "label": "formatTimestamp()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L232",
+      "source_location": "L251",
       "_origin": "ast",
       "id": "staff_staff_desk_formattimestamp",
       "community": 143,
@@ -8721,7 +8881,7 @@
       "label": "timestampInputValue()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L240",
+      "source_location": "L259",
       "_origin": "ast",
       "id": "staff_staff_desk_timestampinputvalue",
       "community": 125,
@@ -8731,7 +8891,7 @@
       "label": "timestampPayloadValue()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L251",
+      "source_location": "L270",
       "_origin": "ast",
       "id": "staff_staff_desk_timestamppayloadvalue",
       "community": 125,
@@ -8741,7 +8901,7 @@
       "label": "timestampFormState()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L259",
+      "source_location": "L278",
       "_origin": "ast",
       "id": "staff_staff_desk_timestampformstate",
       "community": 125,
@@ -8751,7 +8911,7 @@
       "label": "timestampFormError()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L266",
+      "source_location": "L285",
       "_origin": "ast",
       "id": "staff_staff_desk_timestampformerror",
       "community": 125,
@@ -8761,7 +8921,7 @@
       "label": "timestampPayload()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L273",
+      "source_location": "L292",
       "_origin": "ast",
       "id": "staff_staff_desk_timestamppayload",
       "community": 125,
@@ -8771,7 +8931,7 @@
       "label": "HOUSEHOLD_FIELDS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L284",
+      "source_location": "L303",
       "_origin": "ast",
       "id": "staff_staff_desk_household_fields",
       "community": 125,
@@ -8781,7 +8941,7 @@
       "label": "householdFormState()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L294",
+      "source_location": "L313",
       "_origin": "ast",
       "id": "staff_staff_desk_householdformstate",
       "community": 125,
@@ -8791,7 +8951,7 @@
       "label": "householdFormError()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L303",
+      "source_location": "L322",
       "_origin": "ast",
       "id": "staff_staff_desk_householdformerror",
       "community": 125,
@@ -8801,7 +8961,7 @@
       "label": "householdPayload()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L315",
+      "source_location": "L334",
       "_origin": "ast",
       "id": "staff_staff_desk_householdpayload",
       "community": 125,
@@ -8811,7 +8971,7 @@
       "label": "householdMatches()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L330",
+      "source_location": "L349",
       "_origin": "ast",
       "id": "staff_staff_desk_householdmatches",
       "community": 125,
@@ -8821,17 +8981,17 @@
       "label": "householdInitials()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L349",
+      "source_location": "L368",
       "_origin": "ast",
       "id": "staff_staff_desk_householdinitials",
-      "community": 68,
+      "community": 166,
       "norm_label": "householdinitials()"
     },
     {
       "label": "SERVICE_KINDS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L363",
+      "source_location": "L382",
       "_origin": "ast",
       "id": "staff_staff_desk_service_kinds",
       "community": 125,
@@ -8841,7 +9001,7 @@
       "label": "RATE_UNITS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L370",
+      "source_location": "L389",
       "_origin": "ast",
       "id": "staff_staff_desk_rate_units",
       "community": 125,
@@ -8851,7 +9011,7 @@
       "label": "serviceKindLabel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L376",
+      "source_location": "L395",
       "_origin": "ast",
       "id": "staff_staff_desk_servicekindlabel",
       "community": 125,
@@ -8861,7 +9021,7 @@
       "label": "rateLabel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L380",
+      "source_location": "L399",
       "_origin": "ast",
       "id": "staff_staff_desk_ratelabel",
       "community": 125,
@@ -8871,7 +9031,7 @@
       "label": "slugify()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L388",
+      "source_location": "L407",
       "_origin": "ast",
       "id": "staff_staff_desk_slugify",
       "community": 125,
@@ -8881,7 +9041,7 @@
       "label": "SERVICE_TIME_FIELDS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L399",
+      "source_location": "L418",
       "_origin": "ast",
       "id": "staff_staff_desk_service_time_fields",
       "community": 125,
@@ -8891,7 +9051,7 @@
       "label": "toTimeInput()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L407",
+      "source_location": "L426",
       "_origin": "ast",
       "id": "staff_staff_desk_totimeinput",
       "community": 125,
@@ -8901,7 +9061,7 @@
       "label": "toTimePayload()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L413",
+      "source_location": "L432",
       "_origin": "ast",
       "id": "staff_staff_desk_totimepayload",
       "community": 125,
@@ -8911,7 +9071,7 @@
       "label": "isSameDayStay()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L420",
+      "source_location": "L439",
       "_origin": "ast",
       "id": "staff_staff_desk_issamedaystay",
       "community": 125,
@@ -8921,17 +9081,17 @@
       "label": "serviceKindOf()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L425",
+      "source_location": "L444",
       "_origin": "ast",
       "id": "staff_staff_desk_servicekindof",
-      "community": 143,
+      "community": 118,
       "norm_label": "servicekindof()"
     },
     {
       "label": "stayEditServiceOptions()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L435",
+      "source_location": "L454",
       "_origin": "ast",
       "id": "staff_staff_desk_stayeditserviceoptions",
       "community": 125,
@@ -8941,7 +9101,7 @@
       "label": "stayEditFormState()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L444",
+      "source_location": "L463",
       "_origin": "ast",
       "id": "staff_staff_desk_stayeditformstate",
       "community": 125,
@@ -8951,7 +9111,7 @@
       "label": "withStayCheckout()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L461",
+      "source_location": "L480",
       "_origin": "ast",
       "id": "staff_staff_desk_withstaycheckout",
       "community": 125,
@@ -8961,7 +9121,7 @@
       "label": "stayWindowError()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L466",
+      "source_location": "L485",
       "_origin": "ast",
       "id": "staff_staff_desk_staywindowerror",
       "community": 125,
@@ -8971,7 +9131,7 @@
       "label": "stayEditFormError()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L480",
+      "source_location": "L499",
       "_origin": "ast",
       "id": "staff_staff_desk_stayeditformerror",
       "community": 125,
@@ -8981,7 +9141,7 @@
       "label": "stayEditPayload()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L515",
+      "source_location": "L534",
       "_origin": "ast",
       "id": "staff_staff_desk_stayeditpayload",
       "community": 125,
@@ -8991,7 +9151,7 @@
       "label": "parseTimeOfDay()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L535",
+      "source_location": "L554",
       "_origin": "ast",
       "id": "staff_staff_desk_parsetimeofday",
       "community": 125,
@@ -9001,7 +9161,7 @@
       "label": "formatTimeOfDay()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L542",
+      "source_location": "L561",
       "_origin": "ast",
       "id": "staff_staff_desk_formattimeofday",
       "community": 125,
@@ -9011,7 +9171,7 @@
       "label": "formatWindow()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L551",
+      "source_location": "L570",
       "_origin": "ast",
       "id": "staff_staff_desk_formatwindow",
       "community": 143,
@@ -9021,7 +9181,7 @@
       "label": "serviceFormState()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L558",
+      "source_location": "L577",
       "_origin": "ast",
       "id": "staff_staff_desk_serviceformstate",
       "community": 125,
@@ -9031,7 +9191,7 @@
       "label": "serviceFormError()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L574",
+      "source_location": "L593",
       "_origin": "ast",
       "id": "staff_staff_desk_serviceformerror",
       "community": 125,
@@ -9041,7 +9201,7 @@
       "label": "servicePayload()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L588",
+      "source_location": "L607",
       "_origin": "ast",
       "id": "staff_staff_desk_servicepayload",
       "community": 125,
@@ -9051,7 +9211,7 @@
       "label": "EXTRA_KINDS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L607",
+      "source_location": "L626",
       "_origin": "ast",
       "id": "staff_staff_desk_extra_kinds",
       "community": 125,
@@ -9061,7 +9221,7 @@
       "label": "extraKindLabel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L612",
+      "source_location": "L631",
       "_origin": "ast",
       "id": "staff_staff_desk_extrakindlabel",
       "community": 125,
@@ -9071,7 +9231,7 @@
       "label": "extraFormState()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L616",
+      "source_location": "L635",
       "_origin": "ast",
       "id": "staff_staff_desk_extraformstate",
       "community": 125,
@@ -9081,7 +9241,7 @@
       "label": "extraFormError()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L625",
+      "source_location": "L644",
       "_origin": "ast",
       "id": "staff_staff_desk_extraformerror",
       "community": 125,
@@ -9091,7 +9251,7 @@
       "label": "extraPayload()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L635",
+      "source_location": "L654",
       "_origin": "ast",
       "id": "staff_staff_desk_extrapayload",
       "community": 125,
@@ -9101,7 +9261,7 @@
       "label": "bookingExtraFormState()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L647",
+      "source_location": "L666",
       "_origin": "ast",
       "id": "staff_staff_desk_bookingextraformstate",
       "community": 125,
@@ -9111,7 +9271,7 @@
       "label": "bookingExtraFormError()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L651",
+      "source_location": "L670",
       "_origin": "ast",
       "id": "staff_staff_desk_bookingextraformerror",
       "community": 125,
@@ -9121,7 +9281,7 @@
       "label": "bookingExtraPayload()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L660",
+      "source_location": "L679",
       "_origin": "ast",
       "id": "staff_staff_desk_bookingextrapayload",
       "community": 125,
@@ -9131,7 +9291,7 @@
       "label": "bookingExtraLineLabel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L665",
+      "source_location": "L684",
       "_origin": "ast",
       "id": "staff_staff_desk_bookingextralinelabel",
       "community": 143,
@@ -9141,7 +9301,7 @@
       "label": "dogAge()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L673",
+      "source_location": "L692",
       "_origin": "ast",
       "id": "staff_staff_desk_dogage",
       "community": 125,
@@ -9151,7 +9311,7 @@
       "label": "dogSummary()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L686",
+      "source_location": "L705",
       "_origin": "ast",
       "id": "staff_staff_desk_dogsummary",
       "community": 125,
@@ -9161,7 +9321,7 @@
       "label": "VACCINE_KINDS",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L696",
+      "source_location": "L715",
       "_origin": "ast",
       "id": "staff_staff_desk_vaccine_kinds",
       "community": 125,
@@ -9171,7 +9331,7 @@
       "label": "vaccineName()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L703",
+      "source_location": "L722",
       "_origin": "ast",
       "id": "staff_staff_desk_vaccinename",
       "community": 160,
@@ -9181,17 +9341,17 @@
       "label": "vaccineState()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L709",
+      "source_location": "L728",
       "_origin": "ast",
       "id": "staff_staff_desk_vaccinestate",
-      "community": 125,
+      "community": 4,
       "norm_label": "vaccinestate()"
     },
     {
       "label": "CARE_UPDATE_COMPOSER_STATUSES",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L719",
+      "source_location": "L738",
       "_origin": "ast",
       "id": "staff_staff_desk_care_update_composer_statuses",
       "community": 125,
@@ -9201,7 +9361,7 @@
       "label": "dogsOnBooking()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L722",
+      "source_location": "L741",
       "_origin": "ast",
       "id": "staff_staff_desk_dogsonbooking",
       "community": 143,
@@ -9211,7 +9371,7 @@
       "label": "recordedOrBlank()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L731",
+      "source_location": "L750",
       "_origin": "ast",
       "id": "staff_staff_desk_recordedorblank",
       "community": 86,
@@ -9221,7 +9381,7 @@
       "label": "optionalText()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L736",
+      "source_location": "L755",
       "_origin": "ast",
       "id": "staff_staff_desk_optionaltext",
       "community": 125,
@@ -9231,7 +9391,7 @@
       "label": "dogDisplayName()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L741",
+      "source_location": "L760",
       "_origin": "ast",
       "id": "staff_staff_desk_dogdisplayname",
       "community": 125,
@@ -9241,7 +9401,7 @@
       "label": "joinNames()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L745",
+      "source_location": "L764",
       "_origin": "ast",
       "id": "staff_staff_desk_joinnames",
       "community": 125,
@@ -9251,7 +9411,7 @@
       "label": "exclusiveStayLine()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L755",
+      "source_location": "L774",
       "_origin": "ast",
       "id": "staff_staff_desk_exclusivestayline",
       "community": 125,
@@ -9261,7 +9421,7 @@
       "label": "vaccineWarningLines()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L768",
+      "source_location": "L787",
       "_origin": "ast",
       "id": "staff_staff_desk_vaccinewarninglines",
       "community": 125,
@@ -9271,7 +9431,7 @@
       "label": "buildStayCareBrief()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L784",
+      "source_location": "L803",
       "_origin": "ast",
       "id": "staff_staff_desk_buildstaycarebrief",
       "community": 86,
@@ -9281,7 +9441,7 @@
       "label": "canComposeCareUpdate()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L804",
+      "source_location": "L823",
       "_origin": "ast",
       "id": "staff_staff_desk_cancomposecareupdate",
       "community": 86,
@@ -9291,7 +9451,7 @@
       "label": "careUpdateSaveBlocked()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L809",
+      "source_location": "L828",
       "_origin": "ast",
       "id": "staff_staff_desk_careupdatesaveblocked",
       "community": 86,
@@ -9301,7 +9461,7 @@
       "label": "sortCareUpdatesNewest()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L814",
+      "source_location": "L833",
       "_origin": "ast",
       "id": "staff_staff_desk_sortcareupdatesnewest",
       "community": 86,
@@ -9311,7 +9471,7 @@
       "label": "yesNoLabel()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L823",
+      "source_location": "L842",
       "_origin": "ast",
       "id": "staff_staff_desk_yesnolabel",
       "community": 86,
@@ -9321,7 +9481,7 @@
       "label": "careUpdateAnswers()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L827",
+      "source_location": "L846",
       "_origin": "ast",
       "id": "staff_staff_desk_careupdateanswers",
       "community": 86,
@@ -9331,7 +9491,7 @@
       "label": "careUpdateByline()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.js",
-      "source_location": "L837",
+      "source_location": "L856",
       "_origin": "ast",
       "id": "staff_staff_desk_careupdatebyline",
       "community": 86,
@@ -9351,7 +9511,7 @@
       "label": "isoPlusDays()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.test.js",
-      "source_location": "L59",
+      "source_location": "L61",
       "_origin": "ast",
       "id": "staff_staff_desk_test_isoplusdays",
       "community": 125,
@@ -9361,7 +9521,7 @@
       "label": "renderStayCare()",
       "file_type": "code",
       "source_file": "frontend/components/staff/staff-desk.test.js",
-      "source_location": "L66",
+      "source_location": "L68",
       "_origin": "ast",
       "id": "staff_staff_desk_test_renderstaycare",
       "community": 125,
@@ -9374,7 +9534,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "staff_usestaffdeskdata",
-      "community": 4,
+      "community": 168,
       "norm_label": "usestaffdeskdata.js"
     },
     {
@@ -9384,7 +9544,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "staff_usestaffdeskdata_sources",
-      "community": 4,
+      "community": 168,
       "norm_label": "sources"
     },
     {
@@ -9394,7 +9554,7 @@
       "source_location": "L24",
       "_origin": "ast",
       "id": "staff_usestaffdeskdata_empty",
-      "community": 4,
+      "community": 168,
       "norm_label": "empty"
     },
     {
@@ -9404,7 +9564,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "staff_usestaffdeskdata_usestaffdeskdata",
-      "community": 4,
+      "community": 168,
       "norm_label": "usestaffdeskdata()"
     },
     {
@@ -9484,7 +9644,7 @@
       "source_location": "L35",
       "_origin": "ast",
       "id": "consts_marketing_nav_flattennavitemsfordrawer",
-      "community": 0,
+      "community": 155,
       "norm_label": "flattennavitemsfordrawer()"
     },
     {
@@ -9514,7 +9674,7 @@
       "source_location": "L3",
       "_origin": "ast",
       "id": "consts_routes_isexternalhref",
-      "community": 5,
+      "community": 106,
       "norm_label": "isexternalhref()"
     },
     {
@@ -10084,7 +10244,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_jest_setup",
-      "community": 163,
+      "community": 20,
       "norm_label": "jest.setup.js"
     },
     {
@@ -10094,7 +10254,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "frontend_jest_setup_creatematchmedia",
-      "community": 163,
+      "community": 20,
       "norm_label": "creatematchmedia()"
     },
     {
@@ -10244,7 +10404,7 @@
       "source_location": "L149",
       "_origin": "ast",
       "id": "lib_daycareapi_formatapierrors",
-      "community": 34,
+      "community": 69,
       "norm_label": "formatapierrors()"
     },
     {
@@ -10748,10 +10908,60 @@
       "norm_label": "listsitereviews()"
     },
     {
-      "label": "submitContactInquiry()",
+      "label": "getMyConversation()",
       "file_type": "code",
       "source_file": "frontend/lib/daycareApi.js",
       "source_location": "L502",
+      "_origin": "ast",
+      "id": "lib_daycareapi_getmyconversation",
+      "community": 65,
+      "norm_label": "getmyconversation()"
+    },
+    {
+      "label": "sendMyMessage()",
+      "file_type": "code",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L506",
+      "_origin": "ast",
+      "id": "lib_daycareapi_sendmymessage",
+      "community": 65,
+      "norm_label": "sendmymessage()"
+    },
+    {
+      "label": "listConversations()",
+      "file_type": "code",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L510",
+      "_origin": "ast",
+      "id": "lib_daycareapi_listconversations",
+      "community": 65,
+      "norm_label": "listconversations()"
+    },
+    {
+      "label": "getConversation()",
+      "file_type": "code",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L514",
+      "_origin": "ast",
+      "id": "lib_daycareapi_getconversation",
+      "community": 65,
+      "norm_label": "getconversation()"
+    },
+    {
+      "label": "sendStaffMessage()",
+      "file_type": "code",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L522",
+      "_origin": "ast",
+      "id": "lib_daycareapi_sendstaffmessage",
+      "community": 65,
+      "norm_label": "sendstaffmessage()"
+    },
+    {
+      "label": "submitContactInquiry()",
+      "file_type": "code",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L533",
       "_origin": "ast",
       "id": "lib_daycareapi_submitcontactinquiry",
       "community": 65,
@@ -10844,7 +11054,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_next_config",
-      "community": 163,
+      "community": 20,
       "norm_label": "next.config.js"
     },
     {
@@ -10854,7 +11064,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "frontend_next_config_withplugins",
-      "community": 163,
+      "community": 20,
       "norm_label": "withplugins"
     },
     {
@@ -10864,7 +11074,7 @@
       "source_location": "L2",
       "_origin": "ast",
       "id": "frontend_next_config_withimages",
-      "community": 163,
+      "community": 20,
       "norm_label": "withimages"
     },
     {
@@ -10874,7 +11084,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "frontend_next_config_config",
-      "community": 163,
+      "community": 20,
       "norm_label": "config"
     },
     {
@@ -12344,7 +12554,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "gallery_page",
-      "community": 91,
+      "community": 110,
       "norm_label": "page.js"
     },
     {
@@ -12354,7 +12564,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "gallery_page_metadata",
-      "community": 91,
+      "community": 110,
       "norm_label": "metadata"
     },
     {
@@ -12364,7 +12574,7 @@
       "source_location": "L9",
       "_origin": "ast",
       "id": "gallery_page_image_extensions",
-      "community": 91,
+      "community": 110,
       "norm_label": "image_extensions"
     },
     {
@@ -12374,7 +12584,7 @@
       "source_location": "L11",
       "_origin": "ast",
       "id": "gallery_page_listgalleryimages",
-      "community": 91,
+      "community": 110,
       "norm_label": "listgalleryimages()"
     },
     {
@@ -12384,7 +12594,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "gallery_page_galleryroute",
-      "community": 91,
+      "community": 110,
       "norm_label": "galleryroute()"
     },
     {
@@ -12394,7 +12604,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "how_a_stay_works_page",
-      "community": 159,
+      "community": 130,
       "norm_label": "page.js"
     },
     {
@@ -12404,7 +12614,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "how_a_stay_works_page_metadata",
-      "community": 159,
+      "community": 130,
       "norm_label": "metadata"
     },
     {
@@ -12414,7 +12624,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "how_a_stay_works_page_howastayworksroute",
-      "community": 159,
+      "community": 130,
       "norm_label": "howastayworksroute()"
     },
     {
@@ -12484,7 +12694,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "website_page",
-      "community": 177,
+      "community": 109,
       "norm_label": "page.js"
     },
     {
@@ -12494,7 +12704,7 @@
       "source_location": "L4",
       "_origin": "ast",
       "id": "website_page_metadata",
-      "community": 177,
+      "community": 109,
       "norm_label": "metadata"
     },
     {
@@ -12504,7 +12714,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "website_page_homepage",
-      "community": 177,
+      "community": 109,
       "norm_label": "homepage()"
     },
     {
@@ -12574,7 +12784,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_emotioncacheprovider",
-      "community": 109,
+      "community": 66,
       "norm_label": "emotioncacheprovider.js"
     },
     {
@@ -12584,7 +12794,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_emotioncacheprovider_emotioncacheprovider",
-      "community": 109,
+      "community": 66,
       "norm_label": "emotioncacheprovider()"
     },
     {
@@ -12594,7 +12804,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_layout",
-      "community": 109,
+      "community": 66,
       "norm_label": "layout.js"
     },
     {
@@ -12604,7 +12814,7 @@
       "source_location": "L14",
       "_origin": "ast",
       "id": "app_layout_og_image_path",
-      "community": 109,
+      "community": 66,
       "norm_label": "og_image_path"
     },
     {
@@ -12614,7 +12824,7 @@
       "source_location": "L19",
       "_origin": "ast",
       "id": "app_layout_marketingmetadatahost",
-      "community": 174,
+      "community": 109,
       "norm_label": "marketingmetadatahost()"
     },
     {
@@ -12624,7 +12834,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "app_layout_ogimageurl",
-      "community": 174,
+      "community": 109,
       "norm_label": "ogimageurl()"
     },
     {
@@ -12634,7 +12844,7 @@
       "source_location": "L30",
       "_origin": "ast",
       "id": "app_layout_metadatabasefromhost",
-      "community": 174,
+      "community": 109,
       "norm_label": "metadatabasefromhost()"
     },
     {
@@ -12644,7 +12854,7 @@
       "source_location": "L36",
       "_origin": "ast",
       "id": "app_layout_shareimageurl",
-      "community": 109,
+      "community": 66,
       "norm_label": "shareimageurl"
     },
     {
@@ -12654,7 +12864,7 @@
       "source_location": "L38",
       "_origin": "ast",
       "id": "app_layout_metadata",
-      "community": 174,
+      "community": 109,
       "norm_label": "metadata"
     },
     {
@@ -12664,7 +12874,7 @@
       "source_location": "L79",
       "_origin": "ast",
       "id": "app_layout_viewport",
-      "community": 109,
+      "community": 66,
       "norm_label": "viewport"
     },
     {
@@ -12674,7 +12884,7 @@
       "source_location": "L87",
       "_origin": "ast",
       "id": "app_layout_rootlayout",
-      "community": 109,
+      "community": 66,
       "norm_label": "rootlayout()"
     },
     {
@@ -12704,7 +12914,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_providers",
-      "community": 109,
+      "community": 66,
       "norm_label": "providers.js"
     },
     {
@@ -12714,7 +12924,7 @@
       "source_location": "L10",
       "_origin": "ast",
       "id": "app_providers_providers",
-      "community": 109,
+      "community": 66,
       "norm_label": "providers()"
     },
     {
@@ -12724,7 +12934,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "app_sitemap",
-      "community": 66,
+      "community": 109,
       "norm_label": "sitemap.js"
     },
     {
@@ -12734,7 +12944,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "app_sitemap_host",
-      "community": 66,
+      "community": 109,
       "norm_label": "host"
     },
     {
@@ -12744,7 +12954,7 @@
       "source_location": "L7",
       "_origin": "ast",
       "id": "app_sitemap_tositemapentry",
-      "community": 66,
+      "community": 109,
       "norm_label": "tositemapentry()"
     },
     {
@@ -12754,7 +12964,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "app_sitemap_sitemap",
-      "community": 66,
+      "community": 109,
       "norm_label": "sitemap()"
     },
     {
@@ -12924,7 +13134,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_publicpath",
-      "community": 165,
+      "community": 177,
       "norm_label": "publicpath.js"
     },
     {
@@ -12934,7 +13144,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "utils_publicpath_publicpath",
-      "community": 165,
+      "community": 177,
       "norm_label": "publicpath()"
     },
     {
@@ -12944,7 +13154,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "utils_publicpath_test",
-      "community": 165,
+      "community": 177,
       "norm_label": "publicpath.test.js"
     },
     {
@@ -13344,7 +13554,7 @@
       "source_location": "L103",
       "_origin": "ast",
       "id": "utils_website_seo_public_site_origin",
-      "community": 174,
+      "community": 109,
       "norm_label": "public_site_origin"
     },
     {
@@ -14714,7 +14924,7 @@
       "source_location": "L15",
       "_origin": "ast",
       "id": "prd_to_issues_skill_core_method_vertical_slices_tracer_bullets",
-      "community": 158,
+      "community": 176,
       "norm_label": "core method: vertical slices (tracer bullets)"
     },
     {
@@ -14724,7 +14934,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "prd_to_issues_skill_slicing_rules",
-      "community": 158,
+      "community": 176,
       "norm_label": "slicing rules"
     },
     {
@@ -14734,7 +14944,7 @@
       "source_location": "L34",
       "_origin": "ast",
       "id": "prd_to_issues_skill_anti_patterns",
-      "community": 158,
+      "community": 176,
       "norm_label": "anti-patterns"
     },
     {
@@ -15194,7 +15404,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tdd_skill",
-      "community": 118,
+      "community": 91,
       "norm_label": "skill.md"
     },
     {
@@ -15204,7 +15414,7 @@
       "source_location": "L6",
       "_origin": "ast",
       "id": "tdd_skill_test_driven_development",
-      "community": 118,
+      "community": 91,
       "norm_label": "test-driven development"
     },
     {
@@ -15214,7 +15424,7 @@
       "source_location": "L8",
       "_origin": "ast",
       "id": "tdd_skill_philosophy",
-      "community": 118,
+      "community": 91,
       "norm_label": "philosophy"
     },
     {
@@ -15224,7 +15434,7 @@
       "source_location": "L18",
       "_origin": "ast",
       "id": "tdd_skill_anti_pattern_horizontal_slices",
-      "community": 118,
+      "community": 91,
       "norm_label": "anti-pattern: horizontal slices"
     },
     {
@@ -15234,7 +15444,7 @@
       "source_location": "L43",
       "_origin": "ast",
       "id": "tdd_skill_ihcs_test_stack",
-      "community": 118,
+      "community": 91,
       "norm_label": "ihcs test stack"
     },
     {
@@ -15244,7 +15454,7 @@
       "source_location": "L66",
       "_origin": "ast",
       "id": "tdd_skill_workflow",
-      "community": 151,
+      "community": 163,
       "norm_label": "workflow"
     },
     {
@@ -15254,7 +15464,7 @@
       "source_location": "L68",
       "_origin": "ast",
       "id": "tdd_skill_1_planning",
-      "community": 151,
+      "community": 163,
       "norm_label": "1. planning"
     },
     {
@@ -15264,7 +15474,7 @@
       "source_location": "L83",
       "_origin": "ast",
       "id": "tdd_skill_2_tracer_bullet",
-      "community": 151,
+      "community": 163,
       "norm_label": "2. tracer bullet"
     },
     {
@@ -15274,7 +15484,7 @@
       "source_location": "L94",
       "_origin": "ast",
       "id": "tdd_skill_3_incremental_loop",
-      "community": 151,
+      "community": 163,
       "norm_label": "3. incremental loop"
     },
     {
@@ -15284,7 +15494,7 @@
       "source_location": "L111",
       "_origin": "ast",
       "id": "tdd_skill_4_refactor",
-      "community": 151,
+      "community": 163,
       "norm_label": "4. refactor"
     },
     {
@@ -15294,7 +15504,7 @@
       "source_location": "L123",
       "_origin": "ast",
       "id": "tdd_skill_5_finish",
-      "community": 151,
+      "community": 163,
       "norm_label": "5. finish"
     },
     {
@@ -15304,7 +15514,7 @@
       "source_location": "L128",
       "_origin": "ast",
       "id": "tdd_skill_checklist_per_cycle",
-      "community": 118,
+      "community": 91,
       "norm_label": "checklist per cycle"
     },
     {
@@ -15314,7 +15524,7 @@
       "source_location": "L139",
       "_origin": "ast",
       "id": "tdd_skill_when_tests_are_not_the_right_tool",
-      "community": 118,
+      "community": 91,
       "norm_label": "when tests are not the right tool"
     },
     {
@@ -15364,7 +15574,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tdd_refactoring",
-      "community": 118,
+      "community": 91,
       "norm_label": "refactoring.md"
     },
     {
@@ -15374,7 +15584,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "tdd_refactoring_refactor_candidates",
-      "community": 118,
+      "community": 91,
       "norm_label": "refactor candidates"
     },
     {
@@ -15504,7 +15714,7 @@
       "source_location": "L25",
       "_origin": "ast",
       "id": "write_a_prd_skill_phase_1_deep_intake",
-      "community": 179,
+      "community": 171,
       "norm_label": "phase 1 \u2014 deep intake"
     },
     {
@@ -15514,7 +15724,7 @@
       "source_location": "L29",
       "_origin": "ast",
       "id": "write_a_prd_skill_opening_prompt",
-      "community": 179,
+      "community": 171,
       "norm_label": "opening prompt"
     },
     {
@@ -15524,7 +15734,7 @@
       "source_location": "L40",
       "_origin": "ast",
       "id": "write_a_prd_skill_while_waiting",
-      "community": 179,
+      "community": 171,
       "norm_label": "while waiting"
     },
     {
@@ -15534,7 +15744,7 @@
       "source_location": "L45",
       "_origin": "ast",
       "id": "write_a_prd_skill_capture",
-      "community": 179,
+      "community": 171,
       "norm_label": "capture"
     },
     {
@@ -15584,7 +15794,7 @@
       "source_location": "L95",
       "_origin": "ast",
       "id": "write_a_prd_skill_phase_3_design_tree_interview",
-      "community": 161,
+      "community": 165,
       "norm_label": "phase 3 \u2014 design-tree interview"
     },
     {
@@ -15594,7 +15804,7 @@
       "source_location": "L99",
       "_origin": "ast",
       "id": "write_a_prd_skill_rules",
-      "community": 161,
+      "community": 165,
       "norm_label": "rules"
     },
     {
@@ -15604,7 +15814,7 @@
       "source_location": "L112",
       "_origin": "ast",
       "id": "write_a_prd_skill_design_tree_walk_order",
-      "community": 161,
+      "community": 165,
       "norm_label": "design tree (walk order)"
     },
     {
@@ -15614,7 +15824,7 @@
       "source_location": "L127",
       "_origin": "ast",
       "id": "write_a_prd_skill_dependency_examples",
-      "community": 161,
+      "community": 165,
       "norm_label": "dependency examples"
     },
     {
@@ -15624,7 +15834,7 @@
       "source_location": "L134",
       "_origin": "ast",
       "id": "write_a_prd_skill_when_a_branch_is_done",
-      "community": 161,
+      "community": 165,
       "norm_label": "when a branch is done"
     },
     {
@@ -15634,7 +15844,7 @@
       "source_location": "L144",
       "_origin": "ast",
       "id": "write_a_prd_skill_phase_3_exit_criteria",
-      "community": 161,
+      "community": 165,
       "norm_label": "phase 3 exit criteria"
     },
     {
@@ -15644,7 +15854,7 @@
       "source_location": "L157",
       "_origin": "ast",
       "id": "write_a_prd_skill_phase_4_module_sketch",
-      "community": 130,
+      "community": 158,
       "norm_label": "phase 4 \u2014 module sketch"
     },
     {
@@ -15654,7 +15864,7 @@
       "source_location": "L161",
       "_origin": "ast",
       "id": "write_a_prd_skill_purpose",
-      "community": 130,
+      "community": 158,
       "norm_label": "purpose"
     },
     {
@@ -15664,7 +15874,7 @@
       "source_location": "L169",
       "_origin": "ast",
       "id": "write_a_prd_skill_graphify_mandatory",
-      "community": 130,
+      "community": 158,
       "norm_label": "graphify (mandatory)"
     },
     {
@@ -15674,7 +15884,7 @@
       "source_location": "L178",
       "_origin": "ast",
       "id": "write_a_prd_skill_what_to_produce_178",
-      "community": 130,
+      "community": 158,
       "norm_label": "what to produce"
     },
     {
@@ -15684,7 +15894,7 @@
       "source_location": "L189",
       "_origin": "ast",
       "id": "write_a_prd_skill_extraction_mindset",
-      "community": 130,
+      "community": 158,
       "norm_label": "extraction mindset"
     },
     {
@@ -15694,7 +15904,7 @@
       "source_location": "L193",
       "_origin": "ast",
       "id": "write_a_prd_skill_confirm_with_user",
-      "community": 130,
+      "community": 158,
       "norm_label": "confirm with user"
     },
     {
@@ -15704,7 +15914,7 @@
       "source_location": "L197",
       "_origin": "ast",
       "id": "write_a_prd_skill_phase_4_exit_criteria",
-      "community": 130,
+      "community": 158,
       "norm_label": "phase 4 exit criteria"
     },
     {
@@ -15744,7 +15954,7 @@
       "source_location": "L235",
       "_origin": "ast",
       "id": "write_a_prd_skill_writing_rules",
-      "community": 180,
+      "community": 172,
       "norm_label": "writing rules"
     },
     {
@@ -15874,7 +16084,7 @@
       "source_location": "L127",
       "_origin": "ast",
       "id": "write_a_prd_interview_guide_interview_tactics",
-      "community": 176,
+      "community": 167,
       "norm_label": "interview tactics"
     },
     {
@@ -15884,7 +16094,7 @@
       "source_location": "L129",
       "_origin": "ast",
       "id": "write_a_prd_interview_guide_relentless_but_respectful",
-      "community": 176,
+      "community": 167,
       "norm_label": "relentless but respectful"
     },
     {
@@ -15894,7 +16104,7 @@
       "source_location": "L136",
       "_origin": "ast",
       "id": "write_a_prd_interview_guide_batching",
-      "community": 176,
+      "community": 167,
       "norm_label": "batching"
     },
     {
@@ -15904,7 +16114,7 @@
       "source_location": "L140",
       "_origin": "ast",
       "id": "write_a_prd_interview_guide_stuck_loops",
-      "community": 176,
+      "community": 167,
       "norm_label": "stuck loops"
     },
     {
@@ -15914,7 +16124,7 @@
       "source_location": "L148",
       "_origin": "ast",
       "id": "write_a_prd_interview_guide_decision_log_template",
-      "community": 176,
+      "community": 167,
       "norm_label": "decision log template"
     },
     {
@@ -16254,7 +16464,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "readme",
-      "community": 92,
+      "community": 151,
       "norm_label": "readme.md"
     },
     {
@@ -16264,7 +16474,7 @@
       "source_location": "L1",
       "_origin": "ast",
       "id": "readme_care_bear_daycare",
-      "community": 92,
+      "community": 151,
       "norm_label": "care bear daycare"
     },
     {
@@ -16274,7 +16484,7 @@
       "source_location": "L5",
       "_origin": "ast",
       "id": "readme_public_pages",
-      "community": 92,
+      "community": 151,
       "norm_label": "public pages"
     },
     {
@@ -16294,7 +16504,7 @@
       "source_location": "L27",
       "_origin": "ast",
       "id": "readme_local_development",
-      "community": 92,
+      "community": 151,
       "norm_label": "local development"
     },
     {
@@ -16304,7 +16514,7 @@
       "source_location": "L51",
       "_origin": "ast",
       "id": "readme_layout",
-      "community": 92,
+      "community": 151,
       "norm_label": "layout"
     },
     {
@@ -16314,7 +16524,7 @@
       "source_location": "L56",
       "_origin": "ast",
       "id": "readme_license",
-      "community": 92,
+      "community": 151,
       "norm_label": "license"
     },
     {
@@ -16544,7 +16754,7 @@
       "source_location": "L236",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_vaccines",
-      "community": 40,
+      "community": 174,
       "norm_label": "vaccines"
     },
     {
@@ -16554,7 +16764,7 @@
       "source_location": "L240",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_get_post_api_daycare_dogs_dog_id_vaccines_owner_or_staff",
-      "community": 40,
+      "community": 174,
       "norm_label": "get, post `/api/daycare/dogs/<dog_id>/vaccines/` \u2014 owner or staff"
     },
     {
@@ -16564,7 +16774,7 @@
       "source_location": "L261",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_get_patch_delete_api_daycare_vaccines_id_owner_or_staff",
-      "community": 40,
+      "community": 174,
       "norm_label": "get, patch, delete `/api/daycare/vaccines/<id>/` \u2014 owner or staff"
     },
     {
@@ -16744,7 +16954,7 @@
       "source_location": "L480",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_care_updates",
-      "community": 167,
+      "community": 40,
       "norm_label": "care updates"
     },
     {
@@ -16754,7 +16964,7 @@
       "source_location": "L484",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_get_api_daycare_bookings_booking_id_care_updates_owner_or_staff",
-      "community": 167,
+      "community": 40,
       "norm_label": "get `/api/daycare/bookings/<booking_id>/care-updates/` \u2014 owner or staff"
     },
     {
@@ -16764,7 +16974,7 @@
       "source_location": "L486",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_post_staff_only_201",
-      "community": 167,
+      "community": 40,
       "norm_label": "post \u2014 staff only \u2014 201"
     },
     {
@@ -16841,7 +17051,7 @@
       "label": "POST `/api/daycare/messages/` \u2014 pet parent \u2014 201",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L602",
+      "source_location": "L603",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_post_api_daycare_messages_pet_parent_201",
       "community": 124,
@@ -16851,7 +17061,7 @@
       "label": "GET `/api/daycare/conversations/` \u2014 staff",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L610",
+      "source_location": "L611",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_get_api_daycare_conversations_staff",
       "community": 124,
@@ -16861,7 +17071,7 @@
       "label": "GET `/api/daycare/conversations/<pet_parent_id>/` \u2014 staff",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L624",
+      "source_location": "L625",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_get_api_daycare_conversations_pet_parent_id_staff",
       "community": 124,
@@ -16871,7 +17081,7 @@
       "label": "POST `/api/daycare/conversations/<pet_parent_id>/messages/` \u2014 staff \u2014 201",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L628",
+      "source_location": "L629",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_post_api_daycare_conversations_pet_parent_id_messages_staff_201",
       "community": 124,
@@ -16881,7 +17091,7 @@
       "label": "Reviews",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L634",
+      "source_location": "L635",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_reviews",
       "community": 126,
@@ -16891,7 +17101,7 @@
       "label": "POST `/api/daycare/bookings/<booking_id>/review/` \u2014 owning pet parent \u2014 201",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L638",
+      "source_location": "L639",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_post_api_daycare_bookings_booking_id_review_owning_pet_parent_201",
       "community": 126,
@@ -16901,7 +17111,7 @@
       "label": "GET `/api/daycare/reviews/` \u2014 public, paginated",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L658",
+      "source_location": "L659",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_get_api_daycare_reviews_public_paginated",
       "community": 126,
@@ -16911,7 +17121,7 @@
       "label": "DELETE `/api/daycare/reviews/<id>/` \u2014 staff \u2014 204",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L674",
+      "source_location": "L675",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_delete_api_daycare_reviews_id_staff_204",
       "community": 126,
@@ -16921,7 +17131,7 @@
       "label": "Site reviews",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L676",
+      "source_location": "L677",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_site_reviews",
       "community": 40,
@@ -16931,7 +17141,7 @@
       "label": "GET `/api/daycare/site-reviews/` \u2014 public, not paginated",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L682",
+      "source_location": "L683",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_get_api_daycare_site_reviews_public_not_paginated",
       "community": 40,
@@ -16941,7 +17151,7 @@
       "label": "Site images",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L706",
+      "source_location": "L707",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_site_images",
       "community": 142,
@@ -16951,7 +17161,7 @@
       "label": "GET `/api/daycare/site-images/?placement=home_slide` \u2014 public",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L722",
+      "source_location": "L723",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_get_api_daycare_site_images_placement_home_slide_public",
       "community": 142,
@@ -16961,7 +17171,7 @@
       "label": "POST `/api/daycare/site-images/` \u2014 staff \u2014 201",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L726",
+      "source_location": "L727",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_post_api_daycare_site_images_staff_201",
       "community": 142,
@@ -16971,7 +17181,7 @@
       "label": "PATCH `/api/daycare/site-images/<id>/` \u2014 staff",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L730",
+      "source_location": "L731",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_patch_api_daycare_site_images_id_staff",
       "community": 142,
@@ -16981,7 +17191,7 @@
       "label": "DELETE `/api/daycare/site-images/<id>/` \u2014 staff \u2014 204",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L734",
+      "source_location": "L735",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_delete_api_daycare_site_images_id_staff_204",
       "community": 142,
@@ -16991,7 +17201,7 @@
       "label": "Browser calls from carebeardaycare.ca",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L738",
+      "source_location": "L739",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_browser_calls_from_carebeardaycare_ca",
       "community": 40,
@@ -17001,7 +17211,7 @@
       "label": "Not in this API",
       "file_type": "document",
       "source_file": "docs/care-bear-daycare-api.md",
-      "source_location": "L744",
+      "source_location": "L745",
       "_origin": "ast",
       "id": "docs_care_bear_daycare_api_not_in_this_api",
       "community": 40,
@@ -17776,7 +17986,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 91,
+      "community": 110,
       "norm_label": "template",
       "id": "scripts_create_ts_component_scaffold_template"
     },
@@ -17804,7 +18014,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Extends Airbnb, Jest, Prettier, and Next. no-console is an error; prop-types ignores stores; Next Link is exempt from anchor-is-valid; import resolver searches ., components, and hooks.",
-      "community": 178,
+      "community": 20,
       "norm_label": "eslint configuration",
       "id": "frontend_eslintrc_config"
     },
@@ -17830,7 +18040,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 163,
+      "community": 20,
       "norm_label": "jest configuration",
       "id": "frontend_jest_config_config"
     },
@@ -17843,7 +18053,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 163,
+      "community": 20,
       "norm_label": "jest beforeeach environment mocks",
       "id": "frontend_jest_setup_beforeeach"
     },
@@ -17884,7 +18094,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Node 23.2 breaks the frontend webpack build, so the Docker image stays on node:23.1 instead of node:latest until 23.3 is rechecked.",
-      "community": 163,
+      "community": 20,
       "norm_label": "node 23.1 pin",
       "id": "frontend_readme_node231pin"
     },
@@ -17938,7 +18148,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 106,
+      "community": 5,
       "norm_label": "nav_glass_backdrop_color",
       "id": "design_studio_design_studio_glass_nav_glass_backdrop_color"
     },
@@ -18082,7 +18292,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 109,
+      "community": 12,
       "norm_label": "thememode localstorage",
       "id": "app_providers_thememode"
     },
@@ -18186,7 +18396,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 174,
+      "community": 109,
       "norm_label": "care bear daycare",
       "id": "utils_website_seo_care_bear_daycare"
     },
@@ -18253,7 +18463,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Describes a pages-router Next.js 15 + React 18 + MUI 5 specialist for frontend/, including contexts wired from pages/_app.js.",
-      "community": 109,
+      "community": 66,
       "norm_label": "frontend-dev agent",
       "id": "agents_frontend_dev_frontend_dev"
     },
@@ -18266,7 +18476,7 @@
       "captured_at": null,
       "author": null,
       "contributor": null,
-      "community": 177,
+      "community": 23,
       "norm_label": "thin pages",
       "id": "agents_frontend_dev_thin_pages"
     },
@@ -18737,7 +18947,7 @@
       "author": null,
       "contributor": null,
       "rationale": "A thin end-to-end path through every layer the feature touches that is demoable on its own. Horizontal layer tasks such as all models or all APIs are an anti-pattern.",
-      "community": 118,
+      "community": 91,
       "norm_label": "vertical slice",
       "id": "prd_to_issues_skill_vertical_slice"
     },
@@ -18751,7 +18961,7 @@
       "author": null,
       "contributor": null,
       "rationale": "The first slice: the smallest end-to-end path that proves architecture and integration points before the scope widens.",
-      "community": 118,
+      "community": 91,
       "norm_label": "tracer bullet",
       "id": "prd_to_issues_skill_tracer_bullet"
     },
@@ -18793,7 +19003,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Order tracer bullet, then happy-path completeness, edge cases, then polish. Read path before write path. Put auth in the tracer bullet when the feature is protected. Split slices that have no single demo; merge slices with no end-to-end proof.",
-      "community": 118,
+      "community": 91,
       "norm_label": "vertical slice ordering",
       "id": "prd_to_issues_vertical_slices_slice_ordering"
     },
@@ -18863,7 +19073,7 @@
       "author": null,
       "contributor": null,
       "rationale": "One behavior at a time: a failing test, the minimal code that passes, then refactor only while green. Never refactor while RED, and do not write the whole suite before implementation.",
-      "community": 118,
+      "community": 91,
       "norm_label": "red-green-refactor",
       "id": "tdd_skill_red_green_refactor"
     },
@@ -18877,7 +19087,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Writing every test first, then all implementation, tests imagined behavior and structure. Vertical tracer bullets keep each test tied to behavior just learned.",
-      "community": 118,
+      "community": 91,
       "norm_label": "horizontal slice anti-pattern",
       "id": "tdd_skill_horizontal_slice_antipattern"
     },
@@ -18891,7 +19101,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Good tests are integration-style: they assert observable behavior through the public API and survive internal refactors. Bad tests mock internal collaborators, assert call order, or query storage behind the interface.",
-      "community": 118,
+      "community": 91,
       "norm_label": "public-interface tests",
       "id": "tdd_tests_public_interface_tests"
     },
@@ -18905,7 +19115,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Mock external APIs, time, and sometimes the filesystem. Do not mock owned classes. Inject dependencies and prefer SDK-style operations over a generic fetcher. Backend tests use SQLite ORM round-trips; frontend Vitest mocks fetch at the network edge.",
-      "community": 118,
+      "community": 91,
       "norm_label": "mock at system boundaries",
       "id": "tdd_mocking_boundary_mocks"
     },
@@ -19017,7 +19227,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Fill the template from working notes, discovery, decision log, and module sketch. Include current state, decision log, implementation modules, and verified assertions.",
-      "community": 180,
+      "community": 172,
       "norm_label": "phase 5 write prd",
       "id": "write_a_prd_skill_phase5_write_prd"
     },
@@ -19031,7 +19241,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Default path is issues/prd-<short-slug>.md. Revisions use -v2. Never overwrite without approval. Dated names only when the user asks.",
-      "community": 180,
+      "community": 172,
       "norm_label": "issues/prd-<slug>.md",
       "id": "write_a_prd_skill_issues_prd_path"
     },
@@ -19045,7 +19255,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Report path, one-paragraph scope, deferred question count, and optional handoff to /project-manager.",
-      "community": 180,
+      "community": 172,
       "norm_label": "phase 6 confirm",
       "id": "write_a_prd_skill_phase6_confirm"
     },
@@ -19087,7 +19297,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Example roles listed as public visitor, ES admin, DS manager, kiosk player, and API consumer. These names come from the older multi-product suite, not from the Care Bear Daycare brand reference.",
-      "community": 92,
+      "community": 151,
       "norm_label": "es admin ds manager kiosk roles",
       "id": "write_a_prd_interview_guide_legacy_roles"
     },
@@ -19213,7 +19423,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Pure input-to-output logic with injected plain data, no UI/framework/ORM/globals/request/hooks, and a stable signature so it can be unit-tested in isolation.",
-      "community": 172,
+      "community": 178,
       "norm_label": "deep module",
       "id": "write_a_prd_module_sketch_deep_module"
     },
@@ -19227,7 +19437,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Viewsets, route pages, and hooks stay thin and delegate rules downward. Tested with integration or UI tests only.",
-      "community": 172,
+      "community": 178,
       "norm_label": "shallow orchestrator",
       "id": "write_a_prd_module_sketch_shallow_module"
     },
@@ -19241,7 +19451,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Dependency shape: Route or ViewSet calls an orchestrator hook or service, which calls deep modules, with API client or serializer beside the orchestrator.",
-      "community": 172,
+      "community": 178,
       "norm_label": "route to orchestrator to deep module",
       "id": "write_a_prd_module_sketch_dependency_chain"
     },
@@ -19549,7 +19759,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Nunito via next/font/google, weights 400\u2013700, display swap, loaded in home-landing-font.js. Uppercase is for small eyebrows only.",
-      "community": 171,
+      "community": 92,
       "norm_label": "nunito marketing type",
       "id": "brand_reference_nunito"
     },
@@ -19563,7 +19773,7 @@
       "author": null,
       "contributor": null,
       "rationale": "The export is still named homeMontserrat, and HOME_LANDING_FONT_FAMILY and SPLASH_FONT_MONTSERRAT still point at it. The face is Nunito.",
-      "community": 171,
+      "community": 92,
       "norm_label": "homemontserrat nunito alias",
       "id": "brand_reference_home_montserrat_alias"
     },
@@ -19577,7 +19787,7 @@
       "author": null,
       "contributor": null,
       "rationale": "heroCtaSx in HomeLandingPage.js: radius 999, weight 600, tracking 0.04em, text-transform none, white border over photography.",
-      "community": 171,
+      "community": 92,
       "norm_label": "hero pill buttons",
       "id": "brand_reference_hero_buttons"
     },
@@ -19591,7 +19801,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Interior nav on cream with ink links. Hover underline grows left to right in 0.35s. Desktop nav starts at xl. Logos are full-color PNGs: /imgs/logos/logo.png and logo_hori.png.",
-      "community": 92,
+      "community": 151,
       "norm_label": "cream interior nav",
       "id": "brand_reference_nav"
     },
@@ -19605,7 +19815,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Contact keeps the frosted glass panel from design-studio-glass.js over photography. It is not the daycare page style and must not be restyled to pill buttons.",
-      "community": 171,
+      "community": 92,
       "norm_label": "frosted glass contact form",
       "id": "brand_reference_glass_contact"
     },
@@ -19633,7 +19843,7 @@
       "author": null,
       "contributor": null,
       "rationale": "MUI 8px grid. Breakpoints xs 0, sm 600, md 900, lg 1200, xl 1536. Desktop nav at xl. Forms go two-column at lg. Interior content max width about 880px.",
-      "community": 92,
+      "community": 151,
       "norm_label": "marketing layout grid",
       "id": "brand_reference_layout"
     },
@@ -19661,7 +19871,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Book a stay opens ROVER_BOOKING_URL in frontend/consts/routes.js. The URL is a placeholder until the real Rover profile is set. Stays are booked on Rover.",
-      "community": 92,
+      "community": 151,
       "norm_label": "rover booking url",
       "id": "readme_rover_booking"
     },
@@ -19675,7 +19885,7 @@
       "author": null,
       "contributor": null,
       "rationale": "Contact opens a mail message to contact@carebeardaycare.ca with subject daycare consultation. Visit requests go out by email.",
-      "community": 171,
+      "community": 92,
       "norm_label": "contact@carebeardaycare.ca",
       "id": "readme_contact_email"
     },
@@ -31210,6 +31420,173 @@
     {
       "relation": "contains",
       "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L59",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_bookingsforpicker"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L84",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_findbooking"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L78",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_messagepayload"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L89",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_messagethreaddialog"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L32",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_requestconversation"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L37",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_requestsend"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L42",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_servicename"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L70",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_sortmessagesoldest"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L52",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog",
+      "target": "messages_messagethreaddialog_stayoptionlabel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L33",
+      "weight": 1.0,
+      "source": "messages_messagethreaddialog_requestconversation",
+      "target": "lib_daycareapi_getconversation"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L34",
+      "weight": 1.0,
+      "source": "messages_messagethreaddialog_requestconversation",
+      "target": "lib_daycareapi_getmyconversation"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L39",
+      "weight": 1.0,
+      "source": "messages_messagethreaddialog_requestsend",
+      "target": "lib_daycareapi_sendmymessage"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L38",
+      "weight": 1.0,
+      "source": "messages_messagethreaddialog_requestsend",
+      "target": "lib_daycareapi_sendstaffmessage"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L55",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog_stayoptionlabel",
+      "target": "messages_messagethreaddialog_servicename"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L204",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "messages_messagethreaddialog_messagethreaddialog",
+      "target": "messages_messagethreaddialog_stayoptionlabel"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "INFERRED",
+      "confidence_score": 0.8,
+      "source_file": "frontend/components/messages/MessageThreadDialog.js",
+      "source_location": "L54",
+      "weight": 1.0,
+      "source": "messages_messagethreaddialog_stayoptionlabel",
+      "target": "staff_staff_desk_formatdaterange"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
       "source_file": "frontend/components/pet-parent/AccountProfilePage.js",
       "source_location": "L12",
       "weight": 1.0,
@@ -31604,6 +31981,17 @@
       "confidence_score": 1.0,
       "source": "pet_parent_bookstaypage",
       "target": "pet_parent_booking_dates_monthsbetween"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/pet-parent/BookStayPage.js",
+      "source_location": "L40",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "pet_parent_bookstaypage",
+      "target": "pet_parent_booking_dates_nextstayrange"
     },
     {
       "relation": "imports",
@@ -32291,6 +32679,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/pet-parent/ClientProfileView.js",
+      "source_location": "L66",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "pet_parent_clientprofileview",
+      "target": "pet_parent_clientprofileview_dogsemptycopy"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/pet-parent/ClientProfileView.js",
       "source_location": "L29",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -32479,6 +32877,17 @@
       "confidence_score": 1.0,
       "source": "pet_parent_clientprofileview_clientprofileview",
       "target": "pet_parent_clientprofileview_parentname"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/pet-parent/ClientProfileView.js",
+      "source_location": "L447",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "pet_parent_clientprofileview_clientprofileview",
+      "target": "pet_parent_clientprofileview_dogsemptycopy"
     },
     {
       "relation": "contains",
@@ -33187,6 +33596,17 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/pet-parent/YourStays.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "pet_parent_yourstays",
+      "target": "pet_parent_pet_parent_styles_secondary_button_sx"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/pet-parent/YourStays.js",
       "source_location": "L9",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -33312,6 +33732,16 @@
       "confidence_score": 1.0,
       "source": "pet_parent_booking_dates",
       "target": "pet_parent_booking_dates_monthsbetween"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/pet-parent/booking-dates.js",
+      "source_location": "L135",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "pet_parent_booking_dates",
+      "target": "pet_parent_booking_dates_nextstayrange"
     },
     {
       "relation": "contains",
@@ -33572,6 +34002,17 @@
       "confidence_score": 1.0,
       "source": "pet_parent_booking_dates_test",
       "target": "pet_parent_booking_dates_availabilityfailuremessage"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/pet-parent/booking-dates.test.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "pet_parent_booking_dates_test",
+      "target": "pet_parent_booking_dates_nextstayrange"
     },
     {
       "relation": "imports",
@@ -34872,6 +35313,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "staff_deskdialogs",
+      "target": "staff_staff_desk_householdoptionlabel"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskDialogs.js",
+      "source_location": "L19",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskdialogs",
       "target": "staff_staff_desk_householdpayload"
     },
     {
@@ -36149,6 +36601,17 @@
       "context": "import",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/staff/DeskHouseholdsTab.js",
+      "source_location": "L49",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskhouseholdstab",
+      "target": "staff_staff_desk_selectedhouseholdid"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskHouseholdsTab.js",
       "source_location": "L48",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -36253,6 +36716,148 @@
       "confidence_score": 1.0,
       "source": "staff_staffdeskpage",
       "target": "staff_deskhouseholdstab_deskhouseholdstab"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L12",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_deskmessagestab_deskmessagestab"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_deskparts"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_deskparts_desksectionheader"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_deskparts_emptystate"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_deskparts_recordcard"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_deskparts_skeletonrows"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L9",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_deskparts_stacksx"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_staff_desk"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_staff_desk_asrecordlist"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L10",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_deskmessagestab",
+      "target": "staff_staff_desk_formattimestamp"
+    },
+    {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/StaffDeskPage.js",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staffdeskpage",
+      "target": "staff_deskmessagestab"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "confidence_score": 1.0,
+      "source_file": "frontend/components/staff/DeskMessagesTab.js",
+      "source_location": "L70",
+      "weight": 1.0,
+      "source": "staff_deskmessagestab_deskmessagestab",
+      "target": "staff_deskparts_stacksx"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/StaffDeskPage.js",
+      "source_location": "L26",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staffdeskpage",
+      "target": "staff_deskmessagestab_deskmessagestab"
     },
     {
       "relation": "contains",
@@ -39050,6 +39655,39 @@
       "target": "staff_staffdeskpage_staffdeskpage"
     },
     {
+      "relation": "imports_from",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/StaffDeskPage.test.js",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staffdeskpage_test",
+      "target": "staff_staff_desk"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/StaffDeskPage.test.js",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staffdeskpage_test",
+      "target": "staff_staff_desk_formatdaterange"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/StaffDeskPage.test.js",
+      "source_location": "L33",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staffdeskpage_test",
+      "target": "staff_staff_desk_formattimestamp"
+    },
+    {
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/staff/StaffDeskPage.test.js",
@@ -40647,6 +41285,16 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/components/staff/staff-desk.js",
+      "source_location": "L107",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staff_desk",
+      "target": "staff_staff_desk_householdoptionlabel"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/staff-desk.js",
       "source_location": "L259",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -40742,6 +41390,16 @@
       "confidence_score": 1.0,
       "source": "staff_staff_desk",
       "target": "staff_staff_desk_recordedorblank"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/staff-desk.js",
+      "source_location": "L120",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staff_desk",
+      "target": "staff_staff_desk_selectedhouseholdid"
     },
     {
       "relation": "contains",
@@ -41181,6 +41839,39 @@
       "confidence_score": 1.0,
       "source": "staff_usestaffdeskdata",
       "target": "staff_staff_desk_asrecordlist"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/staff-desk.js",
+      "source_location": "L111",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staff_desk_householdoptionlabel",
+      "target": "staff_staff_desk_householdlabel"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/staff-desk.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staff_desk_test",
+      "target": "staff_staff_desk_householdoptionlabel"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/components/staff/staff-desk.test.js",
+      "source_location": "L6",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "staff_staff_desk_test",
+      "target": "staff_staff_desk_selectedhouseholdid"
     },
     {
       "relation": "imports",
@@ -43354,6 +44045,26 @@
       "relation": "contains",
       "confidence": "EXTRACTED",
       "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L514",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi",
+      "target": "lib_daycareapi_getconversation"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L502",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi",
+      "target": "lib_daycareapi_getmyconversation"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
       "source_location": "L94",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -43399,6 +44110,16 @@
       "confidence_score": 1.0,
       "source": "lib_daycareapi",
       "target": "lib_daycareapi_listclosures"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L510",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi",
+      "target": "lib_daycareapi_listconversations"
     },
     {
       "relation": "contains",
@@ -43499,6 +44220,26 @@
       "confidence_score": 1.0,
       "source": "lib_daycareapi",
       "target": "lib_daycareapi_replacesiteimage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L506",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi",
+      "target": "lib_daycareapi_sendmymessage"
+    },
+    {
+      "relation": "contains",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L522",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi",
+      "target": "lib_daycareapi_sendstaffmessage"
     },
     {
       "relation": "contains",
@@ -43987,6 +44728,28 @@
       "context": "call",
       "confidence": "EXTRACTED",
       "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L515",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_getconversation",
+      "target": "lib_daycareapi_daycarerequest"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L503",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_getmyconversation",
+      "target": "lib_daycareapi_daycarerequest"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
       "source_location": "L94",
       "weight": 1.0,
       "confidence_score": 1.0,
@@ -44035,6 +44798,17 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "lib_daycareapi_listclosures",
+      "target": "lib_daycareapi_daycarerequest"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L511",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_listconversations",
       "target": "lib_daycareapi_daycarerequest"
     },
     {
@@ -44123,6 +44897,28 @@
       "weight": 1.0,
       "confidence_score": 1.0,
       "source": "lib_daycareapi_registerpetparent",
+      "target": "lib_daycareapi_daycarerequest"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L507",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_sendmymessage",
+      "target": "lib_daycareapi_daycarerequest"
+    },
+    {
+      "relation": "calls",
+      "context": "call",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.js",
+      "source_location": "L523",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_sendstaffmessage",
       "target": "lib_daycareapi_daycarerequest"
     },
     {
@@ -44390,6 +45186,61 @@
       "target": "lib_daycareapi_deletesiteimage"
     },
     {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.test.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_test",
+      "target": "lib_daycareapi_getmyconversation"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.test.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_test",
+      "target": "lib_daycareapi_sendmymessage"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.test.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_test",
+      "target": "lib_daycareapi_listconversations"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.test.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_test",
+      "target": "lib_daycareapi_getconversation"
+    },
+    {
+      "relation": "imports",
+      "context": "import",
+      "confidence": "EXTRACTED",
+      "source_file": "frontend/lib/daycareApi.test.js",
+      "source_location": "L1",
+      "weight": 1.0,
+      "confidence_score": 1.0,
+      "source": "lib_daycareapi_test",
+      "target": "lib_daycareapi_sendstaffmessage"
+    },
+    {
       "relation": "imports_from",
       "context": "import",
       "confidence": "EXTRACTED",
@@ -44480,9 +45331,9 @@
       "source_file": "frontend/lib/daycareApiTarget.test.js",
       "source_location": "L2",
       "weight": 1.0,
+      "confidence_score": 1.0,
       "source": "lib_daycareapitarget_test",
-      "target": "lib_daycareapitarget_daycareapiswitchenabled",
-      "confidence_score": 1.0
+      "target": "lib_daycareapitarget_daycareapiswitchenabled"
     },
     {
       "relation": "calls",
@@ -57156,5 +58007,5 @@
       "source_file": "frontend/public/imgs/logos/logo_square.png"
     }
   ],
-  "built_at_commit": "20699d41b6793e0224f58ee62bc24121475a1387"
+  "built_at_commit": "406cb37eb7a5049345bd6209793bc1dade5c21ee"
 }

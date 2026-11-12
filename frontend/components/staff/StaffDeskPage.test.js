@@ -12,8 +12,10 @@ import {
   deleteDog,
   deletePetParent,
   fetchBookingPreview,
+  getConversation,
   listBookings,
   listCareUpdates,
+  listConversations,
   createCareUpdate,
   listClosures,
   listDogs,
@@ -21,12 +23,14 @@ import {
   listPetParents,
   listServices,
   listVaccines,
+  sendStaffMessage,
   updateBooking,
   updateExtra,
   uploadDogPhoto,
   uploadPetParentPhoto,
 } from '@/lib/daycareApi';
 import StaffDeskPage from './StaffDeskPage';
+import { formatDateRange, formatTimestamp } from './staff-desk';
 
 jest.mock('next/navigation', () => ({
   useRouter: jest.fn(),
@@ -64,6 +68,9 @@ jest.mock('@/lib/daycareApi', () => {
   return {
     ...actual,
     fetchBookingPreview: jest.fn(),
+    getConversation: jest.fn(),
+    listConversations: jest.fn(),
+    sendStaffMessage: jest.fn(),
     listBookings: jest.fn(),
     listCareUpdates: jest.fn(),
     createCareUpdate: jest.fn(),
@@ -153,6 +160,23 @@ describe('StaffDeskPage', () => {
     listExtras.mockResolvedValue({ ok: true, data: [] });
     listVaccines.mockResolvedValue({ ok: true, data: [] });
     updateBooking.mockResolvedValue({ ok: true, data: { ...request, status: 'confirmed' } });
+    listConversations.mockResolvedValue({ ok: true, data: [] });
+    getConversation.mockResolvedValue({
+      ok: true,
+      data: {
+        id: 1,
+        pet_parent_id: 1,
+        email: 'ada@example.com',
+        first_name: 'Ada',
+        created_at: '2026-10-27T14:00:00Z',
+        messages: [],
+      },
+    });
+    sendStaffMessage.mockResolvedValue({
+      ok: true,
+      status: 201,
+      data: { id: 8, body: 'Hi', sender_name: 'Chris C.', booking_id: null },
+    });
   });
 
   it('loads hidden services so staff can turn them back on', async () => {
@@ -274,7 +298,12 @@ describe('StaffDeskPage', () => {
     fireEvent.click(screen.getByRole('tab', { name: /Households/ }));
     fireEvent.click(await screen.findByRole('button', { name: 'Open Ada Lovelace' }));
     expect(await screen.findByRole('heading', { name: 'Parent details' })).toBeInTheDocument();
-    expect(screen.getByRole('heading', { name: 'Your dogs' })).toBeInTheDocument();
+    expect(screen.getByRole('heading', { name: 'Dogs' })).toBeInTheDocument();
+    expect(
+      screen.getByText("Keep this household's contact information up to date."),
+    ).toBeInTheDocument();
+    expect(screen.getByText("Save updates to this parent's details.")).toBeInTheDocument();
+    expect(screen.queryByText(/Contact Carrie/)).not.toBeInTheDocument();
     expect(screen.queryByRole('link', { name: 'Staff portal' })).not.toBeInTheDocument();
     fireEvent.click(await screen.findByRole('button', { name: 'Actions for Ada Lovelace' }));
     expect(screen.getByRole('menuitem', { name: 'Book a stay' })).toBeInTheDocument();
@@ -704,5 +733,162 @@ describe('StaffDeskPage', () => {
       renderDesk();
     });
     expect(replace).toHaveBeenCalledWith('/account');
+  });
+
+  it('lists messages after bookings and says when there are no conversations', async () => {
+    renderDesk();
+    const tabs = screen.getAllByRole('tab');
+    expect(tabs[0]).toHaveAttribute('id', 'desk-bookings-tab');
+    expect(tabs[1]).toHaveAttribute('id', 'desk-messages-tab');
+    fireEvent.click(tabs[1]);
+    expect(await screen.findByText('There are no conversations yet.')).toBeInTheDocument();
+    expect(listConversations).toHaveBeenCalledWith('staff-token');
+  });
+
+  it('opens a stay thread without a picker and posts that booking', async () => {
+    const range = formatDateRange(request.starts_on, request.ends_on);
+    getConversation.mockResolvedValue({
+      ok: true,
+      data: {
+        id: 1,
+        pet_parent_id: 1,
+        email: 'ada@example.com',
+        first_name: 'Ada',
+        created_at: '2026-10-27T14:00:00Z',
+        messages: [
+          {
+            id: 1,
+            conversation: 1,
+            sender_id: 5,
+            sender_name: 'Chris C.',
+            booking_id: 10,
+            body: 'Bear settled in fine.',
+            created_at: '2026-11-02T18:05:00Z',
+          },
+        ],
+      },
+    });
+    sendStaffMessage
+      .mockResolvedValueOnce({ ok: false, status: 400, data: { detail: 'Too long' } })
+      .mockResolvedValueOnce({
+        ok: true,
+        status: 201,
+        data: {
+          id: 8,
+          sender_name: 'Chris C.',
+          body: 'Pickup at 5',
+          created_at: '2026-11-11T14:34:00Z',
+        },
+      });
+    renderDesk();
+    fireEvent.click(await screen.findByRole('button', { name: 'Stay options for Ada Lovelace' }));
+    fireEvent.click(screen.getByRole('menuitem', { name: 'Messages' }));
+    const dialog = await screen.findByRole('dialog', { name: 'Messages with Ada Lovelace' });
+    expect(within(dialog).queryByRole('combobox', { name: 'Stay' })).not.toBeInTheDocument();
+    expect(
+      await within(dialog).findByText(`Chris C. · ${formatTimestamp('2026-11-02T18:05:00Z')}`),
+    ).toBeInTheDocument();
+    expect(within(dialog).getByText('Bear settled in fine.')).toBeInTheDocument();
+    expect(within(dialog).getByText(`Daycare, ${range}`)).toBeInTheDocument();
+    const send = within(dialog).getByRole('button', { name: 'Send' });
+    expect(send).toBeDisabled();
+    fireEvent.change(within(dialog).getByLabelText('Message'), { target: { value: '   ' } });
+    expect(send).toBeDisabled();
+    fireEvent.change(within(dialog).getByLabelText('Message'), {
+      target: { value: 'Pickup at 5' },
+    });
+    await act(async () => {
+      fireEvent.click(send);
+    });
+    expect(await within(dialog).findByText('Too long')).toBeInTheDocument();
+    expect(within(dialog).getByLabelText('Message')).toHaveValue('Pickup at 5');
+    await act(async () => {
+      fireEvent.click(send);
+    });
+    await waitFor(() =>
+      expect(sendStaffMessage).toHaveBeenLastCalledWith('staff-token', 1, {
+        body: 'Pickup at 5',
+        booking_id: 10,
+      }),
+    );
+    expect(within(dialog).getByLabelText('Message')).toHaveValue('');
+    expect(within(dialog).getByText('Pickup at 5')).toBeInTheDocument();
+  });
+
+  it('opens a conversation from the list and can send without a stay', async () => {
+    const older = formatDateRange('2026-11-02', '2026-11-04');
+    const newer = formatDateRange('2026-12-01', '2026-12-03');
+    listBookings.mockResolvedValue({
+      ok: true,
+      data: [
+        request,
+        {
+          id: 11,
+          pet_parent_id: 1,
+          service_id: 1,
+          dogs: [3],
+          status: 'cancelled',
+          starts_on: '2026-12-01',
+          ends_on: '2026-12-03',
+        },
+      ],
+    });
+    listConversations.mockResolvedValue({
+      ok: true,
+      data: [
+        {
+          id: 1,
+          pet_parent_id: 1,
+          email: 'ada@example.com',
+          first_name: 'Ada',
+          created_at: '2026-10-27T14:00:00Z',
+        },
+      ],
+    });
+    getConversation.mockResolvedValue({
+      ok: true,
+      data: {
+        id: 1,
+        pet_parent_id: 1,
+        email: 'ada@example.com',
+        first_name: 'Ada',
+        created_at: '2026-10-27T14:00:00Z',
+        messages: [
+          {
+            id: 1,
+            sender_name: 'Chris C.',
+            booking_id: 10,
+            body: 'Bear settled in fine.',
+            created_at: '2026-11-02T18:05:00Z',
+          },
+        ],
+      },
+    });
+    renderDesk();
+    fireEvent.click(screen.getByRole('tab', { name: 'Messages' }));
+    fireEvent.click(await screen.findByRole('button', { name: 'Open messages with Ada' }));
+    const dialog = await screen.findByRole('dialog', { name: 'Messages with Ada' });
+    expect(within(dialog).getByRole('combobox', { name: 'Stay' })).toBeInTheDocument();
+    expect(within(dialog).queryByText(/This message is about/)).not.toBeInTheDocument();
+    expect(await within(dialog).findByText('Bear settled in fine.')).toBeInTheDocument();
+    expect(
+      within(dialog).getByText(`Chris C. · ${formatTimestamp('2026-11-02T18:05:00Z')}`),
+    ).toBeInTheDocument();
+    expect(within(dialog).getByText(`Daycare, ${older}`)).toBeInTheDocument();
+    fireEvent.mouseDown(within(dialog).getByRole('combobox', { name: 'Stay' }));
+    expect(screen.getAllByRole('option').map(option => option.textContent)).toEqual([
+      'None',
+      `Daycare, ${newer}`,
+      `Daycare, ${older}`,
+    ]);
+    fireEvent.click(screen.getByRole('option', { name: 'None' }));
+    fireEvent.change(within(dialog).getByLabelText('Message'), { target: { value: 'Hello' } });
+    await act(async () => {
+      fireEvent.click(within(dialog).getByRole('button', { name: 'Send' }));
+    });
+    await waitFor(() =>
+      expect(sendStaffMessage).toHaveBeenCalledWith('staff-token', 1, { body: 'Hello' }),
+    );
+    expect(within(dialog).getByLabelText('Message')).toHaveValue('');
   });
 });

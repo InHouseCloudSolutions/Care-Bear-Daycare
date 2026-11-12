@@ -3,10 +3,15 @@ import {
   createSiteImage,
   deleteSiteImage,
   fetchBookingPreview,
+  getConversation,
+  getMyConversation,
   listCareUpdates,
+  listConversations,
   listServices,
   listSiteImages,
   replaceSiteImage,
+  sendMyMessage,
+  sendStaffMessage,
   updateSiteImage,
 } from './daycareApi';
 import { writeDaycareApiMode } from './daycareApiTarget';
@@ -106,6 +111,28 @@ describe('site image client', () => {
       play: false,
       meds_given: false,
       body: 'Ate dinner',
+    });
+  });
+
+  it('reads and sends messages on the pet-parent and staff paths', async () => {
+    await getMyConversation('parent-token');
+    await sendMyMessage('parent-token', { body: 'What time?' });
+    await listConversations('staff-token');
+    await getConversation('staff-token', 4);
+    await sendStaffMessage('staff-token', 4, { body: 'Pickup is 5pm.', booking_id: 10 });
+
+    expect(fetch.mock.calls[0][0]).toBe('/daycare-api/daycare/conversation/');
+    expect(fetch.mock.calls[0][1].headers.Authorization).toBe('Token parent-token');
+    expect(fetch.mock.calls[1][0]).toBe('/daycare-api/daycare/messages/');
+    expect(fetch.mock.calls[1][1].method).toBe('POST');
+    expect(JSON.parse(fetch.mock.calls[1][1].body)).toEqual({ body: 'What time?' });
+    expect(fetch.mock.calls[2][0]).toBe('/daycare-api/daycare/conversations/');
+    expect(fetch.mock.calls[2][1].headers.Authorization).toBe('Token staff-token');
+    expect(fetch.mock.calls[3][0]).toBe('/daycare-api/daycare/conversations/4/');
+    expect(fetch.mock.calls[4][0]).toBe('/daycare-api/daycare/conversations/4/messages/');
+    expect(JSON.parse(fetch.mock.calls[4][1].body)).toEqual({
+      body: 'Pickup is 5pm.',
+      booking_id: 10,
     });
   });
 

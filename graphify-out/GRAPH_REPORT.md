@@ -1,16 +1,16 @@
-# Graph Report - doghotel  (2026-11-10)
+# Graph Report - doghotel  (2026-11-11)
 
 ## Corpus Check
-- 223 files · ~1,347,769 words
+- 225 files · ~1,350,975 words
 - Verdict: corpus is large enough that graph structure adds value.
 
 ## Summary
-- 2030 nodes · 3286 edges · 181 communities (158 shown, 23 thin omitted)
-- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 194 edges (avg confidence: 0.84)
+- 2051 nodes · 3346 edges · 179 communities (155 shown, 24 thin omitted)
+- Extraction: 94% EXTRACTED · 6% INFERRED · 0% AMBIGUOUS · INFERRED: 199 edges (avg confidence: 0.83)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `20699d41`
+- Built from commit: `406cb37e`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -183,20 +183,18 @@
 - [[_COMMUNITY_Community 176|Community 176]]
 - [[_COMMUNITY_Community 177|Community 177]]
 - [[_COMMUNITY_Community 178|Community 178]]
-- [[_COMMUNITY_Community 179|Community 179]]
-- [[_COMMUNITY_Community 180|Community 180]]
 
 ## God Nodes (most connected - your core abstractions)
-1. `daycareRequest()` - 50 edges
+1. `daycareRequest()` - 55 edges
 2. `resolutions` - 37 edges
-3. `hairline()` - 22 edges
-4. `stackSx()` - 20 edges
+3. `stackSx()` - 22 edges
+4. `hairline()` - 22 edges
 5. `PRD to Issues` - 20 edges
 6. `Care Bear Daycare API` - 19 edges
-7. `useAuth()` - 17 edges
-8. `scripts` - 17 edges
-9. `todayIso()` - 15 edges
-10. `formatDateRange()` - 15 edges
+7. `formatDateRange()` - 17 edges
+8. `useAuth()` - 17 edges
+9. `scripts` - 17 edges
+10. `todayIso()` - 15 edges
 
 ## Surprising Connections (you probably didn't know these)
 - `Thin pages` --rationale_for--> `HomePage()`  [INFERRED]
@@ -273,11 +271,11 @@
 - **Pictorial Mark of Dog, Bear Cub, and Heart** — logos_logo_square_golden_dog, logos_logo_square_bear_cub, logos_logo_square_coral_heart [EXTRACTED 1.00]
 - **Dog Embracing Bear Cub as Care** — logos_logo_square_golden_dog, logos_logo_square_bear_cub, logos_logo_square_affectionate_care [INFERRED 0.85]
 
-## Communities (181 total, 23 thin omitted)
+## Communities (179 total, 24 thin omitted)
 
 ### Community 0 - "Marketing Nav Tree"
-Cohesion: 0.15
-Nodes (16): flattenNavItemsForDrawer(), HOME_NAV_BAR_PX, HOME_NAV_BAR_PY, HOME_NAV_DESKTOP_DISPLAY, HOME_NAV_MOBILE_DISPLAY, MARKETING_INTERIOR_NAV_LINK_HOVER_UNDERLINE_COLOR, HERO_MENU_ICON_SX, AUTH_NAV_LABELS (+8 more)
+Cohesion: 0.16
+Nodes (19): HOME_NAV_BAR_PX, HOME_NAV_BAR_PY, HOME_NAV_DESKTOP_DISPLAY, HOME_NAV_MOBILE_DISPLAY, MARKETING_INTERIOR_NAV_LINK_HOVER_UNDERLINE_COLOR, HERO_MENU_ICON_SX, HomeHeroNav(), AUTH_NAV_LABELS (+11 more)
 
 ### Community 1 - "About and Hero Slides"
 Cohesion: 0.40
@@ -293,11 +291,11 @@ Nodes (42): box(), boxGeo(), building(), buildProp(), buildSceneGroup(), bush(),
 
 ### Community 4 - "App Layout and SEO"
 Cohesion: 0.12
-Nodes (30): addDays(), calendarViewFromQuery(), dogNamesForStay(), HIDDEN_STATUSES, MONTH_NAMES, monthGrid(), periodLabel(), shiftAnchor() (+22 more)
+Nodes (28): DeskHolidaysTab(), cardSx(), addDays(), calendarViewFromQuery(), dogNamesForStay(), HIDDEN_STATUSES, MONTH_NAMES, monthGrid() (+20 more)
 
 ### Community 5 - "Theme and Robots Meta"
-Cohesion: 0.26
-Nodes (11): isExternalHref(), HOME_NAV_LINK_TYPOGRAPHY_SX, isMarketingNavLinkActive(), marketingNavLinkHoverUnderlineSx(), normalizeMarketingNavPath(), externalLinkProps(), MarketingNavDesktopItem(), navItemShape (+3 more)
+Cohesion: 0.33
+Nodes (7): NAV_GLASS_BACKDROP_COLOR, HOME_LUXURY_DRAWER_PAPER_SX, LuxuryNavDrawer(), ICONS, MarketingNavDrawerPanel(), navItemShape, pageLinks()
 
 ### Community 6 - "Yarn Resolutions"
 Cohesion: 0.05
@@ -324,8 +322,8 @@ Cohesion: 0.20
 Nodes (10): Additional resources, File naming, Graphify first (mandatory), Phase 2 — Repo discovery, Phase 5 — Write PRD, Phase 6 — Confirm, Session checklist, What to produce (+2 more)
 
 ### Community 12 - "Settings and Storage"
-Cohesion: 0.19
-Nodes (16): Settings persist only after hydration, SettingsContext, SettingsProvider(), useSettings(), canUseStorage(), clearSettings(), readSettingsRaw(), readStorageItem() (+8 more)
+Cohesion: 0.18
+Nodes (17): themeMode localStorage, Settings persist only after hydration, SettingsContext, SettingsProvider(), useSettings(), canUseStorage(), clearSettings(), readSettingsRaw() (+9 more)
 
 ### Community 13 - "Gallery Image Helpers"
 Cohesion: 0.18
@@ -356,8 +354,8 @@ Cohesion: 0.30
 Nodes (14): Forward Bounding Approach Pose, Dark Collar with Round Metal Tag, Wet Copper-Red Dog, Dog Hotel Welcome Appeal, Homepage Slide Photograph, Calm Blue Ocean, Open-Mouth Panting Expression, Multicolored Pebble Shore (+6 more)
 
 ### Community 20 - "Package Scripts"
-Cohesion: 0.13
-Nodes (15): Cypress configuration, scripts, build, dev, fix, lint, prettier, pretty-lint (+7 more)
+Cohesion: 0.07
+Nodes (25): DevConsoleSuppressor(), SUPPRESSED, Cypress configuration, ESLint configuration, Jest configuration, Jest beforeEach environment mocks, createMatchMedia(), config (+17 more)
 
 ### Community 21 - "Primary Brand Mark"
 Cohesion: 0.32
@@ -368,8 +366,8 @@ Cohesion: 0.27
 Nodes (12): Blurred Beach and Ocean Backdrop, Shallow Depth of Field, White Blaze with Brown Patches, Bright Coastal Daylight, Brown and White Dog, One Upright Ear and One Folded Ear, Herding-Type Dog, Dog Hotel Homepage Hero (+4 more)
 
 ### Community 23 - "Public Form Skill"
-Cohesion: 0.16
-Nodes (13): Add Public Form, AllowAny public form views, Backend Workflow, Discovery Checklist, Public form variant, Frontend Workflow, Reference Implementations, Test Plan (+5 more)
+Cohesion: 0.15
+Nodes (14): Add Public Form, AllowAny public form views, Backend Workflow, Discovery Checklist, Public form variant, Frontend Workflow, Reference Implementations, Test Plan (+6 more)
 
 ### Community 24 - "Pug Studio Portrait"
 Cohesion: 0.24
@@ -412,8 +410,8 @@ Cohesion: 0.10
 Nodes (41): box(), boxGeo(), building(), buildProp(), buildSceneGroup(), bush(), canopy(), cloud() (+33 more)
 
 ### Community 34 - "Docker Compose Dev"
-Cohesion: 0.07
-Nodes (42): daycareImageSrc(), formatApiErrors(), photoErrorMessage(), photoErrorMessage(), canvasToBlob(), makeCanvas(), prepareSiteImage(), renamed() (+34 more)
+Cohesion: 0.06
+Nodes (55): daycareImageSrc(), ActionMenu(), toneSx(), canvasToBlob(), makeCanvas(), prepareSiteImage(), renamed(), SITE_IMAGE_MAX_EDGE (+47 more)
 
 ### Community 35 - "Ads Logo Lockup"
 Cohesion: 0.39
@@ -437,7 +435,7 @@ Nodes (6): Affectionate Care, Cream Bear Cub, Coral Heart, Deep Teal Outline, Go
 
 ### Community 40 - "Contact Form Type"
 Cohesion: 0.17
-Nodes (11): Auth, Browser calls from carebeardaycare.ca, Care Bear Daycare API, GET `/api/daycare/site-reviews/` — public, not paginated, GET, PATCH, DELETE `/api/daycare/vaccines/<id>/` — owner or staff, GET, POST `/api/daycare/dogs/<dog_id>/vaccines/` — owner or staff, Lists, Not in this API (+3 more)
+Nodes (11): Auth, Browser calls from carebeardaycare.ca, Care Bear Daycare API, Care updates, GET `/api/daycare/bookings/<booking_id>/care-updates/` — owner or staff, GET `/api/daycare/site-reviews/` — public, not paginated, Lists, Not in this API (+3 more)
 
 ### Community 41 - "Site Documents Context"
 Cohesion: 0.50
@@ -476,12 +474,12 @@ Cohesion: 0.22
 Nodes (9): Discovery Brief, Discovery Brief Template, Discovery Phase, Plan Template, Question Categories, Related Skills, Subagent Recon Brief, When to Use (+1 more)
 
 ### Community 61 - "Community 61"
-Cohesion: 0.12
-Nodes (19): HomeHeroSlidesContext, HomeHeroSlidesProvider(), useHomeHeroSlides(), HOME_HERO_FADE_MS, HOME_HERO_SLIDES, LUXURY_GRADIENT_SX, handleSlideChange, HomeHeroBackground() (+11 more)
+Cohesion: 0.09
+Nodes (25): HomeHeroSlidesContext, HomeHeroSlidesProvider(), useHomeHeroSlides(), heroTextLegibility, HOME_HERO_FADE_MS, HOME_HERO_SLIDES, LUXURY_GRADIENT_SX, handleSlideChange (+17 more)
 
 ### Community 62 - "Community 62"
-Cohesion: 0.15
-Nodes (14): heroTextLegibility, HOME_BRAND, HOME_FOOTER, HOME_FOOTER_SOCIAL_LINKS, HomeLandingFooter(), linkSx, mutedSx, HERO_LOGO_SRC (+6 more)
+Cohesion: 0.24
+Nodes (9): DogHotelInteriorPage(), HOME_BRAND, HOME_FOOTER, HOME_FOOTER_SOCIAL_LINKS, HomeLandingFooter(), linkSx, mutedSx, HeroCta() (+1 more)
 
 ### Community 63 - "Community 63"
 Cohesion: 0.14
@@ -492,24 +490,24 @@ Cohesion: 0.15
 Nodes (13): 1.1 Marketing tokens, 1.2 Staff dark (teal charcoal), 1.3 Semantic colors that are not the brand, 1. Color, 2. Typography, 3.1 Hero buttons, 3.2 Nav, 3.3 Forms (+5 more)
 
 ### Community 65 - "Community 65"
-Cohesion: 0.07
-Nodes (61): ApiTargetSwitch(), addBookingExtra(), authLogin(), authMe(), createBooking(), createCareUpdate(), createClosure(), createDog() (+53 more)
+Cohesion: 0.05
+Nodes (71): ApiTargetSwitch(), addBookingExtra(), authLogin(), authMe(), createBooking(), createCareUpdate(), createClosure(), createDog() (+63 more)
 
 ### Community 66 - "Community 66"
-Cohesion: 0.67
-Nodes (3): HOST, sitemap(), toSitemapEntry()
+Cohesion: 0.31
+Nodes (7): frontend-dev agent, EmotionCacheProvider(), OG_IMAGE_PATH, RootLayout(), shareImageUrl, viewport, Providers()
 
 ### Community 67 - "Community 67"
 Cohesion: 0.14
 Nodes (13): Composition rules, Gotchas (hard-won), Palette, References, scroll-forge, Step 0 — Bootstrap, Step 1 — Interview the user, Step 2 — Lay out the world (+5 more)
 
 ### Community 68 - "Community 68"
-Cohesion: 0.07
-Nodes (44): availabilityFailureMessage(), bookingDogs(), dayStateCaption(), dayStatePhrase(), dogsForHousehold(), eachIsoDate(), formatIsoDate(), isPastIsoDate() (+36 more)
+Cohesion: 0.08
+Nodes (42): availabilityFailureMessage(), bookingDogs(), dayStateCaption(), dayStatePhrase(), dogsForHousehold(), eachIsoDate(), formatIsoDate(), isPastIsoDate() (+34 more)
 
 ### Community 69 - "Community 69"
-Cohesion: 0.18
-Nodes (9): CARD_SHELL_SX, ClientProfileView(), EDITABLE_FIELDS, FIELD_LABELS, parentName(), DogForm(), MULTILINE_FIELDS, SEX_OPTIONS (+1 more)
+Cohesion: 0.22
+Nodes (9): formatApiErrors(), CARD_SHELL_SX, ClientProfileView(), dogsEmptyCopy(), EDITABLE_FIELDS, FIELD_LABELS, parentName(), photoErrorMessage() (+1 more)
 
 ### Community 70 - "Community 70"
 Cohesion: 0.27
@@ -584,12 +582,12 @@ Cohesion: 0.32
 Nodes (8): Branch 1 Problem and Success, Branch 2 Users and Permissions, Branch 3 Product Surface and Scope, Branch 4 Data and Integrations, Branch 5 UX and Flows, Branch 6 Non-Functional Requirements, Branch 7 Rollout and Phasing, Branch 8 Acceptance and Verification
 
 ### Community 91 - "Community 91"
-Cohesion: 0.24
-Nodes (8): GalleryRoute(), IMAGE_EXTENSIONS, listGalleryImages(), metadata, Path, main(), _resolve_under_root(), TEMPLATE
+Cohesion: 0.15
+Nodes (14): Tracer bullet, Vertical slice, Vertical slice ordering, Mock at system boundaries, Refactor Candidates, Anti-Pattern: Horizontal Slices, Checklist Per Cycle, Horizontal slice anti-pattern (+6 more)
 
 ### Community 92 - "Community 92"
-Cohesion: 0.22
-Nodes (9): Marketing Layout Grid, Cream Interior Nav, Care Bear Daycare, Layout, License, Local development, Public pages, Rover Booking URL (+1 more)
+Cohesion: 0.40
+Nodes (5): Frosted Glass Contact Form, Hero Pill Buttons, homeMontserrat Nunito Alias, Nunito Marketing Type, contact@carebeardaycare.ca
 
 ### Community 93 - "Community 93"
 Cohesion: 0.50
@@ -612,40 +610,36 @@ Cohesion: 0.40
 Nodes (4): API, Latest static entry, Profile, Rover reviews — notes for a later fetch
 
 ### Community 106 - "Community 106"
-Cohesion: 0.14
-Nodes (19): NAV_GLASS_BACKDROP_COLOR, HOME_LUXURY_DRAWER_PAPER_SX, LUXURY_DRAWER_NAV_GROUP_TYPOGRAPHY_SX, LUXURY_DRAWER_NAV_ITEM_ENTER_SX, LUXURY_DRAWER_NAV_ITEM_RESET_SX, LUXURY_DRAWER_NAV_PRIMARY_TYPOGRAPHY_SX, LUXURY_DRAWER_NAV_SECTION_TYPOGRAPHY_SX, LUXURY_DRAWER_NAV_SUBLINK_TYPOGRAPHY_SX (+11 more)
+Cohesion: 0.15
+Nodes (21): isExternalHref(), HOME_NAV_LINK_TYPOGRAPHY_SX, isMarketingNavLinkActive(), LUXURY_DRAWER_NAV_GROUP_TYPOGRAPHY_SX, LUXURY_DRAWER_NAV_ITEM_ENTER_SX, LUXURY_DRAWER_NAV_ITEM_RESET_SX, LUXURY_DRAWER_NAV_PRIMARY_TYPOGRAPHY_SX, LUXURY_DRAWER_NAV_SECTION_TYPOGRAPHY_SX (+13 more)
 
 ### Community 107 - "Community 107"
-Cohesion: 0.23
-Nodes (9): AboutPage(), CarriePhoto(), DogHotelInteriorPage(), headingSx, ledeSx, HowAStayWorksPage(), ARRIVAL, STAY_PALETTE (+1 more)
+Cohesion: 0.25
+Nodes (6): headingSx, ledeSx, ARRIVAL, card(), STAY_PALETTE, STAY_WORLD
 
 ### Community 108 - "Community 108"
 Cohesion: 0.48
 Nodes (7): Contact inquiry (marketing form), GET, PATCH `/api/daycare/me/` — pet parent, GET, PATCH `/api/daycare/pet-parents/<id>/` — staff, GET, POST `/api/daycare/pet-parents/` — staff, POST `/api/daycare/register/` — public — 201, POST, DELETE `/api/daycare/pet-parents/<id>/photo/` — staff, Register and profile
 
 ### Community 109 - "Community 109"
-Cohesion: 0.27
-Nodes (8): frontend-dev agent, EmotionCacheProvider(), OG_IMAGE_PATH, RootLayout(), shareImageUrl, viewport, Providers(), themeMode localStorage
+Cohesion: 0.19
+Nodes (11): marketingMetadataHost(), metadata, metadataBaseFromHost(), ogImageUrl(), HOST, sitemap(), toSitemapEntry(), Care Bear Daycare (+3 more)
 
 ### Community 110 - "Community 110"
-Cohesion: 0.16
-Nodes (9): ARROW_CREAM_SRC, displaySx, eyebrowSx, GalleryPage(), GalleryTile(), imageShape, photoCountLabel(), PhotoLightbox() (+1 more)
+Cohesion: 0.10
+Nodes (17): ARROW_CREAM_SRC, displaySx, eyebrowSx, GalleryPage(), GalleryTile(), imageShape, photoCountLabel(), PhotoLightbox() (+9 more)
 
 ### Community 111 - "Community 111"
 Cohesion: 0.15
 Nodes (17): Deletion test, Architecture Decision Record, CONTEXT-MAP.md, CONTEXT.md, Domain Modeling, File structure, Grill Me, Grill With Docs (+9 more)
-
-### Community 116 - "Community 116"
-Cohesion: 0.29
-Nodes (4): AccountProfilePage(), BOOK_BUTTON_SX, parent, YourStays()
 
 ### Community 117 - "Community 117"
 Cohesion: 0.27
 Nodes (11): buildShareMetadata(), configuredPublicHost(), homePageJsonLd(), LodgingBusiness JSON-LD, OG_IMAGE_PATH, pageMetadata(), publicMarketingOrigin(), buildShareMetadata tests (+3 more)
 
 ### Community 118 - "Community 118"
-Cohesion: 0.15
-Nodes (14): Tracer bullet, Vertical slice, Vertical slice ordering, Mock at system boundaries, Refactor Candidates, Anti-Pattern: Horizontal Slices, Checklist Per Cycle, Horizontal slice anti-pattern (+6 more)
+Cohesion: 0.20
+Nodes (15): AddBookingExtraDialog(), DogDialog(), EditStayDialog(), ExtraDialog(), HolidayDialog(), HouseholdDialog(), ServiceDialog(), StayDialog() (+7 more)
 
 ### Community 120 - "Community 120"
 Cohesion: 0.40
@@ -665,7 +659,7 @@ Nodes (6): GET `/api/daycare/conversation/` — pet parent, GET `/api/daycare/co
 
 ### Community 125 - "Community 125"
 Cohesion: 0.06
-Nodes (61): DATE_PROPS, SEX_OPTIONS, STAY_API_FIELDS, TIME_PROPS, fieldGridSx, BOOKING_STATUS, bookingExtraFormError(), bookingExtraFormState() (+53 more)
+Nodes (63): DATE_PROPS, SEX_OPTIONS, STAY_API_FIELDS, TIME_PROPS, fieldGridSx, BOOKING_STATUS, bookingExtraFormError(), bookingExtraFormState() (+55 more)
 
 ### Community 126 - "Community 126"
 Cohesion: 0.50
@@ -680,8 +674,8 @@ Cohesion: 0.50
 Nodes (4): Dogs, GET, PATCH, DELETE `/api/daycare/dogs/<id>/` — owner or staff, GET, POST `/api/daycare/dogs/` — owner or staff, POST, DELETE `/api/daycare/dogs/<id>/photo/` — owner or staff
 
 ### Community 130 - "Community 130"
-Cohesion: 0.29
-Nodes (7): Confirm with user, Extraction mindset, Graphify (mandatory), Phase 4 exit criteria, Phase 4 — Module sketch, Purpose, What to produce
+Cohesion: 0.33
+Nodes (5): AboutPage(), CarriePhoto(), HowAStayWorksPage(), HowAStayWorksRoute(), metadata
 
 ### Community 131 - "Community 131"
 Cohesion: 0.05
@@ -732,8 +726,8 @@ Cohesion: 0.40
 Nodes (5): DELETE `/api/daycare/site-images/<id>/` — staff — 204, GET `/api/daycare/site-images/?placement=home_slide` — public, PATCH `/api/daycare/site-images/<id>/` — staff, POST `/api/daycare/site-images/` — staff — 201, Site images
 
 ### Community 143 - "Community 143"
-Cohesion: 0.13
-Nodes (25): formatStayDate(), perUnitLabel(), StayCard(), AddBookingExtraDialog(), DogDialog(), EditStayDialog(), ExtraDialog(), HolidayDialog() (+17 more)
+Cohesion: 0.24
+Nodes (11): formatStayDate(), perUnitLabel(), StayCard(), BOOKING_FILTERS, bookingActions(), bookingExtraLineLabel(), bookingMatchesFilter(), dogsOnBooking() (+3 more)
 
 ### Community 144 - "Community 144"
 Cohesion: 0.20
@@ -760,108 +754,100 @@ Cohesion: 0.40
 Nodes (4): Frontend, Reporting, Run Local CI, When to Run
 
 ### Community 151 - "Community 151"
-Cohesion: 0.33
-Nodes (6): 1. Planning, 2. Tracer Bullet, 3. Incremental Loop, 4. Refactor, 5. Finish, Workflow
+Cohesion: 0.22
+Nodes (9): Marketing Layout Grid, Cream Interior Nav, Care Bear Daycare, Layout, License, Local development, Public pages, Rover Booking URL (+1 more)
 
 ### Community 153 - "Community 153"
-Cohesion: 0.20
-Nodes (9): ApiTestPage(), CALLS, LoginPage(), CARD_SX, FORM_STACK_SX, PRIMARY_BUTTON_SX, SECTION_HEADING_SX, EMPTY_FORM (+1 more)
+Cohesion: 0.22
+Nodes (10): BOOK_BUTTON_SX, LoginPage(), CARD_SX, FORM_STACK_SX, PRIMARY_BUTTON_SX, SECONDARY_BUTTON_SX, SECTION_HEADING_SX, EMPTY_FORM (+2 more)
 
 ### Community 154 - "Community 154"
 Cohesion: 0.42
 Nodes (6): canvasToBlob(), coverLayout(), exportFramedPhoto(), makeCanvas(), renamed(), PhotoFrameDialog()
 
 ### Community 155 - "Community 155"
-Cohesion: 0.26
-Nodes (10): HOME_NAV_ITEMS_BASE, MARKETING_BOOK_NAV_ITEM, MARKETING_INTERIOR_NAV_ITEMS_BASE, MARKETING_NAV_TREE, MARKETING_ROVER_NAV_ITEM, ROVER_BOOKING_URL, HOME_NAV_ITEMS_BASE, MARKETING_INTERIOR_NAV_ITEMS_BASE (+2 more)
+Cohesion: 0.23
+Nodes (11): flattenNavItemsForDrawer(), HOME_NAV_ITEMS_BASE, MARKETING_BOOK_NAV_ITEM, MARKETING_INTERIOR_NAV_ITEMS_BASE, MARKETING_NAV_TREE, MARKETING_ROVER_NAV_ITEM, ROVER_BOOKING_URL, HOME_NAV_ITEMS_BASE (+3 more)
 
 ### Community 156 - "Community 156"
-Cohesion: 0.43
-Nodes (6): AuthGateClient(), AuthGateClientApp(), AuthGateClientPages(), AuthContext, AuthProvider(), useAuth()
+Cohesion: 0.22
+Nodes (9): AuthGateClient(), AuthGateClientApp(), AuthGateClientPages(), AuthContext, AuthProvider(), useAuth(), ApiTestPage(), CALLS (+1 more)
 
 ### Community 157 - "Community 157"
-Cohesion: 0.36
-Nodes (6): PHOTO_BUTTON_SX, ALLOWED_TYPES, initialsFor(), namedAction(), ProfilePhoto, uploadLabel()
+Cohesion: 0.33
+Nodes (7): PHOTO_BUTTON_SX, ALLOWED_TYPES, initialsFor(), namedAction(), ProfilePhoto, uploadLabel(), useDaycarePhoto()
 
 ### Community 158 - "Community 158"
-Cohesion: 0.67
-Nodes (3): Anti-patterns, Core method: vertical slices (tracer bullets), Slicing rules
+Cohesion: 0.29
+Nodes (7): Confirm with user, Extraction mindset, Graphify (mandatory), Phase 4 exit criteria, Phase 4 — Module sketch, Purpose, What to produce
 
 ### Community 159 - "Community 159"
-Cohesion: 0.18
-Nodes (8): AboutRoute(), metadata, isMarketingFormRoute(), isMarketingRoute(), ContactRoute(), metadata, HowAStayWorksRoute(), metadata
+Cohesion: 0.25
+Nodes (6): AboutRoute(), metadata, isMarketingFormRoute(), isMarketingRoute(), ContactRoute(), metadata
 
 ### Community 160 - "Community 160"
-Cohesion: 0.23
-Nodes (10): DogCard(), dogDetails(), DogVaccines(), EMPTY_FORM, KIND_OPTIONS, recordsChip(), vaccineLine(), CREAM_FIELDS_SX (+2 more)
+Cohesion: 0.25
+Nodes (9): DogCard(), dogDetails(), DogVaccines(), EMPTY_FORM, KIND_OPTIONS, recordsChip(), vaccineLine(), CREAM_FIELDS_SX (+1 more)
 
 ### Community 161 - "Community 161"
 Cohesion: 0.33
-Nodes (6): Dependency examples, Design tree (walk order), Phase 3 — Design-tree interview, Phase 3 exit criteria, Rules, When a branch is done
+Nodes (4): DogForm(), MULTILINE_FIELDS, SEX_OPTIONS, TOP_TEXT_FIELDS
 
 ### Community 162 - "Community 162"
 Cohesion: 0.17
 Nodes (12): Deferred Decision, Module Table M-001, Decision Log, Phase 1 Deep Intake, Phase 2 Repo Discovery, Phase 3 Design-Tree Interview, Phase 4 Module Sketch, Working Notes (+4 more)
 
 ### Community 163 - "Community 163"
-Cohesion: 0.22
-Nodes (7): Jest configuration, Jest beforeEach environment mocks, createMatchMedia(), config, withImages, withPlugins, Node 23.1 pin
+Cohesion: 0.33
+Nodes (6): 1. Planning, 2. Tracer Bullet, 3. Incremental Loop, 4. Refactor, 5. Finish, Workflow
 
 ### Community 164 - "Community 164"
-Cohesion: 0.17
-Nodes (11): HOME_LANDING_FONT_FAMILY, homeMontserrat, createLandingTheme(), HomeLandingShell(), MarketingAccountControl(), MarketingInitialsBadge(), menuItemSx, textLinkSx() (+3 more)
+Cohesion: 0.15
+Nodes (12): HOME_LANDING_FONT_FAMILY, homeMontserrat, createLandingTheme(), HomeLandingShell(), MarketingAccountControl(), MarketingInitialsBadge(), menuItemSx, textLinkSx() (+4 more)
+
+### Community 165 - "Community 165"
+Cohesion: 0.33
+Nodes (6): Dependency examples, Design tree (walk order), Phase 3 — Design-tree interview, Phase 3 exit criteria, Rules, When a branch is done
 
 ### Community 166 - "Community 166"
-Cohesion: 0.22
-Nodes (21): DeskExtrasTab(), HolidayRow(), DeskHouseholdsTab(), ConfirmDialog(), DeskSectionHeader(), EmptyState(), flowSx(), FormDialog() (+13 more)
+Cohesion: 0.23
+Nodes (20): DeskExtrasTab(), DeskHouseholdsTab(), HouseholdAvatar(), ConfirmDialog(), DeskSectionHeader(), EmptyState(), flowSx(), FormDialog() (+12 more)
 
 ### Community 167 - "Community 167"
-Cohesion: 0.67
-Nodes (3): Care updates, GET `/api/daycare/bookings/<booking_id>/care-updates/` — owner or staff, POST — staff only — 201
+Cohesion: 0.40
+Nodes (5): Batching, Decision log template, Interview tactics, Relentless but respectful, Stuck loops
 
 ### Community 168 - "Community 168"
-Cohesion: 0.08
-Nodes (25): DeskBookingsTab(), DeskHolidaysTab(), ActionMenu(), toneSx(), accentFilledSx, cardIconSx(), cardSx(), dialogPaperSx (+17 more)
+Cohesion: 0.12
+Nodes (13): DeskBookingsTab(), DeskMessagesTab(), asRecordList(), dogsInCareOn(), staffDeskRedirectPath(), StaffCalendarPage(), StaffDeskPage(), TABS (+5 more)
 
 ### Community 169 - "Community 169"
-Cohesion: 0.36
-Nodes (8): HomeHeroNav(), MarketingInteriorNav(), MarketingWordmark(), AuthNavLinks(), initialsForName(), personName(), useAuthNavItem(), useMarketingAccount()
+Cohesion: 0.52
+Nodes (5): AuthNavLinks(), initialsForName(), personName(), useAuthNavItem(), useMarketingAccount()
 
 ### Community 171 - "Community 171"
-Cohesion: 0.40
-Nodes (5): Frosted Glass Contact Form, Hero Pill Buttons, homeMontserrat Nunito Alias, Nunito Marketing Type, contact@carebeardaycare.ca
+Cohesion: 0.50
+Nodes (4): Capture, Opening prompt, Phase 1 — Deep intake, While waiting
 
 ### Community 172 - "Community 172"
-Cohesion: 1.00
-Nodes (3): Deep Module, Route to Orchestrator to Deep Module, Shallow Orchestrator
+Cohesion: 0.50
+Nodes (4): issues/prd-<slug>.md, Phase 5 Write PRD, Phase 6 Confirm, Writing rules
 
 ### Community 174 - "Community 174"
-Cohesion: 0.47
-Nodes (6): marketingMetadataHost(), metadata, metadataBaseFromHost(), ogImageUrl(), Care Bear Daycare, PUBLIC_SITE_ORIGIN
+Cohesion: 0.67
+Nodes (3): GET, PATCH, DELETE `/api/daycare/vaccines/<id>/` — owner or staff, GET, POST `/api/daycare/dogs/<dog_id>/vaccines/` — owner or staff, Vaccines
 
 ### Community 175 - "Community 175"
 Cohesion: 0.33
 Nodes (6): 1. Re-ground in the repo, 2. Layer the sketch, 3. Hunt for deep modules (required), 4. Draw the dependency graph, 5. Present and confirm, Process
 
 ### Community 176 - "Community 176"
-Cohesion: 0.40
-Nodes (5): Batching, Decision log template, Interview tactics, Relentless but respectful, Stuck loops
-
-### Community 177 - "Community 177"
-Cohesion: 0.50
-Nodes (3): Thin pages, HomePage(), metadata
+Cohesion: 0.67
+Nodes (3): Anti-patterns, Core method: vertical slices (tracer bullets), Slicing rules
 
 ### Community 178 - "Community 178"
-Cohesion: 0.50
-Nodes (3): DevConsoleSuppressor(), SUPPRESSED, ESLint configuration
-
-### Community 179 - "Community 179"
-Cohesion: 0.50
-Nodes (4): Capture, Opening prompt, Phase 1 — Deep intake, While waiting
-
-### Community 180 - "Community 180"
-Cohesion: 0.50
-Nodes (4): issues/prd-<slug>.md, Phase 5 Write PRD, Phase 6 Confirm, Writing rules
+Cohesion: 1.00
+Nodes (3): Deep Module, Route to Orchestrator to Deep Module, Shallow Orchestrator
 
 ## Ambiguous Edges - Review These
 - `manifest.json` → `Care Bear Daycare logo palette`  [AMBIGUOUS]
@@ -886,7 +872,7 @@ Nodes (4): issues/prd-<slug>.md, Phase 5 Write PRD, Phase 6 Confirm, Writing rul
 ## Knowledge Gaps
 - **730 isolated node(s):** `DEFAULT_PALETTE`, `PROPS`, `DIR`, `MIME`, `errors` (+725 more)
   These have ≤1 connection - possible missing edges or undocumented components.
-- **23 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **24 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_

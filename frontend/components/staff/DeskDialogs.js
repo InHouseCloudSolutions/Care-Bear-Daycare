@@ -32,7 +32,7 @@ import {
   holidayPayload,
   householdFormError,
   householdFormState,
-  householdLabel,
+  householdOptionLabel,
   householdPayload,
   isSameDayStay,
   moneyLabel,
@@ -403,7 +403,7 @@ export function StayDialog({
           ) : null}
           {parents.map(parent => (
             <MenuItem key={parent.id} value={String(parent.id)}>
-              {householdLabel(parent)}
+              {householdOptionLabel(parent)}
             </MenuItem>
           ))}
         </TextField>

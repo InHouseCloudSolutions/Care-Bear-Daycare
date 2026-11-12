@@ -11,6 +11,7 @@ import {
   eachIsoDate,
   isPastIsoDate,
   monthsBetween,
+  nextStayRange,
   petParentIds,
   rangeBlockMessage,
 } from './booking-dates';
@@ -48,6 +49,43 @@ describe('household availability', () => {
       'Dogs must belong to one pet parent.',
     );
     expect(availabilityFailureMessage(null)).toBe('Could not load availability for this month.');
+  });
+});
+
+describe('nextStayRange', () => {
+  const openDay = { state: 'open', reason: null };
+  const days = {
+    '2026-11-18': openDay,
+    '2026-11-20': openDay,
+    '2026-11-22': openDay,
+  };
+
+  it('completes daycare on the same day or a later day, swaps an earlier day, and starts over', () => {
+    const sameDay = nextStayRange({ start: '2026-11-20', end: null }, '2026-11-20');
+    expect(sameDay).toEqual({ start: '2026-11-20', end: '2026-11-20' });
+    expect(rangeBlockMessage(sameDay.start, sameDay.end, days, 'daycare')).toBeNull();
+
+    expect(nextStayRange({ start: '2026-11-20', end: null }, '2026-11-22')).toEqual({
+      start: '2026-11-20',
+      end: '2026-11-22',
+    });
+    expect(nextStayRange({ start: '2026-11-20', end: null }, '2026-11-18')).toEqual({
+      start: '2026-11-18',
+      end: '2026-11-20',
+    });
+    expect(nextStayRange({ start: '2026-11-20', end: '2026-11-22' }, '2026-11-18')).toEqual({
+      start: '2026-11-18',
+      end: null,
+    });
+    expect(nextStayRange({ start: null, end: null }, '2026-11-20')).toEqual({
+      start: '2026-11-20',
+      end: null,
+    });
+
+    const boardingSame = nextStayRange({ start: '2026-11-20', end: null }, '2026-11-20');
+    expect(rangeBlockMessage(boardingSame.start, boardingSame.end, days, 'boarding')).toBe(
+      BOARDING_SAME_DAY_MESSAGE,
+    );
   });
 });
 
