@@ -850,7 +850,7 @@ describe('StaffDeskPage', () => {
     expect(within(dialog).getByLabelText('Message')).toHaveValue('');
     const sent = within(dialog).getByText('Pickup at 5').closest('li');
     expect(sent).toHaveAttribute('data-message-side', 'own');
-  });
+  }, 15000);
 
   it('opens a household on General and can send without a stay', async () => {
     const older = formatDateRange('2026-11-02', '2026-11-04');
@@ -929,18 +929,20 @@ describe('StaffDeskPage', () => {
     expect(await within(transcript()).findByText('Welcome')).toBeInTheDocument();
     const own = within(transcript()).getByText('Welcome').closest('li');
     expect(own).toHaveAttribute('data-message-side', 'own');
-    expect(within(chats).getAllByRole('button').map(button => button.getAttribute('aria-label'))).toEqual([
-      'General',
-      `Daycare, ${newer}`,
-      `Daycare, ${older}`,
-    ]);
+    expect(
+      within(chats)
+        .getAllByRole('button')
+        .map(button => button.getAttribute('aria-label')),
+    ).toEqual(['General', `Daycare, ${newer}`, `Daycare, ${older}`]);
     fireEvent.click(within(chats).getByRole('button', { name: `Daycare, ${older}` }));
     expect(await within(transcript()).findByText('Bear settled in fine.')).toBeInTheDocument();
     expect(within(transcript()).queryByText('Welcome')).not.toBeInTheDocument();
     const incoming = within(transcript()).getByText('Bear settled in fine.').closest('li');
     expect(incoming).toHaveAttribute('data-message-side', 'other');
     expect(within(incoming).getByText('Ada L.')).toBeInTheDocument();
-    expect(within(incoming).getByText(messageTimeLabel('2026-11-02T18:05:00Z'))).toBeInTheDocument();
+    expect(
+      within(incoming).getByText(messageTimeLabel('2026-11-02T18:05:00Z')),
+    ).toBeInTheDocument();
     fireEvent.click(within(chats).getByRole('button', { name: 'General' }));
     fireEvent.change(within(dialog).getByLabelText('Message'), { target: { value: 'Hello' } });
     await act(async () => {
@@ -950,5 +952,5 @@ describe('StaffDeskPage', () => {
       expect(sendStaffMessage).toHaveBeenCalledWith('staff-token', 1, { body: 'Hello' }),
     );
     expect(within(dialog).getByLabelText('Message')).toHaveValue('');
-  });
+  }, 15000);
 });

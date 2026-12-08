@@ -140,9 +140,9 @@ describe('site image client', () => {
   it('builds a same-origin socket URL only when the chip is Local', () => {
     process.env.NEXT_PUBLIC_DAYCARE_API_SWITCH = '1';
     writeDaycareApiMode('local');
-    expect(
-      daycareConversationSocketUrl({ audience: 'parent', token: 'parent-token' }),
-    ).toBe('ws://localhost/ws/daycare/conversation/?token=parent-token');
+    expect(daycareConversationSocketUrl({ audience: 'parent', token: 'parent-token' })).toBe(
+      'ws://localhost/ws/daycare/conversation/?token=parent-token',
+    );
     expect(
       daycareConversationSocketUrl({ audience: 'staff', petParentId: 4, token: 'staff-token' }),
     ).toBe('ws://localhost/ws/daycare/conversations/4/?token=staff-token');

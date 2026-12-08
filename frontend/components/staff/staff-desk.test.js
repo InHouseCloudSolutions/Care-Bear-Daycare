@@ -65,7 +65,13 @@ function isoPlusDays(iso, days) {
   return `${date.getFullYear()}-${pad(date.getMonth() + 1)}-${pad(date.getDate())}`;
 }
 
-function renderStayCare({ status = 'requested', updates = [], dogs, vaccinesByDogId, parent } = {}) {
+function renderStayCare({
+  status = 'requested',
+  updates = [],
+  dogs,
+  vaccinesByDogId,
+  parent,
+} = {}) {
   listCareUpdates.mockResolvedValue({ ok: true, data: updates });
   return render(
     <ThemeProvider theme={createTheme()}>
@@ -602,12 +608,9 @@ describe('stay care brief', () => {
     renderStayCare({ dogs: [bear, pip], parent, vaccinesByDogId });
     expect(screen.getByText('Exclusive stay — Bear is not social.')).toBeInTheDocument();
     expect(screen.queryByText(/Pip is not social/)).not.toBeInTheDocument();
-    expect(
-      exclusiveStayLine([
-        { name: 'Bear', good_with_dogs: false },
-        { name: 'Shadow' },
-      ]),
-    ).toBe('Exclusive stay — Bear and Shadow are not social.');
+    expect(exclusiveStayLine([{ name: 'Bear', good_with_dogs: false }, { name: 'Shadow' }])).toBe(
+      'Exclusive stay — Bear and Shadow are not social.',
+    );
   });
 
   it('says nothing recorded for blank medications', () => {

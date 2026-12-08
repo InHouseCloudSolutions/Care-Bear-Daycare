@@ -287,7 +287,7 @@ describe('AccountProfilePage', () => {
       expect(sendMyMessage).toHaveBeenCalledWith('parent-token', { body: 'Hello' }),
     );
     expect(within(dialog).getByLabelText('Message')).toHaveValue('');
-    const hello = within(dialog).getByText('Hello').closest('li');
+    const hello = within(transcript).getByText('Hello').closest('li');
     expect(hello).toHaveAttribute('data-message-side', 'own');
     expect(within(chats).getByRole('button', { name: `Daycare, ${range}` })).toBeInTheDocument();
   });
@@ -362,8 +362,12 @@ describe('AccountProfilePage', () => {
     const incoming = within(transcript).getByText('Bear settled in fine.').closest('li');
     expect(incoming).toHaveAttribute('data-message-side', 'other');
     expect(within(incoming).getByText('Chris C.')).toBeInTheDocument();
-    expect(within(incoming).getByText(messageTimeLabel('2026-11-02T18:05:00Z'))).toBeInTheDocument();
-    expect(within(chats).getByRole('button', { name: `Daycare, ${cancelled}` })).toBeInTheDocument();
+    expect(
+      within(incoming).getByText(messageTimeLabel('2026-11-02T18:05:00Z')),
+    ).toBeInTheDocument();
+    expect(
+      within(chats).getByRole('button', { name: `Daycare, ${cancelled}` }),
+    ).toBeInTheDocument();
     fireEvent.change(within(dialog).getByLabelText('Message'), {
       target: { value: 'See you at 5' },
     });
@@ -481,7 +485,9 @@ describe('AccountProfilePage', () => {
         }),
       });
     });
-    expect(within(dialog).queryByRole('status', { name: 'Chris C. is typing' })).not.toBeInTheDocument();
+    expect(
+      within(dialog).queryByRole('status', { name: 'Chris C. is typing' }),
+    ).not.toBeInTheDocument();
     fireEvent.click(within(dialog).getByRole('button', { name: `Daycare, ${range}` }));
     expect(within(dialog).getByRole('status', { name: 'Chris C. is typing' })).toBeInTheDocument();
 

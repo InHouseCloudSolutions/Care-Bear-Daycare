@@ -46,6 +46,16 @@ const SOCKET_BACKOFF_MS = 400;
 const SOCKET_BACKOFF_CAP_MS = 5000;
 const SOCKET_OPEN = 1;
 
+function chatCanvasFill(theme) {
+  if (theme.palette.mode === 'dark') return alpha('#000', 0.18);
+  return WEBSITE_PAGE_BACKGROUND;
+}
+
+function incomingBubbleFill(theme) {
+  if (theme.palette.mode === 'dark') return alpha('#fff', 0.1);
+  return WEBSITE_PAGE_BACKGROUND_MUTED;
+}
+
 function typingChatKey(chatKey) {
   return chatKey === GENERAL ? GENERAL : String(chatKey);
 }
@@ -163,16 +173,16 @@ function calendarDayKey(value) {
   return `${date.getFullYear()}-${date.getMonth()}-${date.getDate()}`;
 }
 
-function latestInChat(messages, chatKey) {
-  const list = messagesInChat(messages, chatKey);
-  return list.length ? list[list.length - 1] : null;
-}
-
 /** General is untagged messages. A stay chat is only that booking_id. */
 export function messagesInChat(messages, chatKey) {
   const list = Array.isArray(messages) ? messages : [];
   if (chatKey === GENERAL) return list.filter(isGeneralMessage);
   return list.filter(message => String(message.booking_id) === String(chatKey));
+}
+
+function latestInChat(messages, chatKey) {
+  const list = messagesInChat(messages, chatKey);
+  return list.length ? list[list.length - 1] : null;
 }
 
 /**
@@ -305,7 +315,9 @@ export default function MessageThreadDialog({
       const chat = String(payload?.chat || '');
       const chatOk = chat === GENERAL || /^[1-9]\d*$/.test(chat);
       if (senderId == null || senderId === '' || !chatOk) return;
-      if (messageIsOwn({ sender_id: senderId, sender_name: payload.sender_name }, userRef.current)) {
+      if (
+        messageIsOwn({ sender_id: senderId, sender_name: payload.sender_name }, userRef.current)
+      ) {
         return;
       }
       setTypers(prev => {
@@ -321,6 +333,8 @@ export default function MessageThreadDialog({
         ];
       });
     };
+
+    let schedule;
 
     const connect = () => {
       if (stopped) return;
@@ -350,7 +364,7 @@ export default function MessageThreadDialog({
       };
       next.onopen = () => {
         attempt = 0;
-        const current = typingRef.current;
+        const { current } = typingRef;
         if (current.typing && current.chat) sendTypingFrame(next, current);
       };
       next.onclose = () => {
@@ -359,9 +373,12 @@ export default function MessageThreadDialog({
       };
     };
 
-    const schedule = () => {
+    schedule = () => {
       attempt += 1;
-      const delay = Math.min(SOCKET_BACKOFF_MS * 2 ** Math.min(attempt - 1, 4), SOCKET_BACKOFF_CAP_MS);
+      const delay = Math.min(
+        SOCKET_BACKOFF_MS * 2 ** Math.min(attempt - 1, 4),
+        SOCKET_BACKOFF_CAP_MS,
+      );
       timer = setTimeout(connect, delay);
     };
 
@@ -369,7 +386,7 @@ export default function MessageThreadDialog({
     return () => {
       stopped = true;
       if (timer) clearTimeout(timer);
-      const current = typingRef.current;
+      const { current } = typingRef;
       if (socket && current.typing && current.chat) {
         sendTypingFrame(socket, { typing: false, chat: current.chat });
         typingRef.current = { ...current, typing: false };
@@ -437,9 +454,11 @@ export default function MessageThreadDialog({
   const activeBooking = findBooking(knownBookings, activeChat);
   const activeLabel =
     activeChat === GENERAL ? 'General' : stayOptionLabel(activeBooking, loadedServices) || 'Stay';
-  const phoneTitle = activeChat === GENERAL ? 'General' : serviceName(activeBooking, loadedServices);
+  const phoneTitle =
+    activeChat === GENERAL ? 'General' : serviceName(activeBooking, loadedServices);
   const typingHere = typers.filter(row => row.chat === typingChatKey(activeChat));
-  const typingText = typingHere.length > 0 ? typingLabel(typingHere.map(row => row.sender_name)) : '';
+  const typingText =
+    typingHere.length > 0 ? typingLabel(typingHere.map(row => row.sender_name)) : '';
 
   const selectChat = chatKey => {
     setActiveChat(chatKey);
@@ -538,11 +557,17 @@ export default function MessageThreadDialog({
           pr: 1,
           pl: phoneThread ? 1 : 2.5,
           borderBottom: '1px solid',
-          borderColor: theme => (theme.palette.mode === 'dark' ? alpha('#fff', 0.12) : alpha(WEBSITE_INK, 0.1)),
+          borderColor: theme =>
+            theme.palette.mode === 'dark' ? alpha('#fff', 0.12) : alpha(WEBSITE_INK, 0.1),
         }}
       >
         {phoneThread ? (
-          <IconButton aria-label="Back to chats" onClick={() => setPhoneList(true)} disabled={sending} size="small">
+          <IconButton
+            aria-label="Back to chats"
+            onClick={() => setPhoneList(true)}
+            disabled={sending}
+            size="small"
+          >
             <ArrowBackIcon />
           </IconButton>
         ) : null}
@@ -590,7 +615,8 @@ export default function MessageThreadDialog({
               flexShrink: 0,
               overflowY: 'auto',
               borderRight: phoneLayout ? 'none' : '1px solid',
-              borderColor: theme.palette.mode === 'dark' ? alpha('#fff', 0.12) : alpha(WEBSITE_INK, 0.1),
+              borderColor:
+                theme.palette.mode === 'dark' ? alpha('#fff', 0.12) : alpha(WEBSITE_INK, 0.1),
               px: phoneLayout ? 0.5 : 1.25,
               py: 1.25,
             })}
@@ -623,11 +649,7 @@ export default function MessageThreadDialog({
               flex: '1 1 auto',
               minWidth: 0,
               minHeight: 0,
-              bgcolor: phoneLayout
-                ? 'transparent'
-                : theme.palette.mode === 'dark'
-                  ? alpha('#000', 0.18)
-                  : WEBSITE_PAGE_BACKGROUND,
+              bgcolor: phoneLayout ? 'transparent' : chatCanvasFill(theme),
               px: phoneLayout ? 0 : { md: 2, lg: 2.5 },
               pt: phoneLayout ? 0 : 2,
             })}
@@ -650,19 +672,19 @@ export default function MessageThreadDialog({
                 px: phoneLayout ? 1.25 : 0.25,
                 py: phoneLayout ? 1.25 : 0.5,
                 minHeight: 0,
-                bgcolor: phoneLayout
-                  ? theme.palette.mode === 'dark'
-                    ? alpha('#000', 0.18)
-                    : WEBSITE_PAGE_BACKGROUND
-                  : 'transparent',
+                bgcolor: phoneLayout ? chatCanvasFill(theme) : 'transparent',
                 borderRadius: phoneLayout ? '16px' : 0,
               })}
             >
               {!loading && visibleMessages.length === 0 && !loadError ? (
-                <Typography sx={{ color: 'text.secondary', fontSize: 14 }}>No messages yet.</Typography>
+                <Typography sx={{ color: 'text.secondary', fontSize: 14 }}>
+                  No messages yet.
+                </Typography>
               ) : null}
               {loading && messages.length === 0 ? (
-                <Typography sx={{ color: 'text.secondary', fontSize: 14 }}>Loading messages…</Typography>
+                <Typography sx={{ color: 'text.secondary', fontSize: 14 }}>
+                  Loading messages…
+                </Typography>
               ) : null}
               <Box component="ul" sx={{ listStyle: 'none', p: 0, m: 0 }}>
                 {visibleMessages.map((message, index) => {
@@ -671,12 +693,16 @@ export default function MessageThreadDialog({
                   const showDay = !previous || calendarDayKey(previous.created_at) !== dayKey;
                   const own = messageIsOwn(message, user);
                   const showSender =
-                    !own &&
-                    (showDay || String(previous?.sender_id) !== String(message.sender_id));
+                    !own && (showDay || String(previous?.sender_id) !== String(message.sender_id));
                   return (
                     <Fragment key={message.id}>
                       {showDay ? <DayDivider label={messageDayLabel(message.created_at)} /> : null}
-                      <MessageBubble message={message} own={own} showSender={showSender} grouped={!showDay} />
+                      <MessageBubble
+                        message={message}
+                        own={own}
+                        showSender={showSender}
+                        grouped={!showDay}
+                      />
                     </Fragment>
                   );
                 })}
@@ -790,7 +816,10 @@ function PhoneChatRow({ label, title, detail, time, selected, icon, onSelect }) 
           ) : null}
         </Box>
         {detail ? (
-          <Typography sx={{ fontSize: 13, color: 'text.secondary', lineHeight: 1.3, mt: 0.25 }} noWrap>
+          <Typography
+            sx={{ fontSize: 13, color: 'text.secondary', lineHeight: 1.3, mt: 0.25 }}
+            noWrap
+          >
             {detail}
           </Typography>
         ) : null}
@@ -870,7 +899,8 @@ function DayDivider({ label }) {
           px: 1.25,
           py: 0.35,
           borderRadius: 999,
-          bgcolor: theme => (theme.palette.mode === 'dark' ? alpha('#fff', 0.08) : alpha(WEBSITE_INK, 0.06)),
+          bgcolor: theme =>
+            theme.palette.mode === 'dark' ? alpha('#fff', 0.08) : alpha(WEBSITE_INK, 0.06),
         }}
       >
         {label}
@@ -898,22 +928,22 @@ function MessageBubble({ message, own, showSender, grouped }) {
     >
       <Box sx={{ maxWidth: '78%', minWidth: 0 }}>
         {showSender && sender ? (
-          <Typography sx={{ fontSize: 12, fontWeight: 700, mb: 0.25, px: 0.5 }}>{sender}</Typography>
+          <Typography sx={{ fontSize: 12, fontWeight: 700, mb: 0.25, px: 0.5 }}>
+            {sender}
+          </Typography>
         ) : null}
         <Box
           sx={theme => ({
             px: 1.6,
             py: 1,
             borderRadius: own ? '18px 18px 6px 18px' : '18px 18px 18px 6px',
-            bgcolor: own
-              ? WEBSITE_ACCENT
-              : theme.palette.mode === 'dark'
-                ? alpha('#fff', 0.1)
-                : WEBSITE_PAGE_BACKGROUND_MUTED,
+            bgcolor: own ? WEBSITE_ACCENT : incomingBubbleFill(theme),
             color: own || theme.palette.mode !== 'dark' ? WEBSITE_INK : WEBSITE_PAGE_BACKGROUND,
           })}
         >
-          <Typography sx={{ fontSize: 15, whiteSpace: 'pre-wrap', lineHeight: 1.4, color: 'inherit' }}>
+          <Typography
+            sx={{ fontSize: 15, whiteSpace: 'pre-wrap', lineHeight: 1.4, color: 'inherit' }}
+          >
             {message.body}
           </Typography>
         </Box>

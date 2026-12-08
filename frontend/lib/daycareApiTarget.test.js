@@ -1,10 +1,11 @@
-const { buildDaycareApiRewrites } = require('./daycareApiTarget.cjs');
 import {
   daycareApiModeHeaders,
   daycareApiSwitchEnabled,
   readDaycareApiMode,
   writeDaycareApiMode,
 } from './daycareApiTarget';
+
+const { buildDaycareApiRewrites } = require('./daycareApiTarget.cjs');
 
 describe('buildDaycareApiRewrites', () => {
   it('uses only the production origin when the switch is off', () => {

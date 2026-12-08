@@ -161,7 +161,7 @@ describe('site image staff helpers', () => {
   });
 });
 
-describe('StaffImagesPage', () => {
+describe('Staff desk site images', () => {
   const replace = jest.fn();
 
   beforeEach(() => {

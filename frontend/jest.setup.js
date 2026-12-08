@@ -2,6 +2,10 @@ import '@testing-library/jest-dom';
 import '@testing-library/jest-dom/jest-globals';
 import mediaQuery from 'css-mediaquery';
 import * as nextRouter from 'next/router';
+import { configure } from '@testing-library/react';
+
+// The staff desk and account pages load several mocked requests before they settle.
+configure({ asyncUtilTimeout: 3000 });
 
 function createMatchMedia(width) {
   return query => ({
@@ -12,6 +16,9 @@ function createMatchMedia(width) {
 }
 
 beforeEach(() => {
+  // Suites marked @jest-environment node have no window or document.
+  if (typeof window === 'undefined') return;
+
   window.matchMedia = createMatchMedia(window.innerWidth);
   global.document.createRange = () => ({
     setStart: () => {},

@@ -117,20 +117,29 @@ export function CareUpdateTimeline({ bookingId, token, allowCompose = false }) {
         <Box sx={{ mt: 1.5 }}>
           <Box sx={{ display: 'flex', flexWrap: 'wrap', gap: 0.5 }}>
             <FormControlLabel
-              control={<Checkbox checked={potty} onChange={event => setPotty(event.target.checked)} />}
+              control={
+                <Checkbox checked={potty} onChange={event => setPotty(event.target.checked)} />
+              }
               label="Potty"
             />
             <FormControlLabel
-              control={<Checkbox checked={food} onChange={event => setFood(event.target.checked)} />}
+              control={
+                <Checkbox checked={food} onChange={event => setFood(event.target.checked)} />
+              }
               label="Food"
             />
             <FormControlLabel
-              control={<Checkbox checked={play} onChange={event => setPlay(event.target.checked)} />}
+              control={
+                <Checkbox checked={play} onChange={event => setPlay(event.target.checked)} />
+              }
               label="Play"
             />
             <FormControlLabel
               control={
-                <Checkbox checked={medsGiven} onChange={event => setMedsGiven(event.target.checked)} />
+                <Checkbox
+                  checked={medsGiven}
+                  onChange={event => setMedsGiven(event.target.checked)}
+                />
               }
               label="Meds"
             />
@@ -214,7 +223,9 @@ export default function StayCarePanel({ bookingId, status, dogs, parent, token, 
     >
       <Typography sx={{ fontWeight: 700, fontSize: 14 }}>Care brief</Typography>
       {brief.exclusiveLine ? (
-        <Typography sx={{ mt: 1, fontWeight: 700, fontSize: 14.5 }}>{brief.exclusiveLine}</Typography>
+        <Typography sx={{ mt: 1, fontWeight: 700, fontSize: 14.5 }}>
+          {brief.exclusiveLine}
+        </Typography>
       ) : null}
       {brief.dogs.map(dog => (
         <Box key={dog.id} sx={{ mt: 1.25 }}>
