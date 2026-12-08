@@ -5,6 +5,16 @@
 @nextAction header next-action *
 respond @nextAction 404
 
+# Daycare chat sockets stay on this host (port 3010). Forward only to the local
+# website reverse proxy, which already sends /ws/* to the website ASGI app.
+# This is the Local API chip path. Production is not an upstream here.
+# * is one path segment, so /ws/daycare/conversation/ and
+# /ws/daycare/conversations/<id>/ both need a prefix match.
+@daycare_ws path_regexp ^/ws/daycare/
+reverse_proxy @daycare_ws {$DAYCARE_WS_UPSTREAM:host.docker.internal:3033} {
+	flush_interval -1
+}
+
 reverse_proxy frontend:3000 {
     header_up Host {http.reverse_proxy.upstream.host}
     flush_interval -1

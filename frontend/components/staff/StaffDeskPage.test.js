@@ -30,7 +30,18 @@ import {
   uploadPetParentPhoto,
 } from '@/lib/daycareApi';
 import StaffDeskPage from './StaffDeskPage';
-import { formatDateRange, formatTimestamp } from './staff-desk';
+import { messageTimeLabel } from '@/components/messages/MessageThreadDialog';
+import { formatDateRange } from './staff-desk';
+
+class MockWebSocket {
+  static instances = [];
+
+  constructor(url) {
+    this.url = url;
+    this.close = jest.fn();
+    MockWebSocket.instances.push(this);
+  }
+}
 
 jest.mock('next/navigation', () => ({
   useRouter: jest.fn(),
@@ -131,6 +142,8 @@ function renderDesk() {
 describe('StaffDeskPage', () => {
   beforeEach(() => {
     jest.clearAllMocks();
+    MockWebSocket.instances = [];
+    global.WebSocket = MockWebSocket;
     URL.createObjectURL = jest.fn(() => 'blob:preview');
     URL.revokeObjectURL = jest.fn();
     window.history.replaceState(null, '', '/staff');
@@ -745,7 +758,7 @@ describe('StaffDeskPage', () => {
     expect(listConversations).toHaveBeenCalledWith('staff-token');
   });
 
-  it('opens a stay thread without a picker and posts that booking', async () => {
+  it('opens a stay chat and posts that booking', async () => {
     const range = formatDateRange(request.starts_on, request.ends_on);
     getConversation.mockResolvedValue({
       ok: true,
@@ -756,6 +769,15 @@ describe('StaffDeskPage', () => {
         first_name: 'Ada',
         created_at: '2026-10-27T14:00:00Z',
         messages: [
+          {
+            id: 2,
+            conversation: 1,
+            sender_id: 9,
+            sender_name: 'Ada L.',
+            booking_id: null,
+            body: 'Running late',
+            created_at: '2026-11-01T12:00:00Z',
+          },
           {
             id: 1,
             conversation: 1,
@@ -775,21 +797,35 @@ describe('StaffDeskPage', () => {
         status: 201,
         data: {
           id: 8,
+          sender_id: 5,
           sender_name: 'Chris C.',
+          booking_id: 10,
           body: 'Pickup at 5',
           created_at: '2026-11-11T14:34:00Z',
         },
       });
+    useAuth.mockReturnValue({
+      token: 'staff-token',
+      user: { id: 5, isStaff: true, firstName: 'Chris', lastName: 'Cross' },
+      logout: jest.fn(),
+    });
     renderDesk();
     fireEvent.click(await screen.findByRole('button', { name: 'Stay options for Ada Lovelace' }));
     fireEvent.click(screen.getByRole('menuitem', { name: 'Messages' }));
     const dialog = await screen.findByRole('dialog', { name: 'Messages with Ada Lovelace' });
-    expect(within(dialog).queryByRole('combobox', { name: 'Stay' })).not.toBeInTheDocument();
-    expect(
-      await within(dialog).findByText(`Chris C. · ${formatTimestamp('2026-11-02T18:05:00Z')}`),
-    ).toBeInTheDocument();
-    expect(within(dialog).getByText('Bear settled in fine.')).toBeInTheDocument();
-    expect(within(dialog).getByText(`Daycare, ${range}`)).toBeInTheDocument();
+    const chats = within(dialog).getByRole('navigation', { name: 'Chats' });
+    expect(within(chats).getByRole('button', { name: `Daycare, ${range}` })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    expect(within(chats).queryByRole('button', { name: 'All' })).not.toBeInTheDocument();
+    const transcript = within(dialog).getByTestId('message-transcript');
+    expect(within(transcript).queryByText('Running late')).not.toBeInTheDocument();
+    expect(await within(transcript).findByText('Bear settled in fine.')).toBeInTheDocument();
+    const own = within(transcript).getByText('Bear settled in fine.').closest('li');
+    expect(own).toHaveAttribute('data-message-side', 'own');
+    expect(within(own).queryByText('Chris C.')).not.toBeInTheDocument();
+    expect(within(own).getByText(messageTimeLabel('2026-11-02T18:05:00Z'))).toBeInTheDocument();
     const send = within(dialog).getByRole('button', { name: 'Send' });
     expect(send).toBeDisabled();
     fireEvent.change(within(dialog).getByLabelText('Message'), { target: { value: '   ' } });
@@ -812,10 +848,11 @@ describe('StaffDeskPage', () => {
       }),
     );
     expect(within(dialog).getByLabelText('Message')).toHaveValue('');
-    expect(within(dialog).getByText('Pickup at 5')).toBeInTheDocument();
+    const sent = within(dialog).getByText('Pickup at 5').closest('li');
+    expect(sent).toHaveAttribute('data-message-side', 'own');
   });
 
-  it('opens a conversation from the list and can send without a stay', async () => {
+  it('opens a household on General and can send without a stay', async () => {
     const older = formatDateRange('2026-11-02', '2026-11-04');
     const newer = formatDateRange('2026-12-01', '2026-12-03');
     listBookings.mockResolvedValue({
@@ -856,32 +893,55 @@ describe('StaffDeskPage', () => {
         messages: [
           {
             id: 1,
-            sender_name: 'Chris C.',
+            sender_id: 9,
+            sender_name: 'Ada L.',
             booking_id: 10,
             body: 'Bear settled in fine.',
             created_at: '2026-11-02T18:05:00Z',
           },
+          {
+            id: 3,
+            sender_id: 5,
+            sender_name: 'Chris C.',
+            booking_id: null,
+            body: 'Welcome',
+            created_at: '2026-10-28T12:00:00Z',
+          },
         ],
       },
+    });
+    useAuth.mockReturnValue({
+      token: 'staff-token',
+      user: { id: 5, isStaff: true, firstName: 'Chris', lastName: 'Cross' },
+      logout: jest.fn(),
     });
     renderDesk();
     fireEvent.click(screen.getByRole('tab', { name: 'Messages' }));
     fireEvent.click(await screen.findByRole('button', { name: 'Open messages with Ada' }));
     const dialog = await screen.findByRole('dialog', { name: 'Messages with Ada' });
-    expect(within(dialog).getByRole('combobox', { name: 'Stay' })).toBeInTheDocument();
-    expect(within(dialog).queryByText(/This message is about/)).not.toBeInTheDocument();
-    expect(await within(dialog).findByText('Bear settled in fine.')).toBeInTheDocument();
-    expect(
-      within(dialog).getByText(`Chris C. · ${formatTimestamp('2026-11-02T18:05:00Z')}`),
-    ).toBeInTheDocument();
-    expect(within(dialog).getByText(`Daycare, ${older}`)).toBeInTheDocument();
-    fireEvent.mouseDown(within(dialog).getByRole('combobox', { name: 'Stay' }));
-    expect(screen.getAllByRole('option').map(option => option.textContent)).toEqual([
-      'None',
+    const chats = within(dialog).getByRole('navigation', { name: 'Chats' });
+    expect(within(chats).getByRole('button', { name: 'General' })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    const transcript = () => within(dialog).getByTestId('message-transcript');
+    expect(within(transcript()).queryByText('Bear settled in fine.')).not.toBeInTheDocument();
+    expect(await within(transcript()).findByText('Welcome')).toBeInTheDocument();
+    const own = within(transcript()).getByText('Welcome').closest('li');
+    expect(own).toHaveAttribute('data-message-side', 'own');
+    expect(within(chats).getAllByRole('button').map(button => button.getAttribute('aria-label'))).toEqual([
+      'General',
       `Daycare, ${newer}`,
       `Daycare, ${older}`,
     ]);
-    fireEvent.click(screen.getByRole('option', { name: 'None' }));
+    fireEvent.click(within(chats).getByRole('button', { name: `Daycare, ${older}` }));
+    expect(await within(transcript()).findByText('Bear settled in fine.')).toBeInTheDocument();
+    expect(within(transcript()).queryByText('Welcome')).not.toBeInTheDocument();
+    const incoming = within(transcript()).getByText('Bear settled in fine.').closest('li');
+    expect(incoming).toHaveAttribute('data-message-side', 'other');
+    expect(within(incoming).getByText('Ada L.')).toBeInTheDocument();
+    expect(within(incoming).getByText(messageTimeLabel('2026-11-02T18:05:00Z'))).toBeInTheDocument();
+    fireEvent.click(within(chats).getByRole('button', { name: 'General' }));
     fireEvent.change(within(dialog).getByLabelText('Message'), { target: { value: 'Hello' } });
     await act(async () => {
       fireEvent.click(within(dialog).getByRole('button', { name: 'Send' }));

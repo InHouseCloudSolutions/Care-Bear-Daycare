@@ -23,6 +23,9 @@ services:
     depends_on:
       - frontend
     image: caddy:latest
+    environment:
+      # Local website stack (its Caddy publishes the ASGI app, including /ws/*).
+      - DAYCARE_WS_UPSTREAM=${DAYCARE_WS_UPSTREAM:-host.docker.internal:3033}
     ports:
       - 3010:3010
     volumes:

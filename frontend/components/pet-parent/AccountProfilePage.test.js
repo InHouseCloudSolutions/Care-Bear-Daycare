@@ -1,7 +1,9 @@
 import { act, fireEvent, render, screen, waitFor, within } from '@testing-library/react';
 import { ThemeProvider, createTheme } from '@mui/material/styles';
 import { useAuth } from '@/contexts/AuthContext';
-import { formatDateRange, formatTimestamp } from '@/components/staff/staff-desk';
+import { formatDateRange } from '@/components/staff/staff-desk';
+import { messageTimeLabel } from '@/components/messages/MessageThreadDialog';
+import { writeDaycareApiMode } from '@/lib/daycareApiTarget';
 import {
   getMyConversation,
   listBookings,
@@ -40,6 +42,16 @@ jest.mock('@/components/dog-hotel/DogHotelInteriorPage', () => ({
   },
 }));
 
+class MockWebSocket {
+  static instances = [];
+
+  constructor(url) {
+    this.url = url;
+    this.close = jest.fn();
+    MockWebSocket.instances.push(this);
+  }
+}
+
 const parent = {
   id: 4,
   first_name: 'Alex',
@@ -63,6 +75,8 @@ describe('AccountProfilePage', () => {
 
   beforeEach(() => {
     jest.clearAllMocks();
+    MockWebSocket.instances = [];
+    global.WebSocket = MockWebSocket;
     listDogs.mockResolvedValue({ ok: true, data: [] });
     listBookings.mockResolvedValue({ ok: true, data: [] });
     listCareUpdates.mockResolvedValue({ ok: true, data: [] });
@@ -84,6 +98,7 @@ describe('AccountProfilePage', () => {
       data: {
         id: 3,
         body: 'Hello',
+        sender_id: 7,
         sender_name: 'Alex M.',
         booking_id: null,
         created_at: '2026-11-11T14:34:00Z',
@@ -94,7 +109,13 @@ describe('AccountProfilePage', () => {
       loading: false,
       logout,
       refreshAuth: jest.fn(),
-      user: { isStaff: false, firstName: 'Alex', username: 'alex@example.com' },
+      user: {
+        id: 7,
+        isStaff: false,
+        firstName: 'Alex',
+        lastName: 'Morgan',
+        username: 'alex@example.com',
+      },
       petParent: parent,
     });
   });
@@ -195,12 +216,65 @@ describe('AccountProfilePage', () => {
     expect(listCareUpdates).toHaveBeenCalledWith('parent-token', 9);
   });
 
-  it('sends an untagged message from the account button', async () => {
+  it('opens General, hides stay messages, and sends without a booking', async () => {
+    const range = formatDateRange('2026-11-02', '2026-11-04');
+    listBookings.mockResolvedValue({
+      ok: true,
+      data: [
+        {
+          id: 9,
+          service_id: 1,
+          status: 'completed',
+          starts_on: '2026-11-02',
+          ends_on: '2026-11-04',
+          dogs: [],
+        },
+      ],
+    });
+    getMyConversation.mockResolvedValue({
+      ok: true,
+      data: {
+        id: 1,
+        pet_parent_id: 4,
+        email: 'alex@example.com',
+        first_name: 'Alex',
+        created_at: '2026-10-27T14:00:00Z',
+        messages: [
+          {
+            id: 4,
+            sender_id: 5,
+            sender_name: 'Chris C.',
+            booking_id: 9,
+            body: 'Bear settled in fine.',
+            created_at: '2026-11-02T18:05:00Z',
+          },
+          {
+            id: 5,
+            sender_id: 7,
+            sender_name: 'Alex M.',
+            booking_id: null,
+            body: 'Thanks',
+            created_at: '2026-11-03T12:00:00Z',
+          },
+        ],
+      },
+    });
     renderAccount();
     fireEvent.click(await screen.findByRole('button', { name: 'Messages' }));
     const dialog = await screen.findByRole('dialog', { name: 'Messages' });
-    expect(await within(dialog).findByText('No messages yet.')).toBeInTheDocument();
-    expect(within(dialog).getByRole('combobox', { name: 'Stay' })).toBeInTheDocument();
+    const chats = within(dialog).getByRole('navigation', { name: 'Chats' });
+    expect(within(chats).getByRole('button', { name: 'General' })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    expect(within(chats).queryByRole('button', { name: 'All' })).not.toBeInTheDocument();
+    const transcript = within(dialog).getByTestId('message-transcript');
+    expect(await within(transcript).findByText('Thanks')).toBeInTheDocument();
+    expect(within(transcript).queryByText('Bear settled in fine.')).not.toBeInTheDocument();
+    const own = within(transcript).getByText('Thanks').closest('li');
+    expect(own).toHaveAttribute('data-message-side', 'own');
+    expect(within(own).queryByText('Alex M.')).not.toBeInTheDocument();
+    expect(within(own).getByText(messageTimeLabel('2026-11-03T12:00:00Z'))).toBeInTheDocument();
     const send = within(dialog).getByRole('button', { name: 'Send' });
     expect(send).toBeDisabled();
     fireEvent.change(within(dialog).getByLabelText('Message'), { target: { value: '   ' } });
@@ -213,11 +287,14 @@ describe('AccountProfilePage', () => {
       expect(sendMyMessage).toHaveBeenCalledWith('parent-token', { body: 'Hello' }),
     );
     expect(within(dialog).getByLabelText('Message')).toHaveValue('');
-    expect(within(dialog).getByText('Hello')).toBeInTheDocument();
+    const hello = within(dialog).getByText('Hello').closest('li');
+    expect(hello).toHaveAttribute('data-message-side', 'own');
+    expect(within(chats).getByRole('button', { name: `Daycare, ${range}` })).toBeInTheDocument();
   });
 
-  it('posts the stay from a stay message and shows the sender and stay', async () => {
+  it('opens that stay, hides general messages, and posts the booking', async () => {
     const range = formatDateRange('2026-11-02', '2026-11-04');
+    const cancelled = formatDateRange('2026-10-01', '2026-10-02');
     listDogs.mockResolvedValue({
       ok: true,
       data: [{ id: 3, name: 'Bear', pet_parent_id: 4 }],
@@ -233,6 +310,14 @@ describe('AccountProfilePage', () => {
           ends_on: '2026-11-04',
           dogs: [3],
         },
+        {
+          id: 12,
+          service_id: 1,
+          status: 'cancelled',
+          starts_on: '2026-10-01',
+          ends_on: '2026-10-02',
+          dogs: [3],
+        },
       ],
     });
     getMyConversation.mockResolvedValue({
@@ -245,7 +330,16 @@ describe('AccountProfilePage', () => {
         created_at: '2026-10-27T14:00:00Z',
         messages: [
           {
+            id: 2,
+            sender_id: 7,
+            sender_name: 'Alex M.',
+            booking_id: null,
+            body: 'Running late',
+            created_at: '2026-11-01T12:00:00Z',
+          },
+          {
             id: 4,
+            sender_id: 5,
             sender_name: 'Chris C.',
             booking_id: 9,
             body: 'Bear settled in fine.',
@@ -257,14 +351,19 @@ describe('AccountProfilePage', () => {
     renderAccount();
     fireEvent.click(await screen.findByRole('button', { name: `Messages for ${range}` }));
     const dialog = await screen.findByRole('dialog', { name: 'Messages' });
-    expect(within(dialog).queryByRole('combobox', { name: 'Stay' })).not.toBeInTheDocument();
-    expect(
-      await within(dialog).findByText(`Chris C. · ${formatTimestamp('2026-11-02T18:05:00Z')}`),
-    ).toBeInTheDocument();
-    expect(within(dialog).getByText(`Daycare, ${range}`)).toBeInTheDocument();
-    expect(
-      within(dialog).getByText(`This message is about Daycare, ${range}.`),
-    ).toBeInTheDocument();
+    const chats = within(dialog).getByRole('navigation', { name: 'Chats' });
+    expect(within(chats).getByRole('button', { name: `Daycare, ${range}` })).toHaveAttribute(
+      'aria-pressed',
+      'true',
+    );
+    const transcript = within(dialog).getByTestId('message-transcript');
+    expect(within(transcript).queryByText('Running late')).not.toBeInTheDocument();
+    expect(await within(transcript).findByText('Bear settled in fine.')).toBeInTheDocument();
+    const incoming = within(transcript).getByText('Bear settled in fine.').closest('li');
+    expect(incoming).toHaveAttribute('data-message-side', 'other');
+    expect(within(incoming).getByText('Chris C.')).toBeInTheDocument();
+    expect(within(incoming).getByText(messageTimeLabel('2026-11-02T18:05:00Z'))).toBeInTheDocument();
+    expect(within(chats).getByRole('button', { name: `Daycare, ${cancelled}` })).toBeInTheDocument();
     fireEvent.change(within(dialog).getByLabelText('Message'), {
       target: { value: 'See you at 5' },
     });
@@ -277,5 +376,125 @@ describe('AccountProfilePage', () => {
         booking_id: 9,
       }),
     );
+  });
+
+  it('stores a socket message for another stay until that chat is opened', async () => {
+    process.env.NEXT_PUBLIC_DAYCARE_API_SWITCH = '1';
+    writeDaycareApiMode('local');
+    const range = formatDateRange('2026-11-02', '2026-11-04');
+    listBookings.mockResolvedValue({
+      ok: true,
+      data: [
+        {
+          id: 9,
+          service_id: 1,
+          status: 'checked_in',
+          starts_on: '2026-11-02',
+          ends_on: '2026-11-04',
+          dogs: [],
+        },
+      ],
+    });
+    renderAccount();
+    fireEvent.click(await screen.findByRole('button', { name: 'Messages' }));
+    const dialog = await screen.findByRole('dialog', { name: 'Messages' });
+    await waitFor(() => expect(MockWebSocket.instances.length).toBeGreaterThan(0));
+    const socket = MockWebSocket.instances[0];
+    expect(socket.url).toContain('/ws/daycare/conversation/?token=parent-token');
+    expect(socket.url).not.toMatch(/inhousecloudsolutions/);
+    const created = {
+      id: 9,
+      sender_id: 5,
+      sender_name: 'Chris C.',
+      booking_id: 9,
+      body: 'From the yard',
+      created_at: '2026-11-02T18:05:00Z',
+    };
+    act(() => {
+      socket.onmessage({
+        data: JSON.stringify({ type: 'message.created', message: created }),
+      });
+      socket.onmessage({
+        data: JSON.stringify({ type: 'message.created', message: created }),
+      });
+    });
+    const transcript = () => within(dialog).getByTestId('message-transcript');
+    expect(within(transcript()).queryByText('From the yard')).not.toBeInTheDocument();
+    fireEvent.click(await within(dialog).findByRole('button', { name: `Daycare, ${range}` }));
+    expect(within(transcript()).getAllByText('From the yard')).toHaveLength(1);
+    expect(within(transcript()).getByText('From the yard').closest('li')).toHaveAttribute(
+      'data-message-side',
+      'other',
+    );
+    fireEvent.click(within(dialog).getByRole('button', { name: 'Close' }));
+    expect(socket.close).toHaveBeenCalled();
+    writeDaycareApiMode('production');
+    delete process.env.NEXT_PUBLIC_DAYCARE_API_SWITCH;
+  });
+
+  it('shows typing dots for the open chat and announces typing while the draft is not empty', async () => {
+    process.env.NEXT_PUBLIC_DAYCARE_API_SWITCH = '1';
+    writeDaycareApiMode('local');
+    const range = formatDateRange('2026-11-02', '2026-11-04');
+    listBookings.mockResolvedValue({
+      ok: true,
+      data: [
+        {
+          id: 9,
+          service_id: 1,
+          status: 'checked_in',
+          starts_on: '2026-11-02',
+          ends_on: '2026-11-04',
+          dogs: [],
+        },
+      ],
+    });
+    renderAccount();
+    fireEvent.click(await screen.findByRole('button', { name: 'Messages' }));
+    const dialog = await screen.findByRole('dialog', { name: 'Messages' });
+    await waitFor(() => expect(MockWebSocket.instances.length).toBeGreaterThan(0));
+    const socket = MockWebSocket.instances[MockWebSocket.instances.length - 1];
+    socket.readyState = 1;
+    socket.send = jest.fn();
+
+    act(() => {
+      socket.onmessage({
+        data: JSON.stringify({
+          type: 'typing.changed',
+          typing: true,
+          chat: 'general',
+          sender_id: 5,
+          sender_name: 'Chris C.',
+        }),
+      });
+    });
+    expect(within(dialog).getByRole('status', { name: 'Chris C. is typing' })).toBeInTheDocument();
+
+    act(() => {
+      socket.onmessage({
+        data: JSON.stringify({
+          type: 'typing.changed',
+          typing: true,
+          chat: '9',
+          sender_id: 5,
+          sender_name: 'Chris C.',
+        }),
+      });
+    });
+    expect(within(dialog).queryByRole('status', { name: 'Chris C. is typing' })).not.toBeInTheDocument();
+    fireEvent.click(within(dialog).getByRole('button', { name: `Daycare, ${range}` }));
+    expect(within(dialog).getByRole('status', { name: 'Chris C. is typing' })).toBeInTheDocument();
+
+    fireEvent.change(within(dialog).getByLabelText('Message'), { target: { value: 'On my way' } });
+    expect(socket.send).toHaveBeenCalledWith(
+      JSON.stringify({ type: 'typing', typing: true, chat: '9' }),
+    );
+    fireEvent.change(within(dialog).getByLabelText('Message'), { target: { value: '   ' } });
+    expect(socket.send).toHaveBeenCalledWith(
+      JSON.stringify({ type: 'typing', typing: false, chat: '9' }),
+    );
+
+    writeDaycareApiMode('production');
+    delete process.env.NEXT_PUBLIC_DAYCARE_API_SWITCH;
   });
 });

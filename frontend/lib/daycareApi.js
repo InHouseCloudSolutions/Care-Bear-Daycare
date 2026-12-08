@@ -10,7 +10,7 @@
  * Reference: docs/care-bear-daycare-api.md
  */
 
-import { daycareApiModeHeaders } from './daycareApiTarget';
+import { daycareApiModeHeaders, readDaycareApiMode } from './daycareApiTarget';
 
 const BASE_PATH = '/daycare-api';
 
@@ -526,6 +526,34 @@ export const sendStaffMessage = (token, petParentId, body) =>
     token,
     body,
   });
+
+/**
+ * Receive-only conversation socket.
+ *
+ * The browser stays on this site (localhost:3010 behind Caddy). Caddy forwards
+ * `/ws/daycare/` to the local website stack, the same place the Local chip
+ * sends REST. The Production chip does not open a socket: that would either
+ * miss the local forward or point the browser at the production host.
+ * Returns null when the chip is not Local, or when staff has no household id.
+ * The token is a query param because the socket cannot send the REST header.
+ * Callers must not log the URL.
+ *
+ * @param {{ audience: 'parent'|'staff', petParentId?: number|string, token?: string|null }} opts
+ * @returns {string|null}
+ */
+export function daycareConversationSocketUrl({ audience, petParentId, token } = {}) {
+  if (typeof window === 'undefined' || !token) return null;
+  if (readDaycareApiMode() !== 'local') return null;
+  if (audience === 'staff' && (petParentId == null || petParentId === '')) return null;
+  const protocol = window.location.protocol === 'https:' ? 'wss:' : 'ws:';
+  const path =
+    audience === 'staff'
+      ? `/ws/daycare/conversations/${encodeURIComponent(petParentId)}/`
+      : '/ws/daycare/conversation/';
+  const url = new URL(`${protocol}//${window.location.host}${path}`);
+  url.searchParams.set('token', token);
+  return url.toString();
+}
 
 // --- Public contact (marketing) ---
 

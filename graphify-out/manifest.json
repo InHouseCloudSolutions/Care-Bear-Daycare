@@ -85,12 +85,12 @@
     "semantic_hash": ""
   },
   "frontend/components/dog-hotel/DogHotelInteriorPage.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0143037,
     "ast_hash": "b334b0b84b0440b72ea952a98a0da121",
     "semantic_hash": ""
   },
   "frontend/components/dog-hotel/GalleryPage.js": {
-    "mtime": 1794318944.6989532,
+    "mtime": 1794486719.0391235,
     "ast_hash": "57b95fb905992d9c00ab63e1bba923d6",
     "semantic_hash": ""
   },
@@ -105,22 +105,22 @@
     "semantic_hash": "2b432b9128edff66f974c0f901bdb2c4"
   },
   "frontend/components/home-landing/HomeHeroNav.js": {
-    "mtime": 1794315261.8512623,
+    "mtime": 1794486718.9266357,
     "ast_hash": "9e0637b23fdb1c30bcae9f4459ed7062",
     "semantic_hash": ""
   },
   "frontend/components/home-landing/HomeLandingFooter.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0391235,
     "ast_hash": "9379499c51b7ff54bb158816d9ad0c4c",
     "semantic_hash": ""
   },
   "frontend/components/home-landing/HomeLandingPage.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.939986,
     "ast_hash": "918d776bfdfc7ac25e8ea20d896afe8d",
     "semantic_hash": ""
   },
   "frontend/components/home-landing/HomeLandingShell.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "d3850100ca199754fb8bed6b950a7e26",
     "semantic_hash": ""
   },
@@ -135,12 +135,12 @@
     "semantic_hash": "d9a5693f3e8b69aff5eeafcc3aedd5ab"
   },
   "frontend/components/home-landing/MarketingInteriorLayout.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "50df7a1a167d48494b619b83aa89130b",
     "semantic_hash": ""
   },
   "frontend/components/home-landing/MarketingInteriorNav.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0381203,
     "ast_hash": "869dcf190e524b2f0eda1e8ec4f66dd6",
     "semantic_hash": ""
   },
@@ -155,7 +155,7 @@
     "semantic_hash": "d2c3dfa76c4bcb1fdd4c2b7440252823"
   },
   "frontend/components/home-landing/MarketingNavDrawerPanel.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0381203,
     "ast_hash": "39a964c5a9f76522716780ca0db2ca3b",
     "semantic_hash": ""
   },
@@ -165,7 +165,7 @@
     "semantic_hash": ""
   },
   "frontend/components/home-landing/home-landing-data.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0143037,
     "ast_hash": "95e13653ccdf201d3ded24de04e0ef9e",
     "semantic_hash": ""
   },
@@ -205,17 +205,17 @@
     "semantic_hash": "ad767a59762a97add82ba0b468368b69"
   },
   "frontend/consts/marketing-nav.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0102825,
     "ast_hash": "76b3195bbfefb7ae86b70fd2a5e080c0",
     "semantic_hash": ""
   },
   "frontend/consts/marketing-nav.test.js": {
-    "mtime": 1794315261.8512623,
+    "mtime": 1794486718.937188,
     "ast_hash": "3a960a046204092b941de746760618b0",
     "semantic_hash": ""
   },
   "frontend/consts/routes.js": {
-    "mtime": 1794315261.8512623,
+    "mtime": 1794486718.9276483,
     "ast_hash": "e165c166fc7748684e26c3aa762e2414",
     "semantic_hash": ""
   },
@@ -225,7 +225,7 @@
     "semantic_hash": "a4eb8f4cd27293888517a83002e3c48b"
   },
   "frontend/contexts/AuthContext.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486718.9779794,
     "ast_hash": "9bd806f28fa3344785c968e529027248",
     "semantic_hash": ""
   },
@@ -300,7 +300,7 @@
     "semantic_hash": "fb81ee7ad2eaac68889d260ff524dcd0"
   },
   "frontend/src/app/(website)/gallery/page.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "557c3fe32051cd9cd82a0819ed9f1855",
     "semantic_hash": ""
   },
@@ -575,8 +575,8 @@
     "semantic_hash": ""
   },
   "docker-compose.yml": {
-    "mtime": 1794321712.0563323,
-    "ast_hash": "febd5ded1fcdcb4329a6c8912b3485b2",
+    "mtime": 1794516164.5518296,
+    "ast_hash": "01f0bc0050f89ea7634abb6fb3194772",
     "semantic_hash": ""
   },
   "frontend/.yarnrc.yml": {
@@ -710,7 +710,7 @@
     "semantic_hash": ""
   },
   "frontend/components/dog-hotel/ReviewsPage.js": {
-    "mtime": 1794318957.102324,
+    "mtime": 1794486719.0381203,
     "ast_hash": "2cb076d8ed15f2a4978840c70430c846",
     "semantic_hash": ""
   },
@@ -840,7 +840,7 @@
     "semantic_hash": ""
   },
   "frontend/components/dog-hotel/scroll-forge/stay-world-config.js": {
-    "mtime": 1794318946.2909691,
+    "mtime": 1794486718.9171643,
     "ast_hash": "780c44c409dafc39c0560affc8e3afc8",
     "semantic_hash": ""
   },
@@ -890,7 +890,7 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/AccountProfilePage.js": {
-    "mtime": 1794425275.141242,
+    "mtime": 1794486719.0391235,
     "ast_hash": "453649893405898976235b260cc054bc",
     "semantic_hash": ""
   },
@@ -905,22 +905,22 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/DogCard.js": {
-    "mtime": 1794315261.7592974,
+    "mtime": 1794486718.9129298,
     "ast_hash": "c44594f067e1b7b2150ae880072bae0b",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/DogForm.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0143037,
     "ast_hash": "fc86d50048cd7d5a000b9622607920ce",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/DogVaccines.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0401227,
     "ast_hash": "42f2f5ba117927482b1c017d27fcb1ce",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/LoginPage.js": {
-    "mtime": 1794412264.2213712,
+    "mtime": 1794486718.9896464,
     "ast_hash": "c7aecd47086539cc92457aa7fc01b930",
     "semantic_hash": ""
   },
@@ -930,18 +930,18 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/pet-parent-styles.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0381203,
     "ast_hash": "9022469a2cc1139358fab3d4581a947e",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/useAuthNavItem.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0381203,
     "ast_hash": "84404880d64b28be8b6a9dd32a5edf07",
     "semantic_hash": ""
   },
   "frontend/lib/daycareApi.js": {
-    "mtime": 1794425162.200173,
-    "ast_hash": "9035a917dba095ea26d7ec253792b6b0",
+    "mtime": 1794516160.6949775,
+    "ast_hash": "1b766ce205e03487c58e195b3d2cf96a",
     "semantic_hash": ""
   },
   "frontend/src/app/(website)/account/api-test/page.js": {
@@ -965,12 +965,12 @@
     "semantic_hash": ""
   },
   "docs/care-bear-daycare-api.md": {
-    "mtime": 1794424923.3869994,
+    "mtime": 1794486719.0391235,
     "ast_hash": "63f747990b8b8a9e6807c1c7438cdfe1",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/ProfilePhoto.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0143037,
     "ast_hash": "abc3114d98125db2d73d56dfdfd9ccc3",
     "semantic_hash": ""
   },
@@ -980,17 +980,17 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/BookStayPage.js": {
-    "mtime": 1794412282.9922318,
+    "mtime": 1794486718.9256697,
     "ast_hash": "eab28165c85540e5c01772bd7009df25",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/booking-dates.js": {
-    "mtime": 1794412272.034997,
+    "mtime": 1794486719.0381203,
     "ast_hash": "4ab6a16bc5e23c2d2c77444a074134fa",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/booking-dates.test.js": {
-    "mtime": 1794412338.326317,
+    "mtime": 1794486718.9750788,
     "ast_hash": "49b8849d10da79ccc35e0bfa1eb4d59c",
     "semantic_hash": ""
   },
@@ -1005,17 +1005,17 @@
     "semantic_hash": ""
   },
   "frontend/e2e/marketing.spec.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0143037,
     "ast_hash": "1743ef6e5c32285a4178b74e6484e67c",
     "semantic_hash": ""
   },
   "frontend/e2e/pet-parent-journey.spec.js": {
-    "mtime": 1794412264.956608,
+    "mtime": 1794486719.0401227,
     "ast_hash": "836cebf98605795f548263563e377381",
     "semantic_hash": ""
   },
   "frontend/e2e/stay-dates.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0143037,
     "ast_hash": "a86c539868ce815c2a808d71cf9f1602",
     "semantic_hash": ""
   },
@@ -1130,17 +1130,17 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffDeskPage.js": {
-    "mtime": 1794425262.3640811,
+    "mtime": 1794486718.9799914,
     "ast_hash": "20fb64d775fe61767d22b706b2068f34",
     "semantic_hash": ""
   },
   "frontend/components/staff/staff-desk.js": {
-    "mtime": 1794412252.2809627,
+    "mtime": 1794486718.937188,
     "ast_hash": "958609dec37d5498005a1e4feaf3889e",
     "semantic_hash": ""
   },
   "frontend/components/staff/staff-desk.test.js": {
-    "mtime": 1794412332.4075944,
+    "mtime": 1794486719.0381203,
     "ast_hash": "19dde9d87ba426ac7c91685387ef4578",
     "semantic_hash": ""
   },
@@ -1155,72 +1155,72 @@
     "semantic_hash": ""
   },
   "frontend/components/dog-hotel/GallerySiteImages.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.9439037,
     "ast_hash": "0bf169773a4475a2b74d0737b0b3f883",
     "semantic_hash": ""
   },
   "frontend/components/home-landing/HomeHeroSiteSlides.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0381203,
     "ast_hash": "f92aa7c756284d0e21f46df56511c4f7",
     "semantic_hash": ""
   },
   "frontend/components/home-landing/home-hero-timing.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "8c97cd219887a4c8a2b396240717e4f1",
     "semantic_hash": ""
   },
   "frontend/components/staff/SiteImageSection.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "9d1c3747871b2463e1b02b70ef52be05",
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffImagesPage.test.js": {
-    "mtime": 1794315261.7598038,
+    "mtime": 1794486718.9171643,
     "ast_hash": "e9fea513baa369e53de8ac1e8b6fd007",
     "semantic_hash": ""
   },
   "frontend/components/staff/site-images.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "c30d51d58a69ed4fc9fcb7b5a5e16f80",
     "semantic_hash": ""
   },
   "frontend/lib/daycareApi.test.js": {
-    "mtime": 1794426338.4269726,
-    "ast_hash": "4b664a101d4c5e0b01f2d5eb133286e6",
+    "mtime": 1794516217.692219,
+    "ast_hash": "862d790f0c93118450ac658f67add09e",
     "semantic_hash": ""
   },
   "frontend/src/app/staff/images/page.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.939986,
     "ast_hash": "d12a279692bf1482cda93931f8914e9a",
     "semantic_hash": ""
   },
   "frontend/utils/siteImages.js": {
-    "mtime": 1794315261.8512623,
+    "mtime": 1794486718.937188,
     "ast_hash": "57f0f757c97bcd5fb02c96d2e9f2e05d",
     "semantic_hash": ""
   },
   "frontend/utils/siteImages.test.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0102825,
     "ast_hash": "0ef03ff2b4133294f9001470fb8120d0",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskBookingsTab.js": {
-    "mtime": 1794425349.4599974,
+    "mtime": 1794486719.0401227,
     "ast_hash": "fe4659164940a160106a2efd57e904c0",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskDialogs.js": {
-    "mtime": 1794412287.6394322,
+    "mtime": 1794486719.0401227,
     "ast_hash": "df4abd78ddd8b6ad940c8f3a5f3eb988",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskHolidaysTab.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.937188,
     "ast_hash": "ffc67626860a01060854e5d625725d69",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskHouseholdsTab.js": {
-    "mtime": 1794412257.2765906,
+    "mtime": 1794486718.9356475,
     "ast_hash": "77b55ae406e0491fcd2f59908db3fa10",
     "semantic_hash": ""
   },
@@ -1230,23 +1230,23 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskServicesTab.js": {
-    "mtime": 1794315261.8512623,
+    "mtime": 1794486718.918177,
     "ast_hash": "099eebdf15400f5b85c96430733ac73b",
     "semantic_hash": ""
   },
   "frontend/components/staff/SiteImageDialogs.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.9779794,
     "ast_hash": "a5812015bcd7cbb91a2b7e3ee051514d",
     "semantic_hash": ""
   },
   "frontend/components/staff/SiteImageParts.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "5c8991369aebc9b099f41be75c3b0008",
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffDeskPage.test.js": {
-    "mtime": 1794429772.5805964,
-    "ast_hash": "9c46d04631c61277eac74576b15c6f73",
+    "mtime": 1794517810.1364315,
+    "ast_hash": "47013952bc2a7fb4182c33dc543e75c6",
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffPageShell.js": {
@@ -1260,7 +1260,7 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/site-image-styles.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "f838b08fd9e2251ba9249b001de0d8a4",
     "semantic_hash": ""
   },
@@ -1335,32 +1335,32 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffCalendarPage.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0381203,
     "ast_hash": "e4f01b4490372ec0d8f17ca67840e601",
     "semantic_hash": ""
   },
   "frontend/components/staff/StaffCalendarPage.test.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.9779794,
     "ast_hash": "58c5318639966460503ce8da9a7073fd",
     "semantic_hash": ""
   },
   "frontend/components/staff/staff-calendar.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.9750788,
     "ast_hash": "28710558ddfefdf52637e445afb20561",
     "semantic_hash": ""
   },
   "frontend/src/app/staff/calendar/page.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.939986,
     "ast_hash": "313f03ab98b4dcef8ccd209610f4d2e7",
     "semantic_hash": ""
   },
   "frontend/consts/routes.test.js": {
-    "mtime": 1794315261.7592974,
+    "mtime": 1794486718.907553,
     "ast_hash": "e488faef9a31cfeadfad2c696c396b87",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskExtrasTab.js": {
-    "mtime": 1794315261.853261,
+    "mtime": 1794486719.0143037,
     "ast_hash": "71aa03aa74cc041370ece80d737e616b",
     "semantic_hash": ""
   },
@@ -1605,12 +1605,12 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/AccountProfilePage.test.js": {
-    "mtime": 1794426338.3631985,
-    "ast_hash": "ff81ae3a582e77af183dedb42cbd11c6",
+    "mtime": 1794518196.2986348,
+    "ast_hash": "9ad27491f1293f0faf9034b5eb42d81c",
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/ClientProfileView.js": {
-    "mtime": 1794415738.4046643,
+    "mtime": 1794486719.0401227,
     "ast_hash": "0f9282864285d1954c191dd8ae226513",
     "semantic_hash": ""
   },
@@ -1730,7 +1730,7 @@
     "semantic_hash": ""
   },
   "frontend/components/contact-form/ContactFormPage.test.js": {
-    "mtime": 1794315261.7592974,
+    "mtime": 1794486718.9139388,
     "ast_hash": "61782c124cab98cd8a3f73c646083792",
     "semantic_hash": ""
   },
@@ -1775,17 +1775,17 @@
     "semantic_hash": ""
   },
   "frontend/components/home-landing/MarketingAccountControl.js": {
-    "mtime": 1794315261.8522594,
+    "mtime": 1794486718.9896464,
     "ast_hash": "4267686f18c517128bea1835d4e2c306",
     "semantic_hash": ""
   },
   "frontend/components/home-landing/MarketingMobileTabBar.js": {
-    "mtime": 1794315261.8545403,
+    "mtime": 1794486719.0391235,
     "ast_hash": "2c8681c6b9f615e8f0afa1b3355b21a8",
     "semantic_hash": ""
   },
   "frontend/components/home-landing/MarketingNavActions.js": {
-    "mtime": 1794315261.8512623,
+    "mtime": 1794486718.9256697,
     "ast_hash": "7254b5d6255c1f12e9bd47b6cb8ca606",
     "semantic_hash": ""
   },
@@ -1960,7 +1960,7 @@
     "semantic_hash": ""
   },
   "frontend/components/staff/StayDocumentsMenu.js": {
-    "mtime": 1794425240.6861372,
+    "mtime": 1794486718.908944,
     "ast_hash": "32307c671758f56c18e461cd6bb611be",
     "semantic_hash": ""
   },
@@ -1975,13 +1975,13 @@
     "semantic_hash": ""
   },
   "frontend/components/pet-parent/YourStays.js": {
-    "mtime": 1794425364.8887436,
-    "ast_hash": "c72e44c52d8539b4e648863da53eea26",
+    "mtime": 1794486719.0102825,
+    "ast_hash": "a000405142901d9c039cb9f095ffb8a3",
     "semantic_hash": ""
   },
   "frontend/components/staff/StayCarePanel.js": {
-    "mtime": 1794321652.6415727,
-    "ast_hash": "9c92b5553cf6c6071d396ef4c0febec4",
+    "mtime": 1794486718.9256697,
+    "ast_hash": "d967ec4998e14934f68a4f6a40b4a6b3",
     "semantic_hash": ""
   },
   "frontend/lib/daycareApiTarget.js": {
@@ -2005,13 +2005,13 @@
     "semantic_hash": ""
   },
   "frontend/components/messages/MessageThreadDialog.js": {
-    "mtime": 1794432321.436826,
-    "ast_hash": "92723d65c436647ff369816bff7641c3",
+    "mtime": 1794519502.4030125,
+    "ast_hash": "636b2756f516b8a4a44b47619181e16c",
     "semantic_hash": ""
   },
   "frontend/components/staff/DeskMessagesTab.js": {
-    "mtime": 1794426600.6816707,
-    "ast_hash": "ba61bdc6db498fe1c3a0f181d761cbbe",
+    "mtime": 1794486718.9896464,
+    "ast_hash": "3b1f5ef01fea1f03b68c59ed05a4ccf3",
     "semantic_hash": ""
   }
 }
